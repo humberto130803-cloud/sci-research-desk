@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T17:57:15.518Z",
- "date": "2026-11-28",
+ "generatedAt": "2026-11-29T18:31:45.329Z",
+ "date": "2026-11-29",
  "profile": {
   "displayName": "",
   "siteTitle": "SCI Research Desk",
@@ -18,9 +18,7 @@
    "score": 72
   },
   "lines": [
-   "No new open studies since yesterday.",
-   "1 new paper.",
-   "4 new technology items."
+   "No new open studies since yesterday."
   ],
   "closingSoon": [
    {
@@ -44,9 +42,9 @@
    "newOpenTrials": 0,
    "ageBlocked": 45,
    "papers": 60,
-   "newPapers": 1,
+   "newPapers": 0,
    "news": 45,
-   "newNews": 4,
+   "newNews": 0,
    "centers": 12,
    "archived": 0
   }
@@ -11738,69 +11736,6 @@
     "exploredNote": null
    },
    {
-    "id": "PMID43035915",
-    "kind": "paper",
-    "title": "Spinal Cord-Computer Interface for Motor Recovery After Spinal Cord Injury: Conceptual Framework, Mechanisms, and Clinical Translation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43035915/",
-    "doi": "10.1002/advs.78517",
-    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-    "authors": [
-     "Chao B",
-     "Cong K",
-     "Jiao J",
-     "Du S"
-    ],
-    "authorLine": "Chao B, Cong K, Jiao J et al.",
-    "pubType": "Journal Article, Review",
-    "date": "2026-11-15",
-    "summary": "Spinal cord injury (SCI) remains a clinically challenging condition characterized by profound functional deficits. For decades, traditional therapeutic strategies prioritizing structural repair, including axonal regeneration and biological scaffolds, have largely failed to yield significant functional recovery. This stagnation has catalyzed a paradigm shift driven by the convergence of neuroscience, artificial intelligence, and bioelectronic engineering, leading to the emergence of the spinal cord-computer interface (SCCI). Unlike brain-computer interfaces that typically bypass the body to control external devices, SCCI functions as an input-based neural engineering technology designed to directly engage dormant yet anatomically intact neural circuits situated below the lesion. By delivering precise, programmable spatiotemporal epidural electrical stimulation, SCCI reactivates specific…",
-    "score": 41,
-    "tags": [
-     "Spinal cord stimulation",
-     "Brain-computer interface",
-     "Regenerative / cell therapy",
-     "Drug / pharmacological recovery"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "epidural electrical stimulation"
-      ]
-     },
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain-computer interface"
-      ]
-     },
-     {
-      "key": "regen",
-      "label": "Regenerative / cell therapy",
-      "matched": [
-       "regeneration",
-       "scaffold"
-      ]
-     },
-     {
-      "key": "drug",
-      "label": "Drug / pharmacological recovery",
-      "matched": [
-       "motor recovery"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation and brain-computer interface.",
-    "firstSeen": "2026-11-16",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "PMID42918586",
     "kind": "paper",
     "title": "Epidural spinal cord stimulation promotes the expansion of endogenous neural stem cells and neuroprotection via the PI3K/AKT/ mTOR pathway after spinal cord injury in rats.",
@@ -11974,6 +11909,69 @@
     "eligible": true,
     "why": "Surfaced for spinal cord stimulation and brain-computer interface, chronic.",
     "firstSeen": "2026-10-09",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "PMID43035915",
+    "kind": "paper",
+    "title": "Spinal Cord-Computer Interface for Motor Recovery After Spinal Cord Injury: Conceptual Framework, Mechanisms, and Clinical Translation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43035915/",
+    "doi": "10.1002/advs.78517",
+    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+    "authors": [
+     "Chao B",
+     "Cong K",
+     "Jiao J",
+     "Du S"
+    ],
+    "authorLine": "Chao B, Cong K, Jiao J et al.",
+    "pubType": "Journal Article, Review",
+    "date": "2026-11-15",
+    "summary": "Spinal cord injury (SCI) remains a clinically challenging condition characterized by profound functional deficits. For decades, traditional therapeutic strategies prioritizing structural repair, including axonal regeneration and biological scaffolds, have largely failed to yield significant functional recovery. This stagnation has catalyzed a paradigm shift driven by the convergence of neuroscience, artificial intelligence, and bioelectronic engineering, leading to the emergence of the spinal cord-computer interface (SCCI). Unlike brain-computer interfaces that typically bypass the body to control external devices, SCCI functions as an input-based neural engineering technology designed to directly engage dormant yet anatomically intact neural circuits situated below the lesion. By delivering precise, programmable spatiotemporal epidural electrical stimulation, SCCI reactivates specific…",
+    "score": 37,
+    "tags": [
+     "Spinal cord stimulation",
+     "Brain-computer interface",
+     "Regenerative / cell therapy",
+     "Drug / pharmacological recovery"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "epidural electrical stimulation"
+      ]
+     },
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain-computer interface"
+      ]
+     },
+     {
+      "key": "regen",
+      "label": "Regenerative / cell therapy",
+      "matched": [
+       "regeneration",
+       "scaffold"
+      ]
+     },
+     {
+      "key": "drug",
+      "label": "Drug / pharmacological recovery",
+      "matched": [
+       "motor recovery"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation and brain-computer interface.",
+    "firstSeen": "2026-11-16",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -13222,36 +13220,6 @@
     "exploredNote": null
    },
    {
-    "id": "PMID42809114",
-    "kind": "paper",
-    "title": "Association Between Admission Serum Albumin and Short-Term Functional Improvement During Inpatient Rehabilitation After Cervical Traumatic Spinal Cord Injury: A Retrospective Cohort Study.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42809114/",
-    "doi": "10.1177/10538135261490941",
-    "journal": "NeuroRehabilitation",
-    "authors": [
-     "Li F",
-     "Tang Y",
-     "Hu J",
-     "Li X"
-    ],
-    "authorLine": "Li F, Tang Y, Hu J, Li X",
-    "pubType": "Journal Article",
-    "date": "2026-12-01",
-    "summary": "ObjectiveTo determine whether serum albumin measured at rehabilitation admission is associated with short-term improvement in activities of daily living (ADL) among patients with cervical traumatic spinal cord injury (TSCI).MethodsThis single-center retrospective cohort study included 106 patients with cervical TSCI admitted for rehabilitation between 2015 and 2021. Serum albumin was measured within 24&#x2005;h of rehabilitation admission. Functional change was assessed with the 100-point Barthel Index (BI). The primary outcome was &#x394;BI &#x2265;5; supportive analyses used &#x394;BI &#x2265;10 and continuous &#x394;BI. The prespecified core model adjusted for admission BI, time from injury to rehabilitation admission, length of stay, and cervical injury level.ResultsSixty-nine patients (65.1%) achieved &#x394;BI &#x2265;5 and 53 (50.0%) achieved &#x394;BI &#x2265;10. Mean admission…",
-    "score": 20,
-    "tags": [
-     "Cervical / tetraplegia"
-    ],
-    "flags": [],
-    "matchedPriorities": [],
-    "eligible": true,
-    "why": "Surfaced for cervical-level.",
-    "firstSeen": "2026-11-20",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "PMID43103423",
     "kind": "paper",
     "title": "Early Mortality, Operative Utilization, and Limitations of Comparative Evidence in Geriatric Traumatic Cervical Spinal Cord Injury: A Systematic Review.",
@@ -13277,7 +13245,7 @@
     "eligible": true,
     "why": "Surfaced for cervical-level.",
     "firstSeen": "2026-11-28",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -14024,6 +13992,53 @@
     "isNew": false,
     "explored": false,
     "exploredNote": null
+   },
+   {
+    "id": "PMID42944653",
+    "kind": "paper",
+    "title": "Epidural Spinal Cord Stimulation for Spasticity: A Systematic Review.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42944653/",
+    "doi": "10.1016/j.neurom.2026.09.010",
+    "journal": "Neuromodulation : journal of the International Neuromodulation Society",
+    "authors": [
+     "Wilkerson CE",
+     "Sanchez S",
+     "Muller R",
+     "Raskin JS"
+    ],
+    "authorLine": "Wilkerson CE, Sanchez S, Muller R, Raskin JS",
+    "pubType": "Journal Article, Review",
+    "date": "2026-09-25",
+    "summary": "Hypertonia resulting from central nervous system damage impairs mobility, induces pain, and diminishes quality of life, with conventional therapies having limited efficacy. This systematic review assesses the efficacy, safety, and quantitative outcomes of epidural spinal cord stimulation (eSCS) for refractory spasticity in adults, with an emphasis on prospective interventional studies that include objective measures. Following Preferred Reporting Items for Systematic Reviews and Meta-Analyses (2020) guidelines, PubMed, Embase, Scopus, and Web of Science were searched from inception to June 2025 for prospective interventional studies and studies with prospective data collection elements (randomized controlled trials, nonrandomized trials, cohorts, and case series, n &#x2265; 5), involving adults (&#x2265;18 years) with spasticity of any etiology that was treated with eSCS. Records (n =…",
+    "score": 16,
+    "tags": [
+     "Spinal cord stimulation",
+     "Neuropathic pain & spasticity"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "spinal cord stimulation",
+       "scs"
+      ]
+     },
+     {
+      "key": "pain",
+      "label": "Neuropathic pain & spasticity",
+      "matched": [
+       "spasticity"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation and neuropathic pain & spasticity.",
+    "firstSeen": "2026-10-28",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
    }
   ],
   "news": [
@@ -14062,60 +14077,6 @@
     "eligible": true,
     "why": "Surfaced for hand & arm function and brain-computer interface.",
     "firstSeen": "2026-11-22",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-5gjooi",
-    "kind": "news",
-    "title": "Multi-system benefits of non-invasive spinal cord stimulation following cervical spinal cord injury: a case study",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeUM0Q2FGYkRVZ2ZPMTNTUjhnVGd6WVRLNUU3aE5PaEhXVjJ5YmQyVjZsYWkxRlNCRUVKanhyMVJ0UzFEQWpJOFAxN2hFQkdYV0I3SFpsRWJMaHdxVHJMQmZhYlY2aF96c0h0d0I2V0paS25oaU1vOGk2c21vSzZTM2tzOHZSazRWNlEtZXFxeW1RQnBQLXlyQUQ2RmJod3VIN1RsSHRSUW00MlYxR2sxb1VhVHFabjBDVnhfb085dTdPSnRQckR3MzlRWDBVMXNfY2FGREtha1M0RzJDZm83SEExQ01xeHR1?oc=5",
-    "outlet": "Bioengineer.org",
-    "topic": "Technology",
-    "summary": "Multi-system benefits of non-invasive spinal cord stimulation following cervical spinal cord injury: a case study Bioengineer.org",
-    "date": "2026-11-08",
-    "score": 26,
-    "tags": [
-     "Spinal cord stimulation",
-     "Cervical / tetraplegia"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "spinal cord stimulation"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation, cervical-level.",
-    "firstSeen": "2026-11-17",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1ecc7wo",
-    "kind": "news",
-    "title": "NervGen wins FDA Breakthrough Therapy designation for NVG-291 in chronic spinal cord injury",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcGdsQ05SVDlfRHdqeDVnX3hSUGRfbzYwY0FZanlBcVFESXZsc0l6ek1zZ2dabFJGclBjWmlYV0NkVkxyWGFoZmZoYlBkOW5MbG9fRVhCLUlnVmM3eTFINXg2aGhPcVU0MENrcmdodW1MSng5ZTBqaXN5blZ5dmJKQlF0aUpELS1xTm9jTHJCNmxvVlhzSjI2R0I4VEVzanV6VHRXZ3JYN0dfRjYyQW9mZWdfQnpQd1U4S09fc3FQenpQQ1k?oc=5",
-    "outlet": "Dealroom",
-    "topic": "Technology",
-    "summary": "NervGen wins FDA Breakthrough Therapy designation for NVG-291 in chronic spinal cord injury Dealroom",
-    "date": "2026-11-15",
-    "score": 25,
-    "tags": [
-     "Chronic injury",
-     "Watchlist: NervGen"
-    ],
-    "flags": [],
-    "matchedPriorities": [],
-    "eligible": true,
-    "why": "Surfaced for chronic.",
-    "firstSeen": "2026-11-15",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14302,7 +14263,7 @@
     "id": "news-1yukbro",
     "kind": "news",
     "title": "Can China gain an edge in brain-computer interface race? Neuralink raises stakes",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbi1rakViTXZIenZlVk5BRXZoazVTVS1BWHlzOXRVOHk4WmlnRVRxdFlTTDA1UWxpbHpaUTBWQnZZV285WDVmcFFYcFotU0xRT3ppaDhVTVYtMVN0U0xyX0UxX0hDNkU3a2MweTFQcDJ5blloMUhpdWkzSUxsdGVGNjJ0QTUxMGJRNFZRX2ZCUWlYUWo2RXJJMzF3UFNKTkRfNEZBTk45MkVqdHpQRnFHb25yM3Q1WW8tV1NBckczQkpfR1gyeGlyOTBENlNVLTcxdWkxZGtDdTI4aFFMSm1F?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNOFhRS1I3YlpnWExLNlFUZ2E2ektPaEVLODVaMlZpWXdhMndFb21pQ2RvQzlZQnhuU3hCOUlXeHFyclpyclU1OTNOT0FKd2tVTzRCa0JLb2JoQTFSOW8tcXBvQXdKUHR6YXJLQm1vVkZWOU1kZ3RPSnVFSndzRWpGQk1wYlhVNWtURm1iMlJzOUptWGptejV3Wkp0MmQzOU9qbEhXeFZSeHRYbzlhdFNDV3ZFN2tiZGxGcUJwOWNOUnh5cTV2c3dTWmg1WGEtYkV5ZFJVcDRBdXJIUnpQRS1ZY3BudnRYcmczRHpZTFBXR0taSGIwWDlzc3RILWVXSlJSV3FxMDZwOF9uQVVxX1M0T0dyQWFqU0xqMGc?oc=5",
     "outlet": "South China Morning Post",
     "topic": "Technology",
     "summary": "Can China gain an edge in brain-computer interface race? Neuralink raises stakes South China Morning Post",
@@ -14361,37 +14322,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-10qrluh",
-    "kind": "news",
-    "title": "Neuralink receives FDA approval to launch pivotal brain implant trial for ALS",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3c3N252YjdzdTZpR3hXWkN6WnpuVUJ3Q0pmOHRnWjAxT1dXRUZCeC0wbnFpNEY5MWZHc3JPcTdDMUx4UHpVZWk5WmU2YUYyRzR6a2FsQldiSW5fUjlBU3VuTXI5WkJQNHBBN2JXUjlRT1pjUnROckNoRkFvZ1JoaDBsdnpGT3RjU210M0RYSjd0VlFiNWtuSHVYanhvYlNRcTQwbUdxY3BDdw?oc=5",
-    "outlet": "MobiHealthNews",
-    "topic": "Technology",
-    "summary": "Neuralink receives FDA approval to launch pivotal brain implant trial for ALS MobiHealthNews",
-    "date": "2026-11-26",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-wvfumm",
     "kind": "news",
     "title": "Synchron pauses trials of its wireless brain implant after the device underperformed in early participants",
@@ -14423,13 +14353,13 @@
     "exploredNote": null
    },
    {
-    "id": "news-twdv1j",
+    "id": "news-10qrluh",
     "kind": "news",
-    "title": "Elon Musk’s Neuralink gets FDA approval for study on brain-computer interface",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa1lObW0tWEl0Zk4tWWFaRjhEb3Z4TmNfeWN6VU45eDdST2VibjUwaXFyTktUZFF2QThnc2V4eS1jUFVkaFpwcnNJZ2czWU5iWTVIZnpDei1MMG9SMnAtdS12SFMxX1ZhUGVTakhrekNjV1FFWnptQzF0bjlHOHVkLVJYbTlOdzlDRzZuQnpwSEFEMEJMNlVYUVpaM2NLa19GY3RlWXctRkt2NW4tS2pESFFsRDRkRUczQWt2N3dNM0ptMWt5aUpsNEtUclpXNmg3ZmfSAdcBQVVfeXFMTTRCM2ROZkVLRkxhYkphY0g4WWlBOUpxcEhmbVpYLUZZOElENlNLYU43OHp1ZVczUzI1NUo0anEtbEk3ZVZZN3BLdHJTbFFJMXhBWktMSmZTS0RDVXAtc0U4RmRIcXBqMC1Ha0JmYlBNRTRMb3BTeGlRbDNhNU9HNDU3Q0taOGtKMXo5dVpodGdFRzZIY1ROa2FNY0l4RFhKYlpDNnM1bVJNbG9HTklwQUdTRFNNbmZsVEpUQ2cxUXU1MEZlZ2xjYVFVTHdjRnFRMFd0MVY4UHM?oc=5",
-    "outlet": "Al Arabiya English",
+    "title": "Neuralink receives FDA approval to launch pivotal brain implant trial for ALS",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3c3N252YjdzdTZpR3hXWkN6WnpuVUJ3Q0pmOHRnWjAxT1dXRUZCeC0wbnFpNEY5MWZHc3JPcTdDMUx4UHpVZWk5WmU2YUYyRzR6a2FsQldiSW5fUjlBU3VuTXI5WkJQNHBBN2JXUjlRT1pjUnROckNoRkFvZ1JoaDBsdnpGT3RjU210M0RYSjd0VlFiNWtuSHVYanhvYlNRcTQwbUdxY3BDdw?oc=5",
+    "outlet": "MobiHealthNews",
     "topic": "Technology",
-    "summary": "Elon Musk’s Neuralink gets FDA approval for study on brain-computer interface Al Arabiya English",
+    "summary": "Neuralink receives FDA approval to launch pivotal brain implant trial for ALS MobiHealthNews",
     "date": "2026-11-26",
     "score": 22,
     "tags": [
@@ -14442,7 +14372,7 @@
       "key": "bci",
       "label": "Brain-computer interface",
       "matched": [
-       "brain-computer interface"
+       "brain implant"
       ]
      }
     ],
@@ -14485,14 +14415,14 @@
     "exploredNote": null
    },
    {
-    "id": "news-1rs3h42",
+    "id": "news-twdv1j",
     "kind": "news",
-    "title": "NEURALINK WINS FDA AUTHORIZATION FOR PIVOTAL BRAIN IMPLANT TRIAL | Techlife News - technology",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTHdXeXpOcUxoeW5maDA2QnBHYkxjMjV3OXA0QTU5N2x6dzdmRTRrRWlCeXV6NWh5ZzVFM1lxLS1oRFl2blktcFB5V0Z2aThQb3hVaUhHdk81U01lOVlMZjdvUGhjMnk0cTJHbHVkLUtOUXpDbmpQUnVSMkE5THZWV3pjNWFwODAwV245bEJocVoxemlLRVJwbUluak5fcGdSWWxGNktQaEl2MEpIUHJRMVpMTk02UnVUdld3RnlB?oc=5",
-    "outlet": "Magzter",
+    "title": "Elon Musk’s Neuralink gets FDA approval for study on brain-computer interface",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa1lObW0tWEl0Zk4tWWFaRjhEb3Z4TmNfeWN6VU45eDdST2VibjUwaXFyTktUZFF2QThnc2V4eS1jUFVkaFpwcnNJZ2czWU5iWTVIZnpDei1MMG9SMnAtdS12SFMxX1ZhUGVTakhrekNjV1FFWnptQzF0bjlHOHVkLVJYbTlOdzlDRzZuQnpwSEFEMEJMNlVYUVpaM2NLa19GY3RlWXctRkt2NW4tS2pESFFsRDRkRUczQWt2N3dNM0ptMWt5aUpsNEtUclpXNmg3ZmfSAdcBQVVfeXFMTTRCM2ROZkVLRkxhYkphY0g4WWlBOUpxcEhmbVpYLUZZOElENlNLYU43OHp1ZVczUzI1NUo0anEtbEk3ZVZZN3BLdHJTbFFJMXhBWktMSmZTS0RDVXAtc0U4RmRIcXBqMC1Ha0JmYlBNRTRMb3BTeGlRbDNhNU9HNDU3Q0taOGtKMXo5dVpodGdFRzZIY1ROa2FNY0l4RFhKYlpDNnM1bVJNbG9HTklwQUdTRFNNbmZsVEpUQ2cxUXU1MEZlZ2xjYVFVTHdjRnFRMFd0MVY4UHM?oc=5",
+    "outlet": "Al Arabiya English",
     "topic": "Technology",
-    "summary": "NEURALINK WINS FDA AUTHORIZATION FOR PIVOTAL BRAIN IMPLANT TRIAL | Techlife News - technology Magzter",
-    "date": "2026-11-28",
+    "summary": "Elon Musk’s Neuralink gets FDA approval for study on brain-computer interface Al Arabiya English",
+    "date": "2026-11-26",
     "score": 22,
     "tags": [
      "Brain-computer interface",
@@ -14504,14 +14434,14 @@
       "key": "bci",
       "label": "Brain-computer interface",
       "matched": [
-       "brain implant"
+       "brain-computer interface"
       ]
      }
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-28",
-    "isNew": true,
+    "firstSeen": "2026-11-26",
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -14604,7 +14534,7 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-28",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -14857,14 +14787,14 @@
     "exploredNote": null
    },
    {
-    "id": "news-1s1h8ry",
+    "id": "news-ozy3w8",
     "kind": "news",
-    "title": "Neuralink wins FDA approval for pivotal implantable BCI trial",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wQmxiM21ON29kVlhscXktV3VZSlV1NzM5c2tmSjdIaDV6QUQ3RkdZVm94X2RrV0ZQWkxaQWJGR3Nfb2JBSTYzdksyYTVpeXJ0Ny1hYw?oc=5",
-    "outlet": "DongA Science",
+    "title": "Neuralink Receives FDA Approval For 'Pivotal' Brain Implant Trial In ALS Patients",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ1ZrSnZRTS1ndFpITTNpLVE2QVlDNkhUTkMzTWZBdmQ5ZVZlRGxMMVlzUzkwOGdjanNHeFVheFV1VlNfUXBjVkxLMElVNllIQ0hMSEVpZ21rT1p5VXdJVzEzNmxIOV9xSEhSVEg2anY5cm9WbXlGd1JWbFVkbE8tSVRtcTBoWERVZ0w1YUtmQzdoS3RLdDNtblh3OTJLX2RKYXpwaDJRNmU?oc=5",
+    "outlet": "Engadget",
     "topic": "Company watch",
-    "summary": "Neuralink wins FDA approval for pivotal implantable BCI trial DongA Science",
-    "date": "2026-11-27",
+    "summary": "Neuralink Receives FDA Approval For 'Pivotal' Brain Implant Trial In ALS Patients Engadget",
+    "date": "2026-11-26",
     "score": 22,
     "tags": [
      "Brain-computer interface",
@@ -14876,14 +14806,14 @@
       "key": "bci",
       "label": "Brain-computer interface",
       "matched": [
-       "bci"
+       "brain implant"
       ]
      }
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-28",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -14919,68 +14849,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-b1cdel",
-    "kind": "news",
-    "title": "FDA Clears Neuralink ALS Trial: What the Brain Implant Must Show",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjdXajJXaE5fRUxLbVFUVGFlN3I2eG9OQU1kTmVmSWNCaUl3SWZTZDBSM1RxTzQwcU1SQUlsOUFmc3hEUWYtMmM5M3ExZEdTRTRka1N3eUNpUTZuMk5IVC1Za3ZxaDhmc1RWdE1mMUdIdE5HVTZyUXZtbm1lYlRZUmFR?oc=5",
-    "outlet": "TechRepublic",
-    "topic": "Company watch",
-    "summary": "FDA Clears Neuralink ALS Trial: What the Brain Implant Must Show TechRepublic",
-    "date": "2026-11-27",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-27",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-ozy3w8",
-    "kind": "news",
-    "title": "Neuralink Receives FDA Approval For 'Pivotal' Brain Implant Trial In ALS Patients",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUlCdllXd0pXczBjNXJzV08xOGJ4RDZVVm5ITmRsbG9fSEZZa1l2SkV0RWlKZnlHT29ZM182UXM4dmpBUDlkVXZJV1BjakFCZXlyWlZUZG11dE1jYWw1eFlzWFhTcFFsWTNnTDFaQUI3cThWRjhIWU8tVGJpb3ByS2o2LXVxQzVuWV9pREt3?oc=5",
-    "outlet": "AOL.co.uk",
-    "topic": "Company watch",
-    "summary": "Neuralink Receives FDA Approval For 'Pivotal' Brain Implant Trial In ALS Patients AOL.co.uk",
-    "date": "2026-11-26",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-28",
-    "isNew": true,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-m33w5u",
     "kind": "news",
     "title": "Neuralink Shows a Trial Participant Playing GTA 6 With a Brain Implant",
@@ -15007,130 +14875,6 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-21",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-rjwh1t",
-    "kind": "news",
-    "title": "Neuralink Says FDA Cleared Its First Pivotal Brain Implant Trial",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXhBenQyQXg3NVo4RVFGdVdSSnhxSV83SnFSdWNZNENuV0M1UzVtUHJsaGJNc2xuRnBLZlVNcmpxTjF0MTFHam5qTzVFMEdTbXBnV3oxYUczYUNrcTZfVVZaU2ZONDZjcDZXb05rMGJtU1BEUnc1VmZKYmszZ01jSUthR0RfZ0NNN3lMUjlB?oc=5",
-    "outlet": "TeslaNorth.com",
-    "topic": "Company watch",
-    "summary": "Neuralink Says FDA Cleared Its First Pivotal Brain Implant Trial TeslaNorth.com",
-    "date": "2026-11-25",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-etgrdm",
-    "kind": "news",
-    "title": "Neuralink Participant Billy Plays GTA VI With His Brain Implant",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53SS1TNG4zNkh6cDZsSzdiNXhHQzhKcVVRQmhiUHhHQzJzT1ZVYmtnV0hxelhyTDc0S2FIWWdLQklrbFUyYWtCTnBkakdFd3YtMzdvMF84dDFrV3hXb3RYZGRqMU93cjBicmdWME9nUUQyb09hQmVHWnFiMnBsdw?oc=5",
-    "outlet": "Happy Gamer",
-    "topic": "Company watch",
-    "summary": "Neuralink Participant Billy Plays GTA VI With His Brain Implant Happy Gamer",
-    "date": "2026-11-24",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-24",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1m3cnhj",
-    "kind": "news",
-    "title": "Neuralink patient plays GTA VI using brain implant instead of controller",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQld3SUMwNDB6V3VyV0V1TFltdVpVcWlGeWtSOVBBUThRS0p2cElocE43ZzhXbGV1aklaWEswMGtkVkpCeDFROWRZLTJSNnkzX1gzaU1EZlBYRjVpQVJ2MTdzSWVlazE1M3VWbzQwMXhVS3FRV3ZnbF9HeFJoNkcyWEZFUXpFMG9KM1ljQ3Bvc2RyNGQwXzlaYzd5dENqWnNiTm52M3hjekc?oc=5",
-    "outlet": "Geo News",
-    "topic": "Company watch",
-    "summary": "Neuralink patient plays GTA VI using brain implant instead of controller Geo News",
-    "date": "2026-11-21",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-22",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1st2hak",
-    "kind": "news",
-    "title": "Elon Musk Shares Video of Paralysed Man Playing GTA 6 With His Mind Using Neuralink Brain Implant",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjNsVDVfWjlIMWhIaGlpMGpEM3BmMURxVG95dklrR3VqSnVhRGhCSjJpR3NfUUhqcEdPSGN5a1N2bUJPSVhhVWQtNldEZ0xRSnZqbFcxMnhQV0FUazVUQjNvNmh0V2o2Sk44aURsVlA5WC01bVVDcWFqbWxTbEZYNDRpUUkxQVJmeFRr?oc=5",
-    "outlet": "www.techtimes.co.uk",
-    "topic": "Company watch",
-    "summary": "Elon Musk Shares Video of Paralysed Man Playing GTA 6 With His Mind Using Neuralink Brain Implant www.techtimes.co.uk",
-    "date": "2026-11-22",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-22",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15260,13 +15004,13 @@
     "exploredNote": null
    },
    {
-    "id": "news-23ank8",
+    "id": "news-i5g5xp",
     "kind": "news",
-    "title": "Neuralink Wins FDA Clearance for Pivotal Trial, Implantable Brain-Computer Interface Nears Market Filing",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mQ3ZkTTlrSkJHY3ZLTGRlUXBxa0ZfT1V4Nm1SVWYtcWFtMF9CeU14dUdXMmRhMDE1dDBzSVBqV25NNFNKMDF2U2dHWTQxdGxjVlRpVllXZmk3YmthN2M3VkIwNUdfemdidElFYngtYS1SSG1lTGc?oc=5",
-    "outlet": "BigGo Finance",
+    "title": "Elon Musk’s Neuralink Wins FDA Clearance for Brain Implant Trial in Patients With ALS",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY1dyRV9pUmNQNlcwUGZKLUJhRC1rTGtOM3FNbVdLSHVnVkxaZkpmNEpIbVN1NHVoaVEwbDJuWVFFeHh4T09pTGhncm5EbG9xYVNFcGlwTkZyMGVBMU1SZjdDTllHSWNkcVFHdmEydkk4OFY3VVJISGxUM2dXLTJkT1JhbG1sOGdIekZZbE1Da25mUDExWFdwc1g4RnhIeTZPZ3huU01GdGRoLUJfNnFUQXRkempwVzlwWmFDbmczVENxb0hpbE1qSnN3U1h1OFoxSklOaG1ZZDVDN1Bs?oc=5",
+    "outlet": "TradingView",
     "topic": "Regulatory",
-    "summary": "Neuralink Wins FDA Clearance for Pivotal Trial, Implantable Brain-Computer Interface Nears Market Filing BigGo Finance",
+    "summary": "Elon Musk’s Neuralink Wins FDA Clearance for Brain Implant Trial in Patients With ALS TradingView",
     "date": "2026-11-26",
     "score": 22,
     "tags": [
@@ -15279,7 +15023,7 @@
       "key": "bci",
       "label": "Brain-computer interface",
       "matched": [
-       "brain-computer interface"
+       "brain implant"
       ]
      }
     ],
@@ -15322,77 +15066,222 @@
     "exploredNote": null
    },
    {
-    "id": "news-1oqgj6d",
+    "id": "news-1ecc7wo",
     "kind": "news",
-    "title": "Neuralink Wins FDA Clearance for LINK Brain Implant Study on November 25",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IaTBuc1gxanlfdTdjdWZyM19kWEtmb1FRS21XdHU1MXpvenpiUmZqSTlVUTVPN0V1LUNJQWN1ZTN0Rlh3cFJJTmpzNnE0RnZmaXZvbDFzSFJtTlhY?oc=5",
-    "outlet": "Cryptonews.net",
-    "topic": "Regulatory",
-    "summary": "Neuralink Wins FDA Clearance for LINK Brain Implant Study on November 25 Cryptonews.net",
-    "date": "2026-11-26",
-    "score": 22,
+    "title": "NervGen wins FDA Breakthrough Therapy designation for NVG-291 in chronic spinal cord injury",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcGdsQ05SVDlfRHdqeDVnX3hSUGRfbzYwY0FZanlBcVFESXZsc0l6ek1zZ2dabFJGclBjWmlYV0NkVkxyWGFoZmZoYlBkOW5MbG9fRVhCLUlnVmM3eTFINXg2aGhPcVU0MENrcmdodW1MSng5ZTBqaXN5blZ5dmJKQlF0aUpELS1xTm9jTHJCNmxvVlhzSjI2R0I4VEVzanV6VHRXZ3JYN0dfRjYyQW9mZWdfQnpQd1U4S09fc3FQenpQQ1k?oc=5",
+    "outlet": "Dealroom",
+    "topic": "Technology",
+    "summary": "NervGen wins FDA Breakthrough Therapy designation for NVG-291 in chronic spinal cord injury Dealroom",
+    "date": "2026-11-15",
+    "score": 21,
     "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
+     "Chronic injury",
+     "Watchlist: NervGen"
     ],
     "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
+    "matchedPriorities": [],
     "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-27",
+    "why": "Surfaced for chronic.",
+    "firstSeen": "2026-11-15",
     "isNew": false,
     "explored": false,
     "exploredNote": null
    },
    {
-    "id": "news-1gexuv6",
+    "id": "news-3wntbn",
     "kind": "news",
-    "title": "Neuralink Wins FDA Approval for a Pivotal ALS Trial of Its Brain Implant",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTktnYjlOTmQwUFd4N1dsOEQtcTZPSG93RUdEWFA4RldQbEdLUXRaWUhPaFlhWWx5RWhHanV6TVFEOU9oVVg3ZE00by11eS1hUkJSMEpBZ3VReFBubUNhaTdycS10ZHJuSjMzUTJZMGxrWU9Sd3dySXBGTkxlR1Y1Zlo4VF9HU19Gc29zYndaVGxxOEtSd1QtYnZWaFctYVpNRVE?oc=5",
-    "outlet": "Startup Fortune",
-    "topic": "Regulatory",
-    "summary": "Neuralink Wins FDA Approval for a Pivotal ALS Trial of Its Brain Implant Startup Fortune",
-    "date": "2026-11-26",
-    "score": 22,
+    "title": "NervGen Receives FDA Breakthrough Therapy Designation for NVG-291 in Chronic Spinal Cord Injury",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPblpwTEcyZ1JwSjRaWlJ6MlhkdjhqUEgwVkp4aTdKU3RsRU9uY0M4VTJGeWVnMThqeXhncWhfQ0ZVLXZXYmI1dU9EeGJhNWN2REZ0dm1WcmVZNEtFNkRweFJVQXprRVZ0dHoyMUFpdlRGaFowaUM1V3NxZUxCOERMM0xIdGh1aHV2WEQ3TVRhMUVjYm9JV2ZHdm5aUWRPOXdPQVlDZlhJUWFqb2txc3lRRDJhdXZqUWpzaTJ0U1ctMW9SVUhGTm9lWDJKakxmUjJ2U2Q1d0x4X2w2dUl0T1JwRDNFelE0ZDE0S1hKWmdxU2VPQW9nY3pNUHNpdElNUdIBgwJBVV95cUxOSG5OZkZVOGpsZk5oNDV1WklwZHRlRWFLTUdUYTN3X3hvSkZMME4yRkt5TXYzQW9zOVluZ3QwWTktdm9iZEJ6eWtqRFc1OTBVV3l2UVdRWFpnUnFreTVia29wdzdWYlIyOENvWXNxM2taTVBfTTY4NFFpa0tTcFVsaDZ3dW1xTFlJT3VIWUtfb2pweUVDVTVpUlp2LXZibmdJeU42WjBaaWZsdWkzcUNjUHJqTTBOcGtKWDZhOHVOWUVKVDNEeFdYdjBHN2ZKaXNTV2pUVXRhWVFGVTUtTEVCUUhiejRETnJTbk1fTF8zZkNsVU9YOU9PRGl3Zk5zaDl1UVlR?oc=5",
+    "outlet": "The Manila Times",
+    "topic": "Technology",
+    "summary": "NervGen Receives FDA Breakthrough Therapy Designation for NVG-291 in Chronic Spinal Cord Injury The Manila Times",
+    "date": "2026-11-12",
+    "score": 21,
     "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
+     "Chronic injury",
+     "Watchlist: NervGen"
     ],
     "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
+    "matchedPriorities": [],
     "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
+    "why": "Surfaced for chronic.",
+    "firstSeen": "2026-11-12",
     "isNew": false,
     "explored": false,
     "exploredNote": null
    },
    {
-    "id": "news-bw1zpo",
+    "id": "news-jh2393",
     "kind": "news",
-    "title": "Neuralink gets FDA approval for LINK, first US pivotal brain implant trial",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMnJ5UExyYm5MT2RnWnZUZTRGcjN6MThQdk81ejlkZ1J0c0VMQmlKTWJuc19WNzlZLXRNMmdFcV9hY0xvak8zMFZVbklnTkw3YkdkU25LZXpQZi1SWjBRWlUzZmVzOFpLRjMtdUJMWFgtdEJlbmNuZml4SVVXdnRHSWtiV21GTGxtOE9fQ1IxNXNoVEVNZEpjNmhB?oc=5",
-    "outlet": "MLQ.ai",
-    "topic": "Regulatory",
-    "summary": "Neuralink gets FDA approval for LINK, first US pivotal brain implant trial MLQ.ai",
-    "date": "2026-11-25",
-    "score": 22,
+    "title": "NervGen Kicks Off Pivotal Phase 3 Test of NVG-291 in Chronic Spinal Cord Injury",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXVvWlZYaXdEVHRFSjdDd09IN0F1Zk93anVDM0JiUHhvNkVzZm1VMkdUalFzNmhaUVJ1X2hVX2ctdEQxWHpNQTZOWjFOaHEzVnhIQW1XcHNXZEtpbTJWb3Jaajl5VEQxeVpFQlJHblpWUUhiYWQ3Z1FHWDVFX3Bhek15R0FOZl9JT1k3dF9lNVVleFpEVjMxay1FRzdiZTUwRmU1emVzSlNhd3ZtQjFYUmxJaDRXTUN3ekJZdl9WWHFxNjJwOXdxdEI5NkxVRXNwNi1z?oc=5",
+    "outlet": "Streetwise Reports",
+    "topic": "Company watch",
+    "summary": "NervGen Kicks Off Pivotal Phase 3 Test of NVG-291 in Chronic Spinal Cord Injury Streetwise Reports",
+    "date": "2026-10-16",
+    "score": 21,
+    "tags": [
+     "Chronic injury",
+     "Watchlist: NervGen"
+    ],
+    "flags": [],
+    "matchedPriorities": [],
+    "eligible": true,
+    "why": "Surfaced for chronic.",
+    "firstSeen": "2026-10-17",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1r2ebsi",
+    "kind": "news",
+    "title": "An East High student with quadriplegia is using adaptive tools to create beautiful pottery",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOTl5aWlUTjdRQ0E1U2U5eFdGb1Q5QXA1SzBXbFlRZXpMRGtwYjNLZVF2eHp0ZVI3aERldHRNSS1EVDh5UFFNLWppbWRPVWkyNkpyMUlJVVRKYlk1Z1RIYU9Ga1RMUUZ1Q0VldnRZQV9tOExBQ1FHNUtLWmZZM3NCRWZfWExqLTJkYXpiSXBGa2tvTGxiZ1lXOHo1Q1BheEpMd2JyUDJPLTJoLUNacnZ2U1Fra0NNRi1OekJCVmhYdEdaX1BqLXZqNGI0R1N6VnJ3ZGhVYTJ3?oc=5",
+    "outlet": "Alaska's News Source",
+    "topic": "Technology",
+    "summary": "An East High student with quadriplegia is using adaptive tools to create beautiful pottery Alaska's News Source",
+    "date": "2026-11-19",
+    "score": 20,
+    "tags": [
+     "Cervical / tetraplegia"
+    ],
+    "flags": [],
+    "matchedPriorities": [],
+    "eligible": true,
+    "why": "Surfaced for cervical-level.",
+    "firstSeen": "2026-11-20",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-155c18q",
+    "kind": "news",
+    "title": "Functional electrical stimulation-assisted cycling therapy with virtual reality biofeedback for functional recovery in people with chronic spinal cord injury: a feasibility case series",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04cEdFcGZhQ2ttaHB0QkROY1owVkg1NmNJZDc2NjZleFFHNS13NERsVnljQXNpZU9abU1VWUtKUkpLQzdUOFVvSkt5dzBhbVRzUjNuXzczSkNzS3NJM0lz?oc=5",
+    "outlet": "Nature",
+    "topic": "Technology",
+    "summary": "Functional electrical stimulation-assisted cycling therapy with virtual reality biofeedback for functional recovery in people with chronic spinal cord injury: a feasibility case series Nature",
+    "date": "2026-11-14",
+    "score": 18,
+    "tags": [
+     "Activity-based rehab & exoskeleton",
+     "Chronic injury"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "rehab",
+      "label": "Activity-based rehab & exoskeleton",
+      "matched": [
+       "functional electrical stimulation"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for activity-based rehab & exoskeleton, chronic.",
+    "firstSeen": "2026-11-15",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1a36h8p",
+    "kind": "news",
+    "title": "Synchron halts BCI trials after device fails to perform as expected",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGJZMldTRnNEUUlhWGt5VndjS2Iwbi1DZ2ZQX25hdjVCbDVCcTFhcnRiV1JEaW03X3VyM3h1ZVZtbzR3VUNsendwcnJZcXpVbDlNcV8wYUJjYmdUWGlacUQwQWJMc0FCcmY5WTdCc2FHbjJwR3IwdE9icnN5U3F5aEt4ejhnLVRoSzhMbkU5Q1YtMVB2UENjaE1Ga1lYTWc5X01mWFNaTkRoMm8tdG5WYzJrTHg?oc=5",
+    "outlet": "MassDevice",
+    "topic": "Company watch",
+    "summary": "Synchron halts BCI trials after device fails to perform as expected MassDevice",
+    "date": "2026-11-12",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Synchron"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "bci"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-13",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1ds7oyu",
+    "kind": "news",
+    "title": "Synchron Pauses Trials of Its Brain Implant Due to Performance Issues",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMERPTy04TnV2RlFmTHBlZ1BpY0NfTkNtaXA3NWkySzE1dFdsRFhLWjEwZGtyN3dnTXFXUktZRTJWcmdBbW5oRUlyR1FRaTNaT0RSTW9jWk15bUJneHNvR1RtM0cweHRuV2hZb09Rc2hOeDVmUlFra0I3dXhWQ19KQnlhMndKRnJMWUVMbnlaS1FMcngxTzcxNDBVUk13bW8?oc=5",
+    "outlet": "WIRED",
+    "topic": "Company watch",
+    "summary": "Synchron Pauses Trials of Its Brain Implant Due to Performance Issues WIRED",
+    "date": "2026-11-12",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Synchron"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-12",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1of74as",
+    "kind": "news",
+    "title": "FDA Grants Breakthrough Status to NervGen Spinal Cord Therapy in First for Chronic Injury",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX0FySlFmNGRfVThnaDZlT18td0Q2X0hRSXE3QXFZV3hxalZSX2pZbFVGNkloMDNTdGdpQ0FHbWxlNEZJeFZhanU0SjVaNU5OaGM2WHQwQlFCRG9Vc0pHTDhqczd5a1ZodkFEN3ZBQkpRRkhTaUphQ2hiYTl6Umt6Mld3TjUwWjJ2NDZTU0QwS0FZUDVPZlZzVUtfdmJQNTg2?oc=5",
+    "outlet": "theopenpress.in",
+    "topic": "Company watch",
+    "summary": "FDA Grants Breakthrough Status to NervGen Spinal Cord Therapy in First for Chronic Injury theopenpress.in",
+    "date": "2026-11-13",
+    "score": 18,
+    "tags": [
+     "Chronic injury",
+     "Watchlist: NervGen"
+    ],
+    "flags": [],
+    "matchedPriorities": [],
+    "eligible": true,
+    "why": "Surfaced for chronic.",
+    "firstSeen": "2026-11-13",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-myykdk",
+    "kind": "news",
+    "title": "Beyond Neuralink: The Race To Turn Brain Implants Into A Billion-Dollar Business",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ3hWWEVZa0tJamFMbGlvRmlLZk4xUU5oSWkxQS12dlNjN3JVMjZPUXFzSkk3S2dSV2RCSEFUUFNNUURTYnBRcTNFay1xSnJDT25OODU5d21pX25tNDduaUNTbU9XdEYzckJCZ0NBU0ZTVk1DWkZqRHNfMHFSOFg4Q21aZ3FOWXJyc0g0dnBYcl8xTUtYVjZPMFd4S29wRU03OWRUNDlXQUgwMksteW8yemhmNmtVYlFWMjA3WGNnSG5QYUF3ZXMxN1BlSW5ZWmpuQ2g0?oc=5",
+    "outlet": "Forbes Middle East",
+    "topic": "Company watch",
+    "summary": "Beyond Neuralink: The Race To Turn Brain Implants Into A Billion-Dollar Business Forbes Middle East",
+    "date": "2026-10-28",
+    "score": 18,
     "tags": [
      "Brain-computer interface",
      "Watchlist: Neuralink"
@@ -15409,7 +15298,91 @@
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
+    "firstSeen": "2026-10-31",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-q30i4m",
+    "kind": "news",
+    "title": "Elon Musk says Neuralink’s brain implants could help people with paralysis and blindness",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVNyTUQzVnZlM1J6LWZPTmt6Yk9aWjdhV3JWWTdqVGNkSUw5aURaeVJyS1ZUMHdBR0NEeXN5Z2E0b240Ym0zcnBjZTdPUzNrOTRYY3pvdWFZa3liSkRlZXNQTEN4N0x5V3VtbWRUdHNiM2M4MTk5UHpUb0JuYzdWU1Yxa3Z4Nkljb3VwLVhYaWlIYW56Q2UyeWVldWJIZnRocmV6VkRnYzFYSDBFQ2hlV21CLTBOWTd4S3RMU0l2OUttdVpJX2RLaGQ1WXk?oc=5",
+    "outlet": "Digital Trends",
+    "topic": "Regulatory",
+    "summary": "Elon Musk says Neuralink’s brain implants could help people with paralysis and blindness Digital Trends",
+    "date": "2026-10-30",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-10-31",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1eag334",
+    "kind": "news",
+    "title": "Stem cell - Neural, Regeneration, Differentiation",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fUE95c1dFRFVNZnJZUGowYXZJWEx1VVdWeko3YWhkcDRWTXVhLS1OWEtZcEl0VHBVeVFRQlpmVGRaQ05xQno4cWFwOFQwUHdONlR6SVgyZUFGdDlHVUxzRnlKdVpzMDRJeWVNTmRaOA?oc=5",
+    "outlet": "Britannica",
+    "topic": "Technology",
+    "summary": "Stem cell - Neural, Regeneration, Differentiation Britannica",
+    "date": "2026-11-23",
+    "score": 17,
+    "tags": [
+     "Regenerative / cell therapy"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "regen",
+      "label": "Regenerative / cell therapy",
+      "matched": [
+       "stem cell",
+       "regeneration"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for regenerative / cell therapy.",
+    "firstSeen": "2026-08-17",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-iea5sk",
+    "kind": "news",
+    "title": "NervGen advances Phase 3 trial for spinal cord injury drug NVG-291 with FDA Breakthrough Therapy status",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWRmQUhQam5NR3p0QThQNFVZbDhmQW15b2c5R0tFYTRMZTAwV2lMV29PRFcySm5HQjVVVklHSWFtdUotQnplT1VjVy0wSnREWE1jMFowTE5lc0ZZZTJpQl9kd2JvQVNqcFlDUUxTdmxMWG5PUHdpVHo5Y2ptR2I4ZDUyOGN3WFQ4ZGRqcE5leG1IWDlaYkxR?oc=5",
+    "outlet": "Pluang",
+    "topic": "Company watch",
+    "summary": "NervGen advances Phase 3 trial for spinal cord injury drug NVG-291 with FDA Breakthrough Therapy status Pluang",
+    "date": "2026-11-16",
+    "score": 17,
+    "tags": [
+     "Watchlist: NervGen"
+    ],
+    "flags": [],
+    "matchedPriorities": [],
+    "eligible": true,
+    "why": "Matched a general spinal cord injury search.",
+    "firstSeen": "2026-11-16",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15440,19 +15413,19 @@
     "linkStatus": "unverified",
     "recentNews": [
      {
-      "title": "ATL United players try adaptive gaming at Shepherd Center - FOX 5 Atlanta",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CYWg3ODhKMVFwcXdIRVJLamxZdXJ1NEZaT0w0SGkzRnUtNlhJNEJiYlBvOWtLOC1rdzdsQW9lYmxUQmM5UHB4TkdQQzhmRnJBZGpkOUtSSU96RzRPZHpWZG1EX2zSAWpBVV95cUxNZEtxanJYWng5MmpKbUJNMVlZRlF4aE5LUUh2QTRJbWx6YmItbHVFdHRmRFEzM3NKOWI2d0lUakhkQnVoVUlFRERHZnUxejhjY3BiMDVjczBkWF9JYWpaSlhhdFVEQUgxS0JR?oc=5",
-      "date": "2026-08-31"
-     },
-     {
       "title": "Doctoral student pursues passions in the classroom and the pool - Mercer University",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU21DWFN4ck56NGx2RzlQYXdSUTlnOVlBbFh6ZFZBV3poYUVzTVhxYVR6TzF6U0hkVC1OUjhuSG5EQnlhNllXZGNZczZ1ZWhFRlpmemEydDZaQTZnQWw2TG9xajhhaEhHR3VhdzB3azBRSzR4M19LUUUyZ1VrdUZFTlk5cWdzcmF1THVqeDF3enk?oc=5",
       "date": "2026-09-08"
      },
      {
-      "title": "Free Atlanta rehabilitation clinic gives uninsured Georgians a chance to recover after devastating injuries - 11Alive.com",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNeTB3LUdmNXpOM3p6dFg4Zk9pUG1FS1NRTXQtZTgzaFJja19tX1ZCVDlGNTdUWGJxZlQxaW9iRnkzQjU5R05IQ2JwZDFqSjYyUkIxaGgtV205SU5ETWNLNjdmMDZheHRUbS1VV0hGN0Q1ME5GWVl1NlJRRmxKUDIyc05fVlRiZXRZZ0E2LTgyRm00THF2ek44dExvSUExSlVSNmtYeGk0dWxyMzF1MHExYjlGczZiZ1VIREZRTjN5TnJ3NDdpZU5aSEZFQldEWTBvRVFLVFVuRzlxMU1zWlNuTkROSElxRkREaEpXQ05XWmx0LXh5R3Y1Wm8xdG5DVTNsQ1BlYjkwTXRDVUh0ZUtXUTVVdmJmVktsNG1z?oc=5",
-      "date": "2026-11-17"
+      "title": "When Survival Is Only the Beginning | Rafik Hariri Institute for Computing and Computational Science & Engineering - Boston University",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51bTdsQzRtRFpnN0FQdzQ1QnF5ak9SaUxseGhUZkxsYjY0SjV1dVg4dWVva040Wjg2azE3cm5kaFhGTmZlVjA2UDFPU3Rid184VmRHcThWU1VIQXFQZGRoSm14TEJabXhZMnNlZmFGT09OeWFERzZaVHV3?oc=5",
+      "date": "2026-09-23"
+     },
+     {
+      "title": "Ski-A-Rees athlete gives back through injury recovery journey - Your Observer",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYS1IdW92cDFWU3JxLUJLTzZYNHBMS0VROXh5RWU5ZW53a0I3VTMtLVRySExjamJBcmU0UGJHd24xXzl4czdxOVZ5SDI2Z1JZYmJwZ2xKRllrQjRiOVBWcHRHOG1Ed2NaNW5LVWF3enU0a3BRX0s4eDd3NzdlSm1hNFVvbnNqNm42aFhuV1lFZWxjdDA?oc=5",
+      "date": "2026-10-16"
      }
     ],
     "date": null,
@@ -15535,9 +15508,9 @@
       "date": "2026-09-24"
      },
      {
-      "title": "Specialized rehabilitation team helps child reach milestones at Kennedy Krieger - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOG1oV2FGUUpOY0o5d3JlckthUTZDT2VjcWZ6QWxFQWtIUVEyT2ZRUGstTk9GdU1VQ0lWVXRSOU8zV0tjY2k2Q3JHcU56VGFHOUxDZVB2QnNTNjRVdXQyZXpaMHExM0QxbldMemRGVy0wMFAydUdBYnlhZTFTLTZiMWktWGE5bk9HRVNTdWZacGxfWFZRRUUwZ2tTV2Q0M1duU20xb1ZJSXRSM2poTC1LQWVvVmZESGFERnN3eg?oc=5",
-      "date": "2026-08-31"
+      "title": "After Being Diagnosed with Cancer and a Spinal Cord Injury, 6-Year-Old Refuses to Give Up - People.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZGxJZWkzVGM2UTBJTkluLVNQWmZhWHdHYkE2WlZpelJTaUs5UnkxcnlGdmVsbVdmUXhYYlNnbDVMSWRmWG5HWjAyZWZEZi1CbTZGQl9GZkNZVi1HczRiQnF2OFVQSm9scElaYmpHcVVlUGp4emxkSjM5LTRYY3UxdjRUclVRYlZuekxPbUJDX1poc19QV0djWUctN2o?oc=5",
+      "date": "2026-09-01"
      }
     ],
     "date": null,
@@ -15680,9 +15653,9 @@
       "date": "2026-10-13"
      },
      {
-      "title": "Back or spine problems: Which specialist should you see? - Mayo Clinic News Network",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNelJBSE9NbTM2aDV6SVcxN3c2OVNSSUpUOXE2bGtaWktKbjZvczNic1dHeHlBZjRrLWJaQ2dQZ2plSzNXSmJlRmpTNjl2cGU4blJBU0ZMN29NTlE4SG04S2c1TWNGSlJ0SHZZQVNsaktGdW9tekZMdEtndXJ1eG8teks5NExubDJfREZJRmRpVjlXNElaT2I3S0pQLU5SUXN5clV6MHUySXA1VlhGc1JNTTJB?oc=5",
-      "date": "2026-10-07"
+      "title": "Longtime Mellencamp Guitarist Back on Stage After Mayo Clinic Team Finds Rare Cause of Mobility Loss | Newswise - Newswise",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZzJ3S04tdi01NHc5OWl1TThUTTZlcGZRUnNwZHpMVmp0Yk5ETVhqXzl0aHNOYnF5QmZsNmYtMlhwdTNNSDZrelQ0bHdIeVRPWV9IRW1hUnFNbFAydEZuLVFFcW5FZkhNaS1zY0g2bVo3bmFER2xaRUtqX3ZNd2Y3NVpqX0xKZWUxUEFGZFotdHJoWnRWTWtzQWp4ZUhTVFpMVWdES3FKMGV3bnhFUF9HTVloYWRjeFBMbjg3Y2RId0hQaGxvdm81a2M4dXNPMUnSAc8BQVVfeXFMT2cyd0tOLXYtNTR3OTlpdU04VE02ZXBmUVJzcGR6TFZqdGJORE1Yal85dGhzTmJxeUJmbDZmLTJYcHUzTUg2a3pUNGx3SHlUT1lfSEVtYVJxTWxQMnRGbi1RRXFuRWZITWktc2NINm1aN25hREdsWkVLal92TXdmNzVaal9MSmVlMVBBRmRaLXRyaFp0Vk1rc0FqeGVIU1RaTFVnREtxSjBld254RVBfR01ZaGFkY3hQTG44N2NkSHdIUGhsb3ZvNWtjOHVzTzFJ?oc=5",
+      "date": "2026-11-05"
      }
     ],
     "date": null,
@@ -15815,7 +15788,7 @@
     "kind": "center",
     "title": "AASDAP / Walk Again Project",
     "summary": "Long-running brain-machine-interface and rehabilitation project in chronic paraplegia and tetraplegia.",
-    "linkStatus": "unreachable",
+    "linkStatus": "ok",
     "recentNews": [],
     "date": null,
     "score": 0,
