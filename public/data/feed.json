@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T18:45:33.022Z",
- "date": "2026-12-04",
+ "generatedAt": "2026-12-05T18:38:27.735Z",
+ "date": "2026-12-05",
  "profile": {
   "displayName": "",
   "siteTitle": "SCI Research Desk",
@@ -19,7 +19,6 @@
   },
   "lines": [
    "No new open studies since yesterday.",
-   "1 new paper.",
    "3 new technology items."
   ],
   "closingSoon": [
@@ -44,7 +43,7 @@
    "newOpenTrials": 0,
    "ageBlocked": 45,
    "papers": 60,
-   "newPapers": 1,
+   "newPapers": 0,
    "news": 45,
    "newNews": 3,
    "centers": 12,
@@ -2014,78 +2013,6 @@
     "exploredNote": null
    },
    {
-    "id": "NCT07887373",
-    "kind": "trial",
-    "title": "Transcutaneous Spinal Cord Stimulation for Blood Pressure Augmentation Immediately After Spinal Cord Injury",
-    "officialTitle": "Transcutaneous Spinal Cord Stimulation for Blood Pressure Augmentation in the Hyperacute Setting of Spinal Cord Injury, a Feasibility Trial",
-    "url": "https://clinicaltrials.gov/study/NCT07887373",
-    "summary": "In the treatment of spinal cord injury (SCI) patients in the hyperacute setting, it is imperative to closely control mean arterial pressure (MAP) to ensure adequate spinal cord perfusion in the absence of properly functioning autonomic innervation. Standards of care in literature have historically been to maintain a mean arterial pressure of 85-90 mmHg for 5-7 days after injury. Currently in the ICU setting, this is typically performed using intravenous vasopressors like norepinephrine. Although effective, vasopressors carry risks including arrhythmias, peripheral ischemia, and prolonged ICU management. Transcutaneous spinal cord stimulation (tSCS) has emerged as an alternative method for blood pressure augmentation in SCI patients, recently completing a clinical trial in chronic SCI patients with incredibly promising results. tSCS has yet to be trialed in the ICU setting, but it is…",
-    "conditions": [
-     "Spinal Cord Injury Cervical",
-     "Spinal Cord Injuries (SCI)",
-     "Spinal Cord Injury (SCI), Initial Encounter"
-    ],
-    "interventions": [
-     "DEVICE: Spinal Cord Stimulation"
-    ],
-    "sponsor": "Markey Olson",
-    "status": "NOT_YET_RECRUITING",
-    "phase": "NA",
-    "studyType": "INTERVENTIONAL",
-    "enrollment": 20,
-    "minAge": 18,
-    "maxAge": null,
-    "stdAges": [
-     "ADULT",
-     "OLDER_ADULT"
-    ],
-    "sex": "ALL",
-    "date": "2026-10-21",
-    "startDate": "2026-12-01",
-    "completionDate": "2027-12-31",
-    "locations": [],
-    "countries": [],
-    "contact": {
-     "name": "Markey Olson, PhD",
-     "email": "neuromodulationresearch@commonspirit.org",
-     "phone": "602-406-5944"
-    },
-    "eligibilityText": "Inclusion Criteria: * able to undergo tSCS testing without interruption of clinically indicated treatment * age ≥18 years * confirmed acute traumatic SCI * ICU admission * ongoing arterial blood pressure monitoring * and treating physician approval for participation Exclusion Criteria: * hemodynamic instability requiring active vasopressor escalation * unstable cardiac arrhythmia, implanted electrical devices such as pacemakers or defibrillators * open wounds or skin breakdown at electrode sites * pregnancy * inability to safely position stimulation electrodes * or any condition judged by the treating team to make participation unsafe",
-    "score": 55,
-    "tags": [
-     "Spinal cord stimulation",
-     "Autonomic / blood pressure / bladder / bowel",
-     "Cervical / tetraplegia",
-     "Chronic injury",
-     "Age OK (no upper limit)"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "transcutaneous spinal",
-       "spinal cord stimulation",
-       "scs"
-      ]
-     },
-     {
-      "key": "auto",
-      "label": "Autonomic / blood pressure / bladder / bowel",
-      "matched": [
-       "blood pressure"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation and autonomic / blood pressure / bladder / bowel, cervical-level, chronic.",
-    "firstSeen": "2026-10-21",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "NCT05157282",
     "kind": "trial",
     "title": "Spinal Cord Stimulation for Functional Recovery in Humans With Tetraplegia",
@@ -3074,6 +3001,78 @@
     "eligible": true,
     "why": "Surfaced for hand & arm function and spinal cord stimulation, cervical-level, chronic.",
     "firstSeen": "2026-07-28",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "NCT07887373",
+    "kind": "trial",
+    "title": "Transcutaneous Spinal Cord Stimulation for Blood Pressure Augmentation Immediately After Spinal Cord Injury",
+    "officialTitle": "Transcutaneous Spinal Cord Stimulation for Blood Pressure Augmentation in the Hyperacute Setting of Spinal Cord Injury, a Feasibility Trial",
+    "url": "https://clinicaltrials.gov/study/NCT07887373",
+    "summary": "In the treatment of spinal cord injury (SCI) patients in the hyperacute setting, it is imperative to closely control mean arterial pressure (MAP) to ensure adequate spinal cord perfusion in the absence of properly functioning autonomic innervation. Standards of care in literature have historically been to maintain a mean arterial pressure of 85-90 mmHg for 5-7 days after injury. Currently in the ICU setting, this is typically performed using intravenous vasopressors like norepinephrine. Although effective, vasopressors carry risks including arrhythmias, peripheral ischemia, and prolonged ICU management. Transcutaneous spinal cord stimulation (tSCS) has emerged as an alternative method for blood pressure augmentation in SCI patients, recently completing a clinical trial in chronic SCI patients with incredibly promising results. tSCS has yet to be trialed in the ICU setting, but it is…",
+    "conditions": [
+     "Spinal Cord Injury Cervical",
+     "Spinal Cord Injuries (SCI)",
+     "Spinal Cord Injury (SCI), Initial Encounter"
+    ],
+    "interventions": [
+     "DEVICE: Spinal Cord Stimulation"
+    ],
+    "sponsor": "Markey Olson",
+    "status": "NOT_YET_RECRUITING",
+    "phase": "NA",
+    "studyType": "INTERVENTIONAL",
+    "enrollment": 20,
+    "minAge": 18,
+    "maxAge": null,
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "sex": "ALL",
+    "date": "2026-10-21",
+    "startDate": "2026-12-01",
+    "completionDate": "2027-12-31",
+    "locations": [],
+    "countries": [],
+    "contact": {
+     "name": "Markey Olson, PhD",
+     "email": "neuromodulationresearch@commonspirit.org",
+     "phone": "602-406-5944"
+    },
+    "eligibilityText": "Inclusion Criteria: * able to undergo tSCS testing without interruption of clinically indicated treatment * age ≥18 years * confirmed acute traumatic SCI * ICU admission * ongoing arterial blood pressure monitoring * and treating physician approval for participation Exclusion Criteria: * hemodynamic instability requiring active vasopressor escalation * unstable cardiac arrhythmia, implanted electrical devices such as pacemakers or defibrillators * open wounds or skin breakdown at electrode sites * pregnancy * inability to safely position stimulation electrodes * or any condition judged by the treating team to make participation unsafe",
+    "score": 51,
+    "tags": [
+     "Spinal cord stimulation",
+     "Autonomic / blood pressure / bladder / bowel",
+     "Cervical / tetraplegia",
+     "Chronic injury",
+     "Age OK (no upper limit)"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "transcutaneous spinal",
+       "spinal cord stimulation",
+       "scs"
+      ]
+     },
+     {
+      "key": "auto",
+      "label": "Autonomic / blood pressure / bladder / bowel",
+      "matched": [
+       "blood pressure"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation and autonomic / blood pressure / bladder / bowel, cervical-level, chronic.",
+    "firstSeen": "2026-10-21",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -12240,7 +12239,7 @@
     "eligible": true,
     "why": "Surfaced for hand & arm function and brain-computer interface, cervical-level.",
     "firstSeen": "2026-12-04",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -12788,54 +12787,6 @@
     "exploredNote": null
    },
    {
-    "id": "PMID42939389",
-    "kind": "paper",
-    "title": "A Comprehensive Narrative Review on Autonomic Nervous System Pathophysiology in Spinal Cord Injury and the Use of Invasive and Non-Invasive Electrical Stimulation for Recovery.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42939389/",
-    "doi": "10.3390/brainsci16101139",
-    "journal": "Brain sciences",
-    "authors": [
-     "Sánchez-Lastra KY",
-     "Attie-Harari R",
-     "Castillo-Cuadros MF",
-     "Cuellar CA"
-    ],
-    "authorLine": "Sánchez-Lastra KY, Attie-Harari R, Castillo-Cuadros MF et al.",
-    "pubType": "Journal Article, Review",
-    "date": "2026-10-21",
-    "summary": "Spinal cord injury (SCI) significantly reduces both quality of life and life expectancy due to the loss of motor and sensory function, as well as its impact on autonomic dysfunction (AD). Complications related to AD include impaired sphincter control and thermoregulation, orthostatic hypotension, respiratory difficulties, sexual dysfunction, and gastrointestinal complications, among others. These complications limit physical rehabilitation capacities, exacerbating SCI-related challenges and increasing healthcare costs. Currently, no effective clinical treatments exist to restore impaired autonomic neural control. However, invasive and non-invasive neuromodulation strategies such as epidural spinal cord stimulation (eSCS) and transcutaneous spinal cord stimulation (tSCS), respectively, have demonstrated promising results in improving autonomic function. Despite these advances, drawing…",
-    "score": 27,
-    "tags": [
-     "Spinal cord stimulation",
-     "Autonomic / blood pressure / bladder / bowel"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "transcutaneous spinal",
-       "spinal cord stimulation",
-       "neuromodulation"
-      ]
-     },
-     {
-      "key": "auto",
-      "label": "Autonomic / blood pressure / bladder / bowel",
-      "matched": [
-       "orthostatic hypotension"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation and autonomic / blood pressure / bladder / bowel.",
-    "firstSeen": "2026-10-27",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "PMID42874090",
     "kind": "paper",
     "title": "A Novel Case Report of Closed-Loop Spinal Cord Stimulation for Neuropathic Pain in Cervical Spinal Cord Injury.",
@@ -13296,6 +13247,54 @@
     "eligible": true,
     "why": "Surfaced for autonomic / blood pressure / bladder / bowel, cervical-level.",
     "firstSeen": "2026-10-13",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "PMID42939389",
+    "kind": "paper",
+    "title": "A Comprehensive Narrative Review on Autonomic Nervous System Pathophysiology in Spinal Cord Injury and the Use of Invasive and Non-Invasive Electrical Stimulation for Recovery.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42939389/",
+    "doi": "10.3390/brainsci16101139",
+    "journal": "Brain sciences",
+    "authors": [
+     "Sánchez-Lastra KY",
+     "Attie-Harari R",
+     "Castillo-Cuadros MF",
+     "Cuellar CA"
+    ],
+    "authorLine": "Sánchez-Lastra KY, Attie-Harari R, Castillo-Cuadros MF et al.",
+    "pubType": "Journal Article, Review",
+    "date": "2026-10-21",
+    "summary": "Spinal cord injury (SCI) significantly reduces both quality of life and life expectancy due to the loss of motor and sensory function, as well as its impact on autonomic dysfunction (AD). Complications related to AD include impaired sphincter control and thermoregulation, orthostatic hypotension, respiratory difficulties, sexual dysfunction, and gastrointestinal complications, among others. These complications limit physical rehabilitation capacities, exacerbating SCI-related challenges and increasing healthcare costs. Currently, no effective clinical treatments exist to restore impaired autonomic neural control. However, invasive and non-invasive neuromodulation strategies such as epidural spinal cord stimulation (eSCS) and transcutaneous spinal cord stimulation (tSCS), respectively, have demonstrated promising results in improving autonomic function. Despite these advances, drawing…",
+    "score": 23,
+    "tags": [
+     "Spinal cord stimulation",
+     "Autonomic / blood pressure / bladder / bowel"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "transcutaneous spinal",
+       "spinal cord stimulation",
+       "neuromodulation"
+      ]
+     },
+     {
+      "key": "auto",
+      "label": "Autonomic / blood pressure / bladder / bowel",
+      "matched": [
+       "orthostatic hypotension"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation and autonomic / blood pressure / bladder / bowel.",
+    "firstSeen": "2026-10-27",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14111,6 +14110,29 @@
     "exploredNote": null
    },
    {
+    "id": "news-db7ou6",
+    "kind": "news",
+    "title": "YouTube 'suspended' quadriplegic and non-verbal Neuralink patient over his AI voice",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVzFrZXE2UkV1UmRpS2NjT3I0a2EwU3h2QnRZMXlfanM4LVU1NWhnSWhmQ0J0RGtrYkZHMjZSb1RKYUxiczRycGktUUtlNWR4RjBDWUxIUy1obnBLYmhyZVR3V3RZbWVySndpSWM1d3BfdmFkYXJNRFRqRVJKc0taSXJGZlFmRHFpdmVqd2lsdmtpSG5IM28wclhpai1PZUluU2Y0SmI4TmJBR3ZLT2hOa3pyemd4QUZlZks2TG10cEpzM29RVC1R0gHMAUFVX3lxTFBkbHRtUWRJVVVDVXhtN2pyR183SHNTWVpyaTZ4cUNiUzhiVjhRbnJGZ1ptRDZRNTQxeFhrNEtQNzY3cEtyb1lVanVQSUJZNWhyVFRISWdYZHI1RWV2QzQ0c2FEdnVpTUg0Q2w2dHhFMXdTTjN0MkJkWlFMcGk0RWxYbVY1Nm0tOS1qRml5Zll6N3N0bWFTOHdPYkVNcWNOYVNtMlgzdGo5cGdldWNGVTBlcHFmV0ktMUtsRU5pdDBRQ1BpcXJOa0VWUjBadg?oc=5",
+    "outlet": "Daily Express US",
+    "topic": "Technology",
+    "summary": "YouTube 'suspended' quadriplegic and non-verbal Neuralink patient over his AI voice Daily Express US",
+    "date": "2026-12-05",
+    "score": 26,
+    "tags": [
+     "Cervical / tetraplegia",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [],
+    "eligible": true,
+    "why": "Surfaced for cervical-level.",
+    "firstSeen": "2026-12-05",
+    "isNew": true,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "news-1i6zim6",
     "kind": "news",
     "title": "CU Anschutz and Craig Hospital Researchers Explore Spinal Cord Stimulation to Restore Movement",
@@ -14138,6 +14160,37 @@
     "why": "Surfaced for spinal cord stimulation.",
     "firstSeen": "2026-12-02",
     "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-p0p0pz",
+    "kind": "news",
+    "title": "ONWARD Medical Expands ARC-IM Blood Pressure Study Into Europe",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb1lKaWxNN1liWUdHM0ZhVy1uRTQ0NjNPUjhTcVJQZDBfUnRMREppdk5jY0F0OEoybmNVcERTRjJOZlB4YU53ZjRyWTAtS2ZBZ0t3bHVDTE54djMyNzBKc3Jta3poY3RnaW5jVUR3Snl0aWVWdGRLbHZabWlyTldabzl1TVhyMzZpWVdqZmxXNVhXZWExVEg1T1JDaXNyYUFPbmZvcHpaUXNCTHNsQlFBNDZuREU?oc=5",
+    "outlet": "TipRanks",
+    "topic": "Company watch",
+    "summary": "ONWARD Medical Expands ARC-IM Blood Pressure Study Into Europe TipRanks",
+    "date": "2026-12-03",
+    "score": 24,
+    "tags": [
+     "Autonomic / blood pressure / bladder / bowel",
+     "Watchlist: Onward Medical"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "auto",
+      "label": "Autonomic / blood pressure / bladder / bowel",
+      "matched": [
+       "blood pressure"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for autonomic / blood pressure / bladder / bowel.",
+    "firstSeen": "2026-12-05",
+    "isNew": true,
     "explored": false,
     "exploredNote": null
    },
@@ -14173,55 +14226,63 @@
     "exploredNote": null
    },
    {
-    "id": "news-1vbya6h",
+    "id": "news-1qpqiy7",
     "kind": "news",
-    "title": "Onward Medical: €2.5M in Q3 Revenue, ARC-EX Units Up 120% Year-on-Year",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZEZOYW1xOTNQUS1ZaGhjNkRkMGZhUjJ2WGhEcFVuTkZZZ3NISTRJSEVvOXlxMl9QaXVyTnBfdnpXeHk5Mk0zWkNBeWM2a1Fkc0RkYi1XZTByWUxfRUw3V2RQNTVkSG0yczB2MzloeVIyOWg4b2JnUTlISjFjWDhiMnpNdnBMajUwYUNsaHcyUjVzRXdTLXVxU2MyRS01TjJmVWNqOFF5LUYzRTRmUVRJa19KNl9wUk93YWVhTVdLZXhmaEdnX2RF?oc=5",
-    "outlet": "Idéal Investisseur",
-    "topic": "Company watch",
-    "summary": "Onward Medical: €2.5M in Q3 Revenue, ARC-EX Units Up 120% Year-on-Year Idéal Investisseur",
-    "date": "2026-11-03",
-    "score": 23,
+    "title": "FDA approves Neuralink’s LINK Pivotal Study, the first US pivotal trial of an implantable brain-computer interface",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbDkxbXkwTnRoYU1lN0hoNThHaTZnZkFIcGRpNm04MUFJd3VBNVNnbUFnek43ZVl3eE5DVm85SnhDekhYZjgxLWpxWUhvclZnQWFLTy1zZzdHTk90VEFRTDVIeTRNSmY0SERWQ296cGE0ZTVXTzQ1YVk5NlEzZ0hybXFfQnh1dWtMRWtnc1h0WnBpX0E3Z1AxNUJyczlKZHZoUEw3RnhFLS1hQ04tTzZkbEc2QXA4V3ZxMUlIT0poNGdLY284MkFDc3BiOVlId0p6SHEzOWwyd0t0NWpNbWc?oc=5",
+    "outlet": "2 Minute Medicine",
+    "topic": "Technology",
+    "summary": "FDA approves Neuralink’s LINK Pivotal Study, the first US pivotal trial of an implantable brain-computer interface 2 Minute Medicine",
+    "date": "2026-11-26",
+    "score": 22,
     "tags": [
-     "Spinal cord stimulation",
-     "Watchlist: Onward Medical"
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
     ],
     "flags": [],
     "matchedPriorities": [
      {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
+      "key": "bci",
+      "label": "Brain-computer interface",
       "matched": [
-       "arc-ex"
+       "brain-computer interface"
       ]
      }
     ],
     "eligible": true,
-    "why": "Surfaced for spinal cord stimulation.",
-    "firstSeen": "2026-11-03",
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-26",
     "isNew": false,
     "explored": false,
     "exploredNote": null
    },
    {
-    "id": "news-181mx8l",
+    "id": "news-1xbkot5",
     "kind": "news",
-    "title": "NVG-291: FDA designation for certain cervical spinal cord injuries",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMXhiQkwwZ3Rld1YtdGF3cDh5THVuODU2TGp1dXhrbUlSODdQTllTWFN4ZGdJWWUyOVJGQlBuMi1JMmF5UE1sZlc2dVlOS0o2bzBwRzNnV2hDR0tHbTYyVEl5VmtQdVd6bmFSQlU1OWZENG1ud3NpSG1nLWQ3MlVvNHFiTjY4Wlg4amZjM05DRi1vTWJ3Q0tpejg2SkcxOXBQOHc?oc=5",
-    "outlet": "Denkstrom",
+    "title": "Neuralink wins FDA approval for first pivotal brain implant trial in ALS",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSTNvVUpoOHRtSTFMbnVGM0xTcFBnQzExUlBDMkRqSGdhNkZpSEQzUER1bl81bHJISmg4Z1lzMWdKTDBmNm51SHptQ0c5ZjVTaS01Q3NZWHpUek41WmhxenhPRFREM3B0ZkpfRjJKV0lCOG1fb1RTaWQ1RkVkUEx3bQ?oc=5",
+    "outlet": "Pasquale Pillitteri",
     "topic": "Technology",
-    "summary": "NVG-291: FDA designation for certain cervical spinal cord injuries Denkstrom",
-    "date": "2026-11-14",
+    "summary": "Neuralink wins FDA approval for first pivotal brain implant trial in ALS Pasquale Pillitteri",
+    "date": "2026-11-30",
     "score": 22,
     "tags": [
-     "Cervical / tetraplegia",
-     "Watchlist: NVG-291"
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
     ],
     "flags": [],
-    "matchedPriorities": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
     "eligible": true,
-    "why": "Surfaced for cervical-level.",
-    "firstSeen": "2026-11-15",
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-12-02",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14258,37 +14319,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-1radg2v",
-    "kind": "news",
-    "title": "Neuralink Wins FDA Nod For Pivotal LINK Study Of Its Brain-Computer Interface In ALS",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ1FxQkdWOXk4Q2NuRHVnNFNwSjBzc0l0ZFlGRG9xWGw3OEpNR2xfanowb0RISl95ZXV2MFJXcU9QdmVzWGdsU2xpOHYtNU0xdjFkWHM1eHMtdzNUdlN6RlFUcGR1Q2VON2gzZTYzMVJUcTcwaGh3czYyNFdKM0NFckN2Y1p6aHRaU2VVaEI5VWh0M2Z5alR3NkRlTDhaOVlmS0tLMk9RQWdYVzFYREN6RFlMbXNMYXp6SkI5bF9LSXJ2dFNQSVF2NWRmQkNUN3E3amdVUkhfamlmalV6SVFQbDJLQ0pFcHdqVGNBem5qMmNQVXNjZ1NaOWxkV3c4ekc2azFoQUh3MzdoUQ?oc=5",
-    "outlet": "insights.citeline.com",
-    "topic": "Technology",
-    "summary": "Neuralink Wins FDA Nod For Pivotal LINK Study Of Its Brain-Computer Interface In ALS insights.citeline.com",
-    "date": "2026-12-01",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain-computer interface"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-04",
-    "isNew": true,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-10qrluh",
     "kind": "news",
     "title": "Neuralink receives FDA approval to launch pivotal brain implant trial for ALS",
@@ -14320,13 +14350,13 @@
     "exploredNote": null
    },
    {
-    "id": "news-td9jpz",
+    "id": "news-18gex2g",
     "kind": "news",
-    "title": "Neuralink gets FDA approval for LINK Pivotal Study, advancing brain-computer interface research",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mTUtnUldjY084bDdQWTRlclpZQ2tSRUxuR3RvX3Y5d2hvTzV0LVRXV2xIdXV0OW5iS3lYY3I3Qm5lanFEcTBJNFZKR1JpNTc5WTUzZXdQUm5EMnE2b1NuamQwQTh4eHBVQmItdGkzU214UQ?oc=5",
-    "outlet": "TrueTech Technology News",
+    "title": "Musk's Neuralink gets FDA approval for pivotal brain implant trial",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWWFVcXJ6cmF2T1Q4cGtyamRRZHZOTlBDMWZxb2ZLcldvV21aN2JXX1E0OXI3R09Eb2huZTd6UW9CZDZpVXdiZE9lbjg4SmwxYnk5RERzc0F4aUpzTVFDeEVhc2tBN1NoX1VHb3NvUHhQZzNEREpobENNQURPX24xbFFOSzd6QVRHdWFQYlRjQlV5VEkxVWI0OVlPdVVFdmlRaG1XRDBkc0hSdw?oc=5",
+    "outlet": "Anadolu Ajansı",
     "topic": "Technology",
-    "summary": "Neuralink gets FDA approval for LINK Pivotal Study, advancing brain-computer interface research TrueTech Technology News",
+    "summary": "Musk's Neuralink gets FDA approval for pivotal brain implant trial Anadolu Ajansı",
     "date": "2026-11-26",
     "score": 22,
     "tags": [
@@ -14339,13 +14369,75 @@
       "key": "bci",
       "label": "Brain-computer interface",
       "matched": [
-       "brain-computer interface"
+       "brain implant"
       ]
      }
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-26",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1vmb8bg",
+    "kind": "news",
+    "title": "Neuralink Wins FDA Nod for First U.S. Pivotal Brain Implant Trial, but China's NEO Is Already Selling",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fVm42RXJoOVhjUmN6anFhM2tHU081cVl3MnE0bF9aVGR5NW1MclRNNlZPaG1KRVIzS3ZhbF81YmZoWGt1alRkYVd0Nnl1S0lpQk96YllhbW45NDdoODBLVjVvRmhheVVfUTQ0elZZZlMyVUE0a3c?oc=5",
+    "outlet": "BigGo Finance",
+    "topic": "Technology",
+    "summary": "Neuralink Wins FDA Nod for First U.S. Pivotal Brain Implant Trial, but China's NEO Is Already Selling BigGo Finance",
+    "date": "2026-11-26",
+    "score": 22,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-26",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1zek06",
+    "kind": "news",
+    "title": "Neuralink Gets FDA Approval for First Pivotal Brain Implant Trial",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ1Q0a1U5NG5fNXMwT1ExRUFtSjlUSlZBZUQ3VGo4SDl4aGZHSi15YjhsaTRUOXBENlRlR1d1d0d0bmxDNEpPUEVadEM2V0VYWldhaGNLYVowVmFZVXJxSUtpMkdmOXMyVm5hR3Y3NjAyUTI0MlBYVEFyTGl0X3FOdzVLS09falVjaUNyM2FLREdVd2k3ZzdEVzNic1RaS1Q4VzFkdi1lWTdUYXJDZ1Z2bDNoSklteW1aWVFlQ28ydWpLT0xOUGc?oc=5",
+    "outlet": "UrduPoint",
+    "topic": "Technology",
+    "summary": "Neuralink Gets FDA Approval for First Pivotal Brain Implant Trial UrduPoint",
+    "date": "2026-11-28",
+    "score": 22,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-28",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14382,37 +14474,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-a0l57e",
-    "kind": "news",
-    "title": "Neuralink Trial Participant Plays GTA 6 Through His Brain Implant",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbXA0QnlZMzItcV9nX1g2YlNjV1FZR09kc1dPRy1kcDZ2emdRY1dPd2pDUklKU0lPQjhrdmhHY1VXWVR0dGYtS2YzVGtaQlVPRTh4Q0h5My1MYjZPeDdvSE94NW9KdjBuTFpibjFjaFdwczVDVVM5UlBpd1ROQkVMVDlaYzFFWEdtLVBrQUFha3lLVnlYZ3FrS1J1T0s1a3p5alHSAacBQVVfeXFMT0d0amwwWHRKVjlFZXlXdG81d0lLMnY0ZlFrMEctdENFM1NEd0lia1R4S3haTnhXOFJxQ0hzbkc0X1FJN3ZnN3hUa0JmNVJuTTNJM0pkZ1dzWnZ4ckg5Mml1dVdRWTQxRWpsUkdHd1hZMXUta1luX3dIa0c0NFFseWtHbTNYVGVXNWdoY3ZGbHVVbzZlR05Ob2FWdGZ2ajdrMUMwaEV2Skk?oc=5",
-    "outlet": "TechPowerUp",
-    "topic": "Company watch",
-    "summary": "Neuralink Trial Participant Plays GTA 6 Through His Brain Implant TechPowerUp",
-    "date": "2026-11-26",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-kbiwjo",
     "kind": "news",
     "title": "Neuralink says FDA approved its LINK brain implant trial for ALS",
@@ -14439,37 +14500,6 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-30",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1rhf3fm",
-    "kind": "news",
-    "title": "Neuralink Patient Pilots GTA VI Speedboat by Thought as Brain Implant Gaming Demo Goes Public",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xczVkSmNTMDJMNHRnLWpEUGsxb0dldFdyMmJkeWdCMnRFeGY1bnlaZ2NRc0YzcGY4dC1rdVhCYzVGSF9Kc3NVRk1vVDBtTEdyMDZ1ZTM5SzZNZkpVMExRYzRaSEFWX1cyTmJ2bXBBdE5fOGJneFE?oc=5",
-    "outlet": "BigGo Finance",
-    "topic": "Company watch",
-    "summary": "Neuralink Patient Pilots GTA VI Speedboat by Thought as Brain Implant Gaming Demo Goes Public BigGo Finance",
-    "date": "2026-11-21",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-22",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14563,68 +14593,6 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-28",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-b1cdel",
-    "kind": "news",
-    "title": "FDA Clears Neuralink ALS Trial: What the Brain Implant Must Show",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjdXajJXaE5fRUxLbVFUVGFlN3I2eG9OQU1kTmVmSWNCaUl3SWZTZDBSM1RxTzQwcU1SQUlsOUFmc3hEUWYtMmM5M3ExZEdTRTRka1N3eUNpUTZuMk5IVC1Za3ZxaDhmc1RWdE1mMUdIdE5HVTZyUXZtbm1lYlRZUmFR?oc=5",
-    "outlet": "TechRepublic",
-    "topic": "Company watch",
-    "summary": "FDA Clears Neuralink ALS Trial: What the Brain Implant Must Show TechRepublic",
-    "date": "2026-11-27",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-27",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-be42of",
-    "kind": "news",
-    "title": "Neuralink Trained a Brain Implant to Control a Speedboat in GTA VI - Root-Nation.com",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakQwenNldTAwWHpyaXVraWpEYlFxMHM4amJLLS1hcnluY2wxVDVnbTdGTy1pOE1WWVdHZzRmOS1adlBaQjJGZ0xqeEpWXy1oOEVHWGs0eVIxM1I5UkhpWlQ2VV8wNVBfdW1sNVljR28xRktwSkdIUnlmMGwzakkzNFUzMjg3TUNtSkpGQjdab3pFejB4LUhVSFhFWFF4YzZfbWc?oc=5",
-    "outlet": "Root-Nation.com",
-    "topic": "Company watch",
-    "summary": "Neuralink Trained a Brain Implant to Control a Speedboat in GTA VI Root-Nation.com",
-    "date": "2026-11-21",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-21",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14754,6 +14722,29 @@
     "exploredNote": null
    },
    {
+    "id": "news-181mx8l",
+    "kind": "news",
+    "title": "NVG-291: FDA designation for certain cervical spinal cord injuries",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMXhiQkwwZ3Rld1YtdGF3cDh5THVuODU2TGp1dXhrbUlSODdQTllTWFN4ZGdJWWUyOVJGQlBuMi1JMmF5UE1sZlc2dVlOS0o2bzBwRzNnV2hDR0tHbTYyVEl5VmtQdVd6bmFSQlU1OWZENG1ud3NpSG1nLWQ3MlVvNHFiTjY4Wlg4amZjM05DRi1vTWJ3Q0tpejg2SkcxOXBQOHc?oc=5",
+    "outlet": "Denkstrom",
+    "topic": "Company watch",
+    "summary": "NVG-291: FDA designation for certain cervical spinal cord injuries Denkstrom",
+    "date": "2026-11-14",
+    "score": 22,
+    "tags": [
+     "Cervical / tetraplegia",
+     "Watchlist: NVG-291"
+    ],
+    "flags": [],
+    "matchedPriorities": [],
+    "eligible": true,
+    "why": "Surfaced for cervical-level.",
+    "firstSeen": "2026-11-15",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "news-1uovtnx",
     "kind": "news",
     "title": "FDA lets Neuralink advance to pivotal trial of its brain implant",
@@ -14805,6 +14796,68 @@
       "label": "Brain-computer interface",
       "matched": [
        "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-26",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1gexuv6",
+    "kind": "news",
+    "title": "Neuralink Wins FDA Approval for a Pivotal ALS Trial of Its Brain Implant",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTktnYjlOTmQwUFd4N1dsOEQtcTZPSG93RUdEWFA4RldQbEdLUXRaWUhPaFlhWWx5RWhHanV6TVFEOU9oVVg3ZE00by11eS1hUkJSMEpBZ3VReFBubUNhaTdycS10ZHJuSjMzUTJZMGxrWU9Sd3dySXBGTkxlR1Y1Zlo4VF9HU19Gc29zYndaVGxxOEtSd1QtYnZWaFctYVpNRVE?oc=5",
+    "outlet": "Startup Fortune",
+    "topic": "Regulatory",
+    "summary": "Neuralink Wins FDA Approval for a Pivotal ALS Trial of Its Brain Implant Startup Fortune",
+    "date": "2026-11-26",
+    "score": 22,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-26",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-mwq2gp",
+    "kind": "news",
+    "title": "Neuralink wins FDA nod for first US pivotal BCI trial as China pulls ahead",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV243U1lpQnZpbEQ1eEhZalBnQjlZSUN3RjNtSXNrZDN0NFk3TUxOOGE0VENqYUdQa3dFd2pXaU5Ba2IwZlJiR3hzV3FrSkxmTEJPQUtFcDlweElvNHMxMWM1U1RxU1RmMTJmUC1LS0hncVE3bWFSTDFWay1mTmFERlREc1hhbWlJUUw0T3RRc0FTT0tGcUNsbDRvaHNseHIyMnE3VEt6Qm0?oc=5",
+    "outlet": "Cryptopolitan",
+    "topic": "Regulatory",
+    "summary": "Neuralink wins FDA nod for first US pivotal BCI trial as China pulls ahead Cryptopolitan",
+    "date": "2026-11-26",
+    "score": 22,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "bci"
       ]
      }
     ],
@@ -14937,32 +14990,32 @@
     "exploredNote": null
    },
    {
-    "id": "news-155c18q",
+    "id": "news-wvfumm",
     "kind": "news",
-    "title": "Functional electrical stimulation-assisted cycling therapy with virtual reality biofeedback for functional recovery in people with chronic spinal cord injury: a feasibility case series",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04cEdFcGZhQ2ttaHB0QkROY1owVkg1NmNJZDc2NjZleFFHNS13NERsVnljQXNpZU9abU1VWUtKUkpLQzdUOFVvSkt5dzBhbVRzUjNuXzczSkNzS3NJM0lz?oc=5",
-    "outlet": "Nature",
+    "title": "Synchron pauses trials of its wireless brain implant after the device underperformed in early participants",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMk9ZejVVNENURHVqX2ZKMGl6WmZRenB6aUdiaTMtYmRFTE9MclpkZHdOWVR3WjFwUEg0dGVSOEhqMGdTeTdSUWJYakR0Mk1VY1pqOGY2QVBVdTFBTTQ3VkY4S2lsMXNwVDNvSklXckFCbGlMdXlUT1Utd25kU1JnMU12Xy0yVTYz?oc=5",
+    "outlet": "Medical Daily",
     "topic": "Technology",
-    "summary": "Functional electrical stimulation-assisted cycling therapy with virtual reality biofeedback for functional recovery in people with chronic spinal cord injury: a feasibility case series Nature",
-    "date": "2026-11-14",
+    "summary": "Synchron pauses trials of its wireless brain implant after the device underperformed in early participants Medical Daily",
+    "date": "2026-11-17",
     "score": 18,
     "tags": [
-     "Activity-based rehab & exoskeleton",
-     "Chronic injury"
+     "Brain-computer interface",
+     "Watchlist: Synchron"
     ],
     "flags": [],
     "matchedPriorities": [
      {
-      "key": "rehab",
-      "label": "Activity-based rehab & exoskeleton",
+      "key": "bci",
+      "label": "Brain-computer interface",
       "matched": [
-       "functional electrical stimulation"
+       "brain implant"
       ]
      }
     ],
     "eligible": true,
-    "why": "Surfaced for activity-based rehab & exoskeleton, chronic.",
-    "firstSeen": "2026-11-15",
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-17",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15030,6 +15083,37 @@
     "exploredNote": null
    },
    {
+    "id": "news-1rhf3fm",
+    "kind": "news",
+    "title": "Neuralink Patient Pilots GTA VI Speedboat by Thought as Brain Implant Gaming Demo Goes Public",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xczVkSmNTMDJMNHRnLWpEUGsxb0dldFdyMmJkeWdCMnRFeGY1bnlaZ2NRc0YzcGY4dC1rdVhCYzVGSF9Kc3NVRk1vVDBtTEdyMDZ1ZTM5SzZNZkpVMExRYzRaSEFWX1cyTmJ2bXBBdE5fOGJneFE?oc=5",
+    "outlet": "BigGo Finance",
+    "topic": "Company watch",
+    "summary": "Neuralink Patient Pilots GTA VI Speedboat by Thought as Brain Implant Gaming Demo Goes Public BigGo Finance",
+    "date": "2026-11-21",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-22",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "news-m33w5u",
     "kind": "news",
     "title": "Neuralink Shows a Trial Participant Playing GTA 6 With a Brain Implant",
@@ -15057,6 +15141,37 @@
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-21",
     "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-11e36fv",
+    "kind": "news",
+    "title": "GTA 6 Without a Controller: Neuralink Shows Brain Implant in Action",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02Qjk0QlRwampRcEFiQ29RSG9CRHg5WGY5bGZjQXJEMzI1MU9FdzRIa3RCTGJyaktCS2VuS09SVm41YzE0TFZFbFlmWTFqdXByV05DT2Q1ZzZKX2hKUzAyUm5rX3A?oc=5",
+    "outlet": "Parriva",
+    "topic": "Company watch",
+    "summary": "GTA 6 Without a Controller: Neuralink Shows Brain Implant in Action Parriva",
+    "date": "2026-11-21",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-12-05",
+    "isNew": true,
     "explored": false,
     "exploredNote": null
    },
@@ -15270,14 +15385,14 @@
     "exploredNote": null
    },
    {
-    "id": "news-1tgbelz",
+    "id": "news-x2ghg",
     "kind": "news",
-    "title": "New Era in Neurotech: China approves BCI for paralysis patients",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWTVZU0k4bkN4M2lrSzRtUk9JaGtvX1lldFNreHEtUTJkeDV4a1V2MWJaQnFXMHZEZEl6QU5RaXhYMFE4bDkyaHVSVzN4Uk4xUkRmODBUcnEzcVpxcW1rVnhZRFlMeWt3djVJSHAtWXJxUk5RdFpyRWxfdHdjWWNUSHRERVlQekJqeEJmcVBoSEVHV0k?oc=5",
-    "outlet": "Bol News",
+    "title": "Brain-Computer Interface Clinical Trials: Nationwide Race to Recruit Patients",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yMDhkb0dLV1JrZWd5Yk5KU2RiZ3kzUGN6RUxpU09URGE2RmJGcW1tR3YzZXh3N25ZLWNWRmJObllHUDlhOHV2YTk4cmpaSmRfX29B?oc=5",
+    "outlet": "36Kr",
     "topic": "Technology",
-    "summary": "New Era in Neurotech: China approves BCI for paralysis patients Bol News",
-    "date": "2026-12-02",
+    "summary": "Brain-Computer Interface Clinical Trials: Nationwide Race to Recruit Patients 36Kr",
+    "date": "2026-11-23",
     "score": 16,
     "tags": [
      "Brain-computer interface"
@@ -15288,117 +15403,13 @@
       "key": "bci",
       "label": "Brain-computer interface",
       "matched": [
-       "bci"
+       "brain-computer interface"
       ]
      }
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-03",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1dkye8u",
-    "kind": "news",
-    "title": "BCIs advance, stop, crawl toward commercialization",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVHNsU0FtMGRzdVI2ZVdxUzN5Zkl6b1VUVVRCY0JrdHozRGN2VEtBWWNQUGVWN2s2Qm9qM1BYRHpMZ3JneWFlQW5jY2gzVl9EMjdTTWZkckxYcHp0UWY0SGJVenY2dmhLXzc3dFh5NTNiSFlSOTVycURqVnJlTnVsWkhvTUwtWk93MFNWbUE1cjlvYm8?oc=5",
-    "outlet": "BioWorld News",
-    "topic": "Company watch",
-    "summary": "BCIs advance, stop, crawl toward commercialization BioWorld News",
-    "date": "2026-12-02",
-    "score": 16,
-    "tags": [
-     "Brain-computer interface"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "bci"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-04",
-    "isNew": true,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-5rxud2",
-    "kind": "news",
-    "title": "Neuroethics becomes a new front in US-China BCI race",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYzVfQ014UGpnX0JKb1VfUGlYRlA2RE83dUw1UHNIMHcwY3ozYzQ2UTRuMkx0TzZLbnJrRzFHQ0ItZU0wbGhRX2dpLVI2Mzc0RFB5ZEIxaUNXUzRUOXRVREJvXzZMS1N4Z2thTk1POUdvd2p0UTFaYzJRQUlpdE84Z3BTV2pxX0RBWTBsOVc1bG9DbFhEWjN3bg?oc=5",
-    "outlet": "BioWorld News",
-    "topic": "Company watch",
-    "summary": "Neuroethics becomes a new front in US-China BCI race BioWorld News",
-    "date": "2026-12-03",
-    "score": 16,
-    "tags": [
-     "Brain-computer interface"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "bci"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-04",
-    "isNew": true,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1a7wfpx",
-    "kind": "news",
-    "title": "BREAKTHROUGH RESEARCH IN SPINAL CORD INJURY: NVG-291 + THYMOSIN",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV1JvYU4wWFF0a01tdGllRFFNa3pKLTF6OG92TWZMYzNFQUFNN3VNdDRxeVJxMWdJNHRoM04yVXhlT2ZaRFI1a1pjcUtDVHBWYzhHMkpUa3hjTGxTckxJUkd4WU5ObWl2ZDhGZEFLdHc4akZjU2N1eHFIM2F6RG5zYnFvLTIxN2h2OGR2S253Tm05eW9jQ0RzT3N0MkU?oc=5",
-    "outlet": "openPR.com",
-    "topic": "Technology",
-    "summary": "BREAKTHROUGH RESEARCH IN SPINAL CORD INJURY: NVG-291 + THYMOSIN openPR.com",
-    "date": "2026-11-24",
-    "score": 14,
-    "tags": [
-     "Watchlist: NVG-291"
-    ],
-    "flags": [],
-    "matchedPriorities": [],
-    "eligible": true,
-    "why": "Matched a general spinal cord injury search.",
-    "firstSeen": "2026-11-24",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1sl7qym",
-    "kind": "news",
-    "title": "Elon Musk’s Neuralink is recruiting for ‘Telepathy’ brain-chip trial, here's how to apply",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSE9VQ05EUDVRYVpBcmZicFBmWHdwN3FOZTY4bnhLUkhjYkJCNHpSVkQ0anJrY2ZzUzZPZnlremc2X0VjNkN0OTIxOW1DdjFTcm8zTllTMHZyUWozWTNLLVczaEpXM1I2VlBfTkFXZGYwbmJJX28zTmtmRXlvQUg3cWQzMlFwb29TRDUxNmZULXBvRHVIcm9mbmhlU1NhZjFFOVE?oc=5",
-    "outlet": "UNILAD Tech",
-    "topic": "Technology",
-    "summary": "Elon Musk’s Neuralink is recruiting for ‘Telepathy’ brain-chip trial, here's how to apply UNILAD Tech",
-    "date": "2026-11-26",
-    "score": 14,
-    "tags": [
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [],
-    "eligible": true,
-    "why": "Matched a general spinal cord injury search.",
-    "firstSeen": "2026-12-02",
+    "firstSeen": "2026-11-25",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15429,11 +15440,6 @@
     "linkStatus": "unverified",
     "recentNews": [
      {
-      "title": "Point Pleasant man regains strength to keep “paying it back” - WVU Medicine",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZVBhVzktT1A2U0FaMWVtcEgxMFE4MkpMd0FjOVpacFdLcHdSX09BdktCZUNHX1E4VXkxZXowYXRIajNmZTVuSU0wcmpDX010VDVfcXJYOHFDUm85azlwTVdxbUV5STVnVDhWa1hSWEJrZW4weUVQQlNGZzF0NGpUeGZxaGg4dGNVTUZNWC1BVGVvYkoxSHk5MnRzc2kxVDY3M0MwY2xoMGFuN29FYUJ4Sk05WUc5am4yMzY0Q3ZBZUVLaVVvYXZvV0FpOFE?oc=5",
-      "date": "2026-12-01"
-     },
-     {
       "title": "Doctoral student pursues passions in the classroom and the pool - Mercer University",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU21DWFN4ck56NGx2RzlQYXdSUTlnOVlBbFh6ZFZBV3poYUVzTVhxYVR6TzF6U0hkVC1OUjhuSG5EQnlhNllXZGNZczZ1ZWhFRlpmemEydDZaQTZnQWw2TG9xajhhaEhHR3VhdzB3azBRSzR4M19LUUUyZ1VrdUZFTlk5cWdzcmF1THVqeDF3enk?oc=5",
       "date": "2026-09-08"
@@ -15442,6 +15448,11 @@
       "title": "Ski-A-Rees athlete gives back through injury recovery journey - Your Observer",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYS1IdW92cDFWU3JxLUJLTzZYNHBMS0VROXh5RWU5ZW53a0I3VTMtLVRySExjamJBcmU0UGJHd24xXzl4czdxOVZ5SDI2Z1JZYmJwZ2xKRllrQjRiOVBWcHRHOG1Ed2NaNW5LVWF3enU0a3BRX0s4eDd3NzdlSm1hNFVvbnNqNm42aFhuV1lFZWxjdDA?oc=5",
       "date": "2026-10-16"
+     },
+     {
+      "title": "Macon teen returns to surprise high school for homecoming after months of recovery from spinal cord injury - 13WMAZ",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbFQ5NDZyal8td2UxR2c2dy10dG1NUHlGQXRmemdiaVk4cnRyRHVySkYxdnE2MExsZlV0QWJULWpGZGlzWGd0UU43Rm5kWG96TDBwUG81OFlEX1JEM2FIT20tRmxYSXo1ZGEzTzBlbDdzUGJfaEt3Z19Wb0dtVEEtdlRfUDZCeWROaHVzQXpDN3JBYW1mVHFGQ3daQ2RfVGpuajVaVTY4cXBab2IyTW5IMVpJYW5GRVY5ajFudUwzb29UWXRwbW5kU0RfOEhGMWZhaHZKek1pSmRUUXlhcDJmTkUzc1JVekUtQnF2bmxFdE5ORmNtbFZF?oc=5",
+      "date": "2026-10-02"
      }
     ],
     "date": null,
@@ -15482,9 +15493,9 @@
       "date": "2026-12-01"
      },
      {
-      "title": "Craig Hospital fuels Colorado musician's recovery after paralysis - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdzhEZTBLUUxPT25xZzNXdzhneWVZUUE4ZG56d3NwZzVIT0ZxNDgwaWQyOTN2cVpDazczMzlSc3ozWGE3bmxHTmJkdnZUczRPdTBxTmkwLUxLQ25NSW1MUW90OXpZbnUtcmhDdm5PUTlXb2ItdTlFZW4zOHg1VHJrNGdZSVZqdi02Nkx2YVBpeWt6YkYwN0NNZm5ZZ2hraWt4aWgyc0RMSQ?oc=5",
-      "date": "2026-11-23"
+      "title": "A Rancher, a Spine Injury and a New Research Project - University of Colorado Anschutz",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSncyTDdTNTMyNzVSaEdkbWZWb056djZtaGdMWUEzVjJMSm9GVnFtQWlJby1vbDJOdE5FeFdwLUhHQVRMSTUxQnFWYndNVkpfNXh3aUYzWHR6bnQxOFhPZ3lUMzUyMVJpVHRaTVZIekh4aFZnV0lfbE5iMnNYOTdFcDFYemZpZ0xOTFRLbUNmZVU4UHEwWHFv0gGnAUFVX3lxTE9sYzJYNlY3WHM3OTczWDFlU3VKTnhJTWNjOXhHRnJqQXNhSlRGd3ZlUk8xLUVkdXFNNWVqYXVJRmNzUjlzMjZJMlpLNFB2RzVxdXEyZkxCbGdLYUxSVjVGYS10eTMxN1hFc2djeWV2TUtwYTRheG1YczhnRU5UbllKQWI0TF9SRVBoQzNCYW05ek52VnRSdmx6VW9RMzVtdXdtTUZOWU5n?oc=5",
+      "date": "2026-09-29"
      }
     ],
     "date": null,
