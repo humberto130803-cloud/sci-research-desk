@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T18:38:27.735Z",
- "date": "2026-12-05",
+ "generatedAt": "2026-12-06T18:33:16.009Z",
+ "date": "2026-12-06",
  "profile": {
   "displayName": "",
   "siteTitle": "SCI Research Desk",
@@ -19,7 +19,9 @@
   },
   "lines": [
    "No new open studies since yesterday.",
-   "3 new technology items."
+   "1 new paper.",
+   "6 new technology items.",
+   "1 regulatory item (approvals or clearances) worth a look."
   ],
   "closingSoon": [
    {
@@ -43,9 +45,9 @@
    "newOpenTrials": 0,
    "ageBlocked": 45,
    "papers": 60,
-   "newPapers": 0,
+   "newPapers": 1,
    "news": 45,
-   "newNews": 3,
+   "newNews": 6,
    "centers": 12,
    "archived": 0
   }
@@ -12141,6 +12143,75 @@
     "exploredNote": null
    },
    {
+    "id": "PMID43143136",
+    "kind": "paper",
+    "title": "Neuroimmune modulation as a unifying platform for analgesic discovery and functional recovery after spinal cord injury: Insights from neural stem cell transplantation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143136/",
+    "doi": "10.1016/j.expneurol.2026.116151",
+    "journal": "Experimental neurology",
+    "authors": [
+     "Gholami AA",
+     "Berezhanskiy PV",
+     "Mansurova N",
+     "Gulnoza T"
+    ],
+    "authorLine": "Gholami AA, Berezhanskiy PV, Mansurova N et al.",
+    "pubType": "Journal Article, Review",
+    "date": "2026-12-05",
+    "summary": "Spinal cord injury (SCI) affects over 27 million people worldwide, causing not only paralysis but also spasticity, neuropathic pain, and bladder dysfunction, complications for which no restorative therapies exist. Neural stem cells (NSCs) offer a promising strategy due to their capacity for self-renewal, multipotency, and multimodal mechanisms of action. This review synthesizes evidence across four domains. For spasticity, preclinical studies demonstrate robust anti-spasticity signals through GABAergic replacement, but human trials show only safety without proven efficacy. For neuropathic pain, NSC-mediated GABAergic replacement and immunomodulation produce significant analgesia in animal models, with emerging human data showing clinically meaningful reduction. For bladder function, NSC transplantation restores detrusor-sphincter coordination through new neural relay formation.…",
+    "score": 35,
+    "tags": [
+     "Spinal cord stimulation",
+     "Regenerative / cell therapy",
+     "Autonomic / blood pressure / bladder / bowel",
+     "Neuropathic pain & spasticity",
+     "Watchlist: Restorative Therapies"
+    ],
+    "flags": [
+     {
+      "level": "info",
+      "text": "Off-target topic: animal model."
+     }
+    ],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "scs"
+      ]
+     },
+     {
+      "key": "regen",
+      "label": "Regenerative / cell therapy",
+      "matched": [
+       "stem cell"
+      ]
+     },
+     {
+      "key": "auto",
+      "label": "Autonomic / blood pressure / bladder / bowel",
+      "matched": [
+       "bladder function"
+      ]
+     },
+     {
+      "key": "pain",
+      "label": "Neuropathic pain & spasticity",
+      "matched": [
+       "neuropathic pain",
+       "spasticity"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation and regenerative / cell therapy.",
+    "firstSeen": "2026-12-06",
+    "isNew": true,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "PMID42927573",
     "kind": "paper",
     "title": "Molecular Mechanisms of Immunomodulation by Neural Stem Cells in Spinal Cord Injury: From Macrophage Polarization to Therapeutic Plasticity.",
@@ -14037,36 +14108,6 @@
     "isNew": false,
     "explored": false,
     "exploredNote": null
-   },
-   {
-    "id": "PMID43043458",
-    "kind": "paper",
-    "title": "Cervical alignment in patients with preoperative myelomalacia does not predict patient reported outcomes after anterior cervical discectomy and fusion.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43043458/",
-    "doi": "10.1007/s00586-026-10504-3",
-    "journal": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
-    "authors": [
-     "Mathew J",
-     "Ng M",
-     "Miloh R",
-     "Oris R"
-    ],
-    "authorLine": "Mathew J, Ng M, Miloh R et al.",
-    "pubType": "Journal Article",
-    "date": "2026-11-17",
-    "summary": "Retrospective cohort study. Cervical myelomalacia is a magnetic resonance imaging (MRI) finding associated with spinal cord injury. Although the presence of myelomalacia is often used prognostically, it is unclear how the sagittal alignment of the cervical spine affects patient recovery. Therefore, this study aims to evaluate whether sagittal correction is predictive of recovery. A retrospective review of patients with myelomalacia undergoing ACDF at a single tertiary care center was performed (2014-2021). Patients were included if they underwent a primary elective ACDF surgery with available preoperative and postoperative radiographs and evidence of myelomalacia on MRI. PROMs were collected preoperatively and postoperatively. Standard sagittal cervical measurements were performed. Following these measurements, changes in alignment postoperatively and TS-CL were calculated. Spearman…",
-    "score": 16,
-    "tags": [
-     "Cervical / tetraplegia"
-    ],
-    "flags": [],
-    "matchedPriorities": [],
-    "eligible": true,
-    "why": "Surfaced for cervical-level.",
-    "firstSeen": "2026-11-18",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
    }
   ],
   "news": [
@@ -14079,7 +14120,7 @@
     "topic": "Company watch",
     "summary": "Neuralink trial participant ditches mouth stick to play GTA 6 with his mind — brain-computer interface maps imagined ring-finger taps and hand slides to a PlayStation 5 controller Tom's Hardware",
     "date": "2026-11-22",
-    "score": 32,
+    "score": 28,
     "tags": [
      "Hand & arm function",
      "Brain-computer interface",
@@ -14128,7 +14169,7 @@
     "eligible": true,
     "why": "Surfaced for cervical-level.",
     "firstSeen": "2026-12-05",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -14190,68 +14231,6 @@
     "eligible": true,
     "why": "Surfaced for autonomic / blood pressure / bladder / bowel.",
     "firstSeen": "2026-12-05",
-    "isNew": true,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1p9l6vj",
-    "kind": "news",
-    "title": "Neuralink GTA VI Demo Has a Trial Participant Flying Planes by Imagining Finger Taps",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVBEaEF6WEV6RGRBV2hCLTZQV0FteEN3NVBjc0dnWXVFdk9laThtWVhyRHk5RmtKU3dwb25kNndhNV9mWm5VSFFKb2JncDFiakRmbld2WTNweTFadkZoRE13UG9NU2pDU241eUpTeXNReU5TZ3dzVURMR1M2UmUwd3ltdXhIWTlua3ZNeUVhOFZtY2l1aXp5VElyeHVSTERXckdHX1ZSM0pWSkpJQ2tWa0FR?oc=5",
-    "outlet": "Hardware Busters",
-    "topic": "Company watch",
-    "summary": "Neuralink GTA VI Demo Has a Trial Participant Flying Planes by Imagining Finger Taps Hardware Busters",
-    "date": "2026-11-22",
-    "score": 24,
-    "tags": [
-     "Hand & arm function",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "hand",
-      "label": "Hand & arm function",
-      "matched": [
-       "finger"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for hand & arm function.",
-    "firstSeen": "2026-11-23",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1qpqiy7",
-    "kind": "news",
-    "title": "FDA approves Neuralink’s LINK Pivotal Study, the first US pivotal trial of an implantable brain-computer interface",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbDkxbXkwTnRoYU1lN0hoNThHaTZnZkFIcGRpNm04MUFJd3VBNVNnbUFnek43ZVl3eE5DVm85SnhDekhYZjgxLWpxWUhvclZnQWFLTy1zZzdHTk90VEFRTDVIeTRNSmY0SERWQ296cGE0ZTVXTzQ1YVk5NlEzZ0hybXFfQnh1dWtMRWtnc1h0WnBpX0E3Z1AxNUJyczlKZHZoUEw3RnhFLS1hQ04tTzZkbEc2QXA4V3ZxMUlIT0poNGdLY284MkFDc3BiOVlId0p6SHEzOWwyd0t0NWpNbWc?oc=5",
-    "outlet": "2 Minute Medicine",
-    "topic": "Technology",
-    "summary": "FDA approves Neuralink’s LINK Pivotal Study, the first US pivotal trial of an implantable brain-computer interface 2 Minute Medicine",
-    "date": "2026-11-26",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain-computer interface"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14381,68 +14360,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-1vmb8bg",
-    "kind": "news",
-    "title": "Neuralink Wins FDA Nod for First U.S. Pivotal Brain Implant Trial, but China's NEO Is Already Selling",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fVm42RXJoOVhjUmN6anFhM2tHU081cVl3MnE0bF9aVGR5NW1MclRNNlZPaG1KRVIzS3ZhbF81YmZoWGt1alRkYVd0Nnl1S0lpQk96YllhbW45NDdoODBLVjVvRmhheVVfUTQ0elZZZlMyVUE0a3c?oc=5",
-    "outlet": "BigGo Finance",
-    "topic": "Technology",
-    "summary": "Neuralink Wins FDA Nod for First U.S. Pivotal Brain Implant Trial, but China's NEO Is Already Selling BigGo Finance",
-    "date": "2026-11-26",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1zek06",
-    "kind": "news",
-    "title": "Neuralink Gets FDA Approval for First Pivotal Brain Implant Trial",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ1Q0a1U5NG5fNXMwT1ExRUFtSjlUSlZBZUQ3VGo4SDl4aGZHSi15YjhsaTRUOXBENlRlR1d1d0d0bmxDNEpPUEVadEM2V0VYWldhaGNLYVowVmFZVXJxSUtpMkdmOXMyVm5hR3Y3NjAyUTI0MlBYVEFyTGl0X3FOdzVLS09falVjaUNyM2FLREdVd2k3ZzdEVzNic1RaS1Q4VzFkdi1lWTdUYXJDZ1Z2bDNoSklteW1aWVFlQ28ydWpLT0xOUGc?oc=5",
-    "outlet": "UrduPoint",
-    "topic": "Technology",
-    "summary": "Neuralink Gets FDA Approval for First Pivotal Brain Implant Trial UrduPoint",
-    "date": "2026-11-28",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-28",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-1np0ce0",
     "kind": "news",
     "title": "Neuralink Participant Plays GTA VI With Brain Implant Alone - BASENOR",
@@ -14505,6 +14422,68 @@
     "exploredNote": null
    },
    {
+    "id": "news-1pqyamd",
+    "kind": "news",
+    "title": "Neuralink’s First Patient Shows What Living With a Brain Implant Is Like",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMEZMRWJVZkNvYjVaYVM1RDJDVkJRNGRKMFhMMXdfSG5Ub2hPZWwtWEkxbV9GeGpsdHRFZFpDQko5V1N5ODllZnFEckVZZUZfcDRrX3AxQnR1aTdNZnBRTUZhV29oZWo1MDJiNVpxbEVmY19CbWZ2eDRZX3JmV2htM2Y2TnE?oc=5",
+    "outlet": "TeslaNorth.com",
+    "topic": "Company watch",
+    "summary": "Neuralink’s First Patient Shows What Living With a Brain Implant Is Like TeslaNorth.com",
+    "date": "2026-11-30",
+    "score": 22,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-30",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-rjwh1t",
+    "kind": "news",
+    "title": "Neuralink Says FDA Cleared Its First Pivotal Brain Implant Trial",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXhBenQyQXg3NVo4RVFGdVdSSnhxSV83SnFSdWNZNENuV0M1UzVtUHJsaGJNc2xuRnBLZlVNcmpxTjF0MTFHam5qTzVFMEdTbXBnV3oxYUczYUNrcTZfVVZaU2ZONDZjcDZXb05rMGJtU1BEUnc1VmZKYmszZ01jSUthR0RfZ0NNN3lMUjlB?oc=5",
+    "outlet": "TeslaNorth.com",
+    "topic": "Company watch",
+    "summary": "Neuralink Says FDA Cleared Its First Pivotal Brain Implant Trial TeslaNorth.com",
+    "date": "2026-11-25",
+    "score": 22,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-26",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "news-1udwppu",
     "kind": "news",
     "title": "Neuralink Obtains FDA Approval for ALS Brain Implant Trial",
@@ -14531,37 +14510,6 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-26",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-9atvs6",
-    "kind": "news",
-    "title": "Elon Musk's Neuralink participant plays GTA VI using brain implant a day after launch",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ0t5ZW9wbGxxUVZWYU5VOGJCT09VMG9iSzJHVHl0Y0R4QzF4YVg2X3o2eEFEdTBfVVd5VkZYbGIzZHhremx3VHBLWVZBUk85VFVmazVtX0xqN3dYTm1UQkx5eE5rYnpsMW1Bc3gtYlo2aTZCYlRIWjFaMnJ0OHhxS1ZUc1kzN01scVA0cFJKMFUwM1JxdG01ZHVCOFJzUE9XUzZvTUVBN2Y2MW9wQ19YWkExNXRHT3dOblFkRzR5dFQwSHp0cFE2N2dXcFVvWGJtSzBfOXc5d2wyUFdwRWFGMtIB5gFBVV95cUxQdmE0WFBFQXpXSDdRM3JEVl96SC15dGVRM210aW1pRjFpeS1nb0V5YnhkQWw1RUZOY0dHclNiSF9FWWdMXzRIUzg3QW5mRS1TZTI1LTVrZkxtSGFwN0ctNVpGNUozaW1CMVR5aW1lbXhUeWdKSElVR0txM1ZRZWVnUUMwYXdrLWd0aDY3MUxkTWlhWHZDQXoxY1VraVRBSV9CN01CNkJfMkdZWXlnM2ZHaXkyV21mdk9JZjhTMmFzYm5FUHRSeTVHQnJSN1NvSzY2TjJNZ0JfUGFyYkxVWF9IdDU4ejlFZw?oc=5",
-    "outlet": "Moneycontrol.com",
-    "topic": "Company watch",
-    "summary": "Elon Musk's Neuralink participant plays GTA VI using brain implant a day after launch Moneycontrol.com",
-    "date": "2026-11-22",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-22",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14598,18 +14546,18 @@
     "exploredNote": null
    },
    {
-    "id": "news-1pqyamd",
+    "id": "news-1o17y2a",
     "kind": "news",
-    "title": "Neuralink’s First Patient Shows What Living With a Brain Implant Is Like",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMEZMRWJVZkNvYjVaYVM1RDJDVkJRNGRKMFhMMXdfSG5Ub2hPZWwtWEkxbV9GeGpsdHRFZFpDQko5V1N5ODllZnFEckVZZUZfcDRrX3AxQnR1aTdNZnBRTUZhV29oZWo1MDJiNVpxbEVmY19CbWZ2eDRZX3JmV2htM2Y2TnE?oc=5",
-    "outlet": "TeslaNorth.com",
+    "title": "Synchron, the Minimally Invasive Brain-Computer Interface Developer That Secured $345M Financing, Faces Lead Trial Roadblocks",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtWWFBbC1nQkxLcUtkc1dkQXU3X1EzM290NWZuNHJFOWo5SGw4T3ZsNERXRmJXOE8telpJVzByNTVsaDVwTVB5MDIwaVdSc080bGl3?oc=5",
+    "outlet": "36Kr",
     "topic": "Company watch",
-    "summary": "Neuralink’s First Patient Shows What Living With a Brain Implant Is Like TeslaNorth.com",
-    "date": "2026-11-30",
+    "summary": "Synchron, the Minimally Invasive Brain-Computer Interface Developer That Secured $345M Financing, Faces Lead Trial Roadblocks 36Kr",
+    "date": "2026-12-06",
     "score": 22,
     "tags": [
      "Brain-computer interface",
-     "Watchlist: Neuralink"
+     "Watchlist: Synchron"
     ],
     "flags": [],
     "matchedPriorities": [
@@ -14617,107 +14565,14 @@
       "key": "bci",
       "label": "Brain-computer interface",
       "matched": [
-       "brain implant"
+       "brain-computer interface"
       ]
      }
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-30",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1m3cnhj",
-    "kind": "news",
-    "title": "Neuralink patient plays GTA VI using brain implant instead of controller",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQld3SUMwNDB6V3VyV0V1TFltdVpVcWlGeWtSOVBBUThRS0p2cElocE43ZzhXbGV1aklaWEswMGtkVkpCeDFROWRZLTJSNnkzX1gzaU1EZlBYRjVpQVJ2MTdzSWVlazE1M3VWbzQwMXhVS3FRV3ZnbF9HeFJoNkcyWEZFUXpFMG9KM1ljQ3Bvc2RyNGQwXzlaYzd5dENqWnNiTm52M3hjekc?oc=5",
-    "outlet": "Geo News",
-    "topic": "Company watch",
-    "summary": "Neuralink patient plays GTA VI using brain implant instead of controller Geo News",
-    "date": "2026-11-22",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-22",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1st2hak",
-    "kind": "news",
-    "title": "Elon Musk Shares Video of Paralysed Man Playing GTA 6 With His Mind Using Neuralink Brain Implant",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjNsVDVfWjlIMWhIaGlpMGpEM3BmMURxVG95dklrR3VqSnVhRGhCSjJpR3NfUUhqcEdPSGN5a1N2bUJPSVhhVWQtNldEZ0xRSnZqbFcxMnhQV0FUazVUQjNvNmh0V2o2Sk44aURsVlA5WC01bVVDcWFqbWxTbEZYNDRpUUkxQVJmeFRr?oc=5",
-    "outlet": "www.techtimes.co.uk",
-    "topic": "Company watch",
-    "summary": "Elon Musk Shares Video of Paralysed Man Playing GTA 6 With His Mind Using Neuralink Brain Implant www.techtimes.co.uk",
-    "date": "2026-11-22",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-22",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-f005bo",
-    "kind": "news",
-    "title": "Neuralink: Approval to test brain implant in ALS patients",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Va0E4QVBJck1SdmtycWZ5OFpJUl93NjlEd0s3RERzcFJ6NjY4U0U0blNwNmFEZURMdkZYRGg5eUttakk0RjFjZEU1cXZ0R2pqQ21mUWtTY3JTeko5ZWIxeGRqUUtwTU82cHlsMHUyYnNjYlZkWWZSeWZWMmY?oc=5",
-    "outlet": "SecNews.gr",
-    "topic": "Company watch",
-    "summary": "Neuralink: Approval to test brain implant in ALS patients SecNews.gr",
-    "date": "2026-11-26",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
-    "isNew": false,
+    "firstSeen": "2026-12-06",
+    "isNew": true,
     "explored": false,
     "exploredNote": null
    },
@@ -14776,14 +14631,14 @@
     "exploredNote": null
    },
    {
-    "id": "news-m7bv8a",
+    "id": "news-1hz3wmj",
     "kind": "news",
-    "title": "Neuralink Wins FDA Approval For Pivotal Brain Implant Trial",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYkQ2dThTZjFPaXI2RmZVZmlNckdCZjdtUVJyS3E2OEZFY0huTDY5N19Sc01zRDNfQmR4bkJNOE56NFBuWGVhOHBUcmwxUFJ6VzJyZTR3WEdESXlFY1htbURscTdOblY2ZFlSY3dnNmZjbVhab19fRl9ZNkJWWnRWTFJSTHVrWHUxV28wVnJZVTJlZHk0NE9XMU5R?oc=5",
-    "outlet": "Dataconomy",
+    "title": "Neuralink gets FDA approval for its brain implant trial",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaTFzRW5FeE40UXdBb0pKVVVZbkExN2dBQkJGc2w5RXFsVUlZaUhYZTlqQzZZdS1PX09UVVdLTlFRU0czWU55bFM2MndWdWJDUFBSTkFZRTBsaHdJQ1JzZklaVUxLZDdQb3ZmMjJ5MlgzUWE5ZjcyZ3N0ZzNUdkh3ZklOWDdKS3Ywc0R0V0hFekhSTmYyZkQ4?oc=5",
+    "outlet": "Audacy",
     "topic": "Regulatory",
-    "summary": "Neuralink Wins FDA Approval For Pivotal Brain Implant Trial Dataconomy",
-    "date": "2026-11-26",
+    "summary": "Neuralink gets FDA approval for its brain implant trial Audacy",
+    "date": "2026-12-03",
     "score": 22,
     "tags": [
      "Brain-computer interface",
@@ -14801,70 +14656,8 @@
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1gexuv6",
-    "kind": "news",
-    "title": "Neuralink Wins FDA Approval for a Pivotal ALS Trial of Its Brain Implant",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTktnYjlOTmQwUFd4N1dsOEQtcTZPSG93RUdEWFA4RldQbEdLUXRaWUhPaFlhWWx5RWhHanV6TVFEOU9oVVg3ZE00by11eS1hUkJSMEpBZ3VReFBubUNhaTdycS10ZHJuSjMzUTJZMGxrWU9Sd3dySXBGTkxlR1Y1Zlo4VF9HU19Gc29zYndaVGxxOEtSd1QtYnZWaFctYVpNRVE?oc=5",
-    "outlet": "Startup Fortune",
-    "topic": "Regulatory",
-    "summary": "Neuralink Wins FDA Approval for a Pivotal ALS Trial of Its Brain Implant Startup Fortune",
-    "date": "2026-11-26",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-mwq2gp",
-    "kind": "news",
-    "title": "Neuralink wins FDA nod for first US pivotal BCI trial as China pulls ahead",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV243U1lpQnZpbEQ1eEhZalBnQjlZSUN3RjNtSXNrZDN0NFk3TUxOOGE0VENqYUdQa3dFd2pXaU5Ba2IwZlJiR3hzV3FrSkxmTEJPQUtFcDlweElvNHMxMWM1U1RxU1RmMTJmUC1LS0hncVE3bWFSTDFWay1mTmFERlREc1hhbWlJUUw0T3RRc0FTT0tGcUNsbDRvaHNseHIyMnE3VEt6Qm0?oc=5",
-    "outlet": "Cryptopolitan",
-    "topic": "Regulatory",
-    "summary": "Neuralink wins FDA nod for first US pivotal BCI trial as China pulls ahead Cryptopolitan",
-    "date": "2026-11-26",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "bci"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
-    "isNew": false,
+    "firstSeen": "2026-12-06",
+    "isNew": true,
     "explored": false,
     "exploredNote": null
    },
@@ -14892,68 +14685,32 @@
     "exploredNote": null
    },
    {
-    "id": "news-3wntbn",
+    "id": "news-1p9l6vj",
     "kind": "news",
-    "title": "NervGen Receives FDA Breakthrough Therapy Designation for NVG-291 in Chronic Spinal Cord Injury",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPblpwTEcyZ1JwSjRaWlJ6MlhkdjhqUEgwVkp4aTdKU3RsRU9uY0M4VTJGeWVnMThqeXhncWhfQ0ZVLXZXYmI1dU9EeGJhNWN2REZ0dm1WcmVZNEtFNkRweFJVQXprRVZ0dHoyMUFpdlRGaFowaUM1V3NxZUxCOERMM0xIdGh1aHV2WEQ3TVRhMUVjYm9JV2ZHdm5aUWRPOXdPQVlDZlhJUWFqb2txc3lRRDJhdXZqUWpzaTJ0U1ctMW9SVUhGTm9lWDJKakxmUjJ2U2Q1d0x4X2w2dUl0T1JwRDNFelE0ZDE0S1hKWmdxU2VPQW9nY3pNUHNpdElNUdIBgwJBVV95cUxOSG5OZkZVOGpsZk5oNDV1WklwZHRlRWFLTUdUYTN3X3hvSkZMME4yRkt5TXYzQW9zOVluZ3QwWTktdm9iZEJ6eWtqRFc1OTBVV3l2UVdRWFpnUnFreTVia29wdzdWYlIyOENvWXNxM2taTVBfTTY4NFFpa0tTcFVsaDZ3dW1xTFlJT3VIWUtfb2pweUVDVTVpUlp2LXZibmdJeU42WjBaaWZsdWkzcUNjUHJqTTBOcGtKWDZhOHVOWUVKVDNEeFdYdjBHN2ZKaXNTV2pUVXRhWVFGVTUtTEVCUUhiejRETnJTbk1fTF8zZkNsVU9YOU9PRGl3Zk5zaDl1UVlR?oc=5",
-    "outlet": "The Manila Times",
+    "title": "Neuralink GTA VI Demo Has a Trial Participant Flying Planes by Imagining Finger Taps",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVBEaEF6WEV6RGRBV2hCLTZQV0FteEN3NVBjc0dnWXVFdk9laThtWVhyRHk5RmtKU3dwb25kNndhNV9mWm5VSFFKb2JncDFiakRmbld2WTNweTFadkZoRE13UG9NU2pDU241eUpTeXNReU5TZ3dzVURMR1M2UmUwd3ltdXhIWTlua3ZNeUVhOFZtY2l1aXp5VElyeHVSTERXckdHX1ZSM0pWSkpJQ2tWa0FR?oc=5",
+    "outlet": "Hardware Busters",
     "topic": "Company watch",
-    "summary": "NervGen Receives FDA Breakthrough Therapy Designation for NVG-291 in Chronic Spinal Cord Injury The Manila Times",
-    "date": "2026-11-12",
-    "score": 21,
-    "tags": [
-     "Chronic injury",
-     "Watchlist: NervGen"
-    ],
-    "flags": [],
-    "matchedPriorities": [],
-    "eligible": true,
-    "why": "Surfaced for chronic.",
-    "firstSeen": "2026-11-12",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-elwkpo",
-    "kind": "news",
-    "title": "Quadriplegic Man Regains Movement with Neural Implants",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbUhKMUtvdW9hVUdYcWVvemEtclJiS1VDQkl2ekxldjU2QWZZczBwYUZ6X0FtX3ZaTEp6d0dLNThEUkNKWFdLNGFNN2x3THFLcTNybUY2WmItSUtxSjhlRm5MMG1iYkwwbUQ4NkpfUzdySE5CSTVQNWVNZk1YcmhIZDZQOF9kN2M?oc=5",
-    "outlet": "NeoTeo",
-    "topic": "Technology",
-    "summary": "Quadriplegic Man Regains Movement with Neural Implants NeoTeo",
-    "date": "2026-11-26",
+    "summary": "Neuralink GTA VI Demo Has a Trial Participant Flying Planes by Imagining Finger Taps Hardware Busters",
+    "date": "2026-11-22",
     "score": 20,
     "tags": [
-     "Cervical / tetraplegia"
+     "Hand & arm function",
+     "Watchlist: Neuralink"
     ],
     "flags": [],
-    "matchedPriorities": [],
-    "eligible": true,
-    "why": "Surfaced for cervical-level.",
-    "firstSeen": "2026-12-03",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-v61sv8",
-    "kind": "news",
-    "title": "Former Motocross Pro Defies Quadriplegic Prognosis Decades After Crash",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbXczTHRXdE12MkNTWHRsaXloN3NlNnVrMm1qOXlRQ1FMbjFjQjhVUWlJUi1LTmFKaGo1ZU1SYUl5cHZjLUlrd3l2TTJITnZHaWs3eVZicDZBZzR6aDNuNklXMkZ1MzhDcmd1ejQ1NzdRT0U3V2VtNnJnRlVZRE0zYmo3WTJGSHBYOFRJUDl0RGQtamxyN3RsX0FLajF1TnRXd1ZpUEtEbWRfamE2RnJTMnA5Zw?oc=5",
-    "outlet": "Dosya Haber",
-    "topic": "Technology",
-    "summary": "Former Motocross Pro Defies Quadriplegic Prognosis Decades After Crash Dosya Haber",
-    "date": "2026-11-30",
-    "score": 20,
-    "tags": [
-     "Cervical / tetraplegia"
+    "matchedPriorities": [
+     {
+      "key": "hand",
+      "label": "Hand & arm function",
+      "matched": [
+       "finger"
+      ]
+     }
     ],
-    "flags": [],
-    "matchedPriorities": [],
     "eligible": true,
-    "why": "Surfaced for cervical-level.",
-    "firstSeen": "2026-11-30",
+    "why": "Surfaced for hand & arm function.",
+    "firstSeen": "2026-11-23",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14990,6 +14747,37 @@
     "exploredNote": null
    },
    {
+    "id": "news-be42of",
+    "kind": "news",
+    "title": "Neuralink Trained a Brain Implant to Control a Speedboat in GTA VI - Root-Nation.com",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakQwenNldTAwWHpyaXVraWpEYlFxMHM4amJLLS1hcnluY2wxVDVnbTdGTy1pOE1WWVdHZzRmOS1adlBaQjJGZ0xqeEpWXy1oOEVHWGs0eVIxM1I5UkhpWlQ2VV8wNVBfdW1sNVljR28xRktwSkdIUnlmMGwzakkzNFUzMjg3TUNtSkpGQjdab3pFejB4LUhVSFhFWFF4YzZfbWc?oc=5",
+    "outlet": "Root-Nation.com",
+    "topic": "Technology",
+    "summary": "Neuralink Trained a Brain Implant to Control a Speedboat in GTA VI Root-Nation.com",
+    "date": "2026-11-21",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-21",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "news-wvfumm",
     "kind": "news",
     "title": "Synchron pauses trials of its wireless brain implant after the device underperformed in early participants",
@@ -15016,6 +14804,37 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-17",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-m33w5u",
+    "kind": "news",
+    "title": "Neuralink Shows a Trial Participant Playing GTA 6 With a Brain Implant",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kUEdDamYtbWM2NU1wejJKQ3ZYbXpVZ2ktQ1dMSmdoRXJHRjZ6OWRXRzktMnJvcDBTcWRNNlNyU2dwRUFQWHpzRkIwR2haZ1VQX2xxVUhkeEVPTi1lMTk0aVU0cHE3ZUtiWVI4TjZHclhxdw?oc=5",
+    "outlet": "TeslaNorth.com",
+    "topic": "Company watch",
+    "summary": "Neuralink Shows a Trial Participant Playing GTA 6 With a Brain Implant TeslaNorth.com",
+    "date": "2026-11-20",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-21",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15114,14 +14933,14 @@
     "exploredNote": null
    },
    {
-    "id": "news-m33w5u",
+    "id": "news-9atvs6",
     "kind": "news",
-    "title": "Neuralink Shows a Trial Participant Playing GTA 6 With a Brain Implant",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kUEdDamYtbWM2NU1wejJKQ3ZYbXpVZ2ktQ1dMSmdoRXJHRjZ6OWRXRzktMnJvcDBTcWRNNlNyU2dwRUFQWHpzRkIwR2haZ1VQX2xxVUhkeEVPTi1lMTk0aVU0cHE3ZUtiWVI4TjZHclhxdw?oc=5",
-    "outlet": "TeslaNorth.com",
+    "title": "Elon Musk's Neuralink participant plays GTA VI using brain implant a day after launch",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ0t5ZW9wbGxxUVZWYU5VOGJCT09VMG9iSzJHVHl0Y0R4QzF4YVg2X3o2eEFEdTBfVVd5VkZYbGIzZHhremx3VHBLWVZBUk85VFVmazVtX0xqN3dYTm1UQkx5eE5rYnpsMW1Bc3gtYlo2aTZCYlRIWjFaMnJ0OHhxS1ZUc1kzN01scVA0cFJKMFUwM1JxdG01ZHVCOFJzUE9XUzZvTUVBN2Y2MW9wQ19YWkExNXRHT3dOblFkRzR5dFQwSHp0cFE2N2dXcFVvWGJtSzBfOXc5d2wyUFdwRWFGMtIB5gFBVV95cUxQdmE0WFBFQXpXSDdRM3JEVl96SC15dGVRM210aW1pRjFpeS1nb0V5YnhkQWw1RUZOY0dHclNiSF9FWWdMXzRIUzg3QW5mRS1TZTI1LTVrZkxtSGFwN0ctNVpGNUozaW1CMVR5aW1lbXhUeWdKSElVR0txM1ZRZWVnUUMwYXdrLWd0aDY3MUxkTWlhWHZDQXoxY1VraVRBSV9CN01CNkJfMkdZWXlnM2ZHaXkyV21mdk9JZjhTMmFzYm5FUHRSeTVHQnJSN1NvSzY2TjJNZ0JfUGFyYkxVWF9IdDU4ejlFZw?oc=5",
+    "outlet": "Moneycontrol.com",
     "topic": "Company watch",
-    "summary": "Neuralink Shows a Trial Participant Playing GTA 6 With a Brain Implant TeslaNorth.com",
-    "date": "2026-11-20",
+    "summary": "Elon Musk's Neuralink participant plays GTA VI using brain implant a day after launch Moneycontrol.com",
+    "date": "2026-11-22",
     "score": 18,
     "tags": [
      "Brain-computer interface",
@@ -15139,20 +14958,20 @@
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-21",
+    "firstSeen": "2026-11-22",
     "isNew": false,
     "explored": false,
     "exploredNote": null
    },
    {
-    "id": "news-11e36fv",
+    "id": "news-1m3cnhj",
     "kind": "news",
-    "title": "GTA 6 Without a Controller: Neuralink Shows Brain Implant in Action",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02Qjk0QlRwampRcEFiQ29RSG9CRHg5WGY5bGZjQXJEMzI1MU9FdzRIa3RCTGJyaktCS2VuS09SVm41YzE0TFZFbFlmWTFqdXByV05DT2Q1ZzZKX2hKUzAyUm5rX3A?oc=5",
-    "outlet": "Parriva",
+    "title": "Neuralink patient plays GTA VI using brain implant instead of controller",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQld3SUMwNDB6V3VyV0V1TFltdVpVcWlGeWtSOVBBUThRS0p2cElocE43ZzhXbGV1aklaWEswMGtkVkpCeDFROWRZLTJSNnkzX1gzaU1EZlBYRjVpQVJ2MTdzSWVlazE1M3VWbzQwMXhVS3FRV3ZnbF9HeFJoNkcyWEZFUXpFMG9KM1ljQ3Bvc2RyNGQwXzlaYzd5dENqWnNiTm52M3hjekc?oc=5",
+    "outlet": "Geo News",
     "topic": "Company watch",
-    "summary": "GTA 6 Without a Controller: Neuralink Shows Brain Implant in Action Parriva",
-    "date": "2026-11-21",
+    "summary": "Neuralink patient plays GTA VI using brain implant instead of controller Geo News",
+    "date": "2026-11-22",
     "score": 18,
     "tags": [
      "Brain-computer interface",
@@ -15170,7 +14989,69 @@
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-05",
+    "firstSeen": "2026-11-22",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1st2hak",
+    "kind": "news",
+    "title": "Elon Musk Shares Video of Paralysed Man Playing GTA 6 With His Mind Using Neuralink Brain Implant",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjNsVDVfWjlIMWhIaGlpMGpEM3BmMURxVG95dklrR3VqSnVhRGhCSjJpR3NfUUhqcEdPSGN5a1N2bUJPSVhhVWQtNldEZ0xRSnZqbFcxMnhQV0FUazVUQjNvNmh0V2o2Sk44aURsVlA5WC01bVVDcWFqbWxTbEZYNDRpUUkxQVJmeFRr?oc=5",
+    "outlet": "www.techtimes.co.uk",
+    "topic": "Company watch",
+    "summary": "Elon Musk Shares Video of Paralysed Man Playing GTA 6 With His Mind Using Neuralink Brain Implant www.techtimes.co.uk",
+    "date": "2026-11-22",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-22",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-40rzzr",
+    "kind": "news",
+    "title": "What if you could move a wheelchair just by thinking about it? 🧠🤔💥⚜️ Neuralink participant Jake Schneider has shared footage of himself controlling a powered wheelchair using signals from his brain implant, without needing a joystick. It’s an incredible glim",
+    "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQeVVEajFYMEhYaXI5LXJvMDY5S0RBVmJqWHJ4a1JuR3laSUdVa2t3SU83T2p2Y1lFT0xfM2F4SG5yR1V5WWxxQlVYU1ZFbUU4a21zVXZpeXd2UjdlSnhKNFhmUWZsOGZyeFRYaVZqZEd2UFBfVmhYXzE4aFZaWlBiSlRBMXlVakFJYWx4VFlFT2J4bjdYUFVqMDlFZ3UtcWRrQ3Nwbl82MTRkWlgyWTNkYWdWc0dHVUIxWUlabDRQa05WNmd0eXJya1VPRmZzRVNQczZkZTBKYWhLUG5Pa3pNQ2h5T21WekxIZGJKMVBHOFZWTmVVam92cXZWVUFEOUlnSW0yLTd0TmNLQk5CLTZDeF9KZ05WUzM3MXUwNXNSYm43UU54LVVkRVV2cWxkYVdUUEdwQWp0TllydTlqZVNDazJDRG1XbDZkS0JzcTVDTlpwcWhMV3Y1cHlGRTh3UUN4d25jZ091NFdsUUJNSzFVLS1BRU5QYUtzRXRLSld6VFlsUEhlYlU2QTZCZEExd3NXcGN2RVJYVGpMZldDSW9JOFA4MUdLMlFjQkJmZ1BuOA?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "topic": "Company watch",
+    "summary": "What if you could move a wheelchair just by thinking about it? 🧠🤔💥⚜️ Neuralink participant Jake Schneider has shared footage of himself controlling a powered wheelchair using signals from his brain implant, without needing a joystick. It’s an incredible glim NewsBreak: Local News & Alerts",
+    "date": "2026-11-15",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-12-06",
     "isNew": true,
     "explored": false,
     "exploredNote": null
@@ -15389,9 +15270,9 @@
     "kind": "news",
     "title": "Brain-Computer Interface Clinical Trials: Nationwide Race to Recruit Patients",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yMDhkb0dLV1JrZWd5Yk5KU2RiZ3kzUGN6RUxpU09URGE2RmJGcW1tR3YzZXh3N25ZLWNWRmJObllHUDlhOHV2YTk4cmpaSmRfX29B?oc=5",
-    "outlet": "36Kr",
+    "outlet": "36氪",
     "topic": "Technology",
-    "summary": "Brain-Computer Interface Clinical Trials: Nationwide Race to Recruit Patients 36Kr",
+    "summary": "Brain-Computer Interface Clinical Trials: Nationwide Race to Recruit Patients 36氪",
     "date": "2026-11-23",
     "score": 16,
     "tags": [
@@ -15411,6 +15292,186 @@
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-25",
     "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1h8zmss",
+    "kind": "news",
+    "title": "Battery-free neuroprosthesis could help stroke survivors regain mobility",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSkJENFk1R1dRX2NZeUdqcGhDTjRVYlFMTng2d1daMkdLTU1VVmJCTmRLS2p5NE16LWU3Z1pHS2d3VXBxM09TTG5tOHhPck5QTVpQS3VJcHY5WDlseTdINlh2U2psSXV2ZjlDbWdsZXVBYzdaSXhQenBZYXF4SlpkQ0JyaTFuVFFFRU1UemdoLW1Xa1dOWk04cmZxcnh2d1N1U0k2YzltWQ?oc=5",
+    "outlet": "NR Times",
+    "topic": "Technology",
+    "summary": "Battery-free neuroprosthesis could help stroke survivors regain mobility NR Times",
+    "date": "2026-12-02",
+    "score": 16,
+    "tags": [
+     "Brain-computer interface"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "neuroprosthesis"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-12-06",
+    "isNew": true,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1dkye8u",
+    "kind": "news",
+    "title": "BCIs advance, stop, crawl toward commercialization",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVHNsU0FtMGRzdVI2ZVdxUzN5Zkl6b1VUVVRCY0JrdHozRGN2VEtBWWNQUGVWN2s2Qm9qM1BYRHpMZ3JneWFlQW5jY2gzVl9EMjdTTWZkckxYcHp0UWY0SGJVenY2dmhLXzc3dFh5NTNiSFlSOTVycURqVnJlTnVsWkhvTUwtWk93MFNWbUE1cjlvYm8?oc=5",
+    "outlet": "BioWorld News",
+    "topic": "Company watch",
+    "summary": "BCIs advance, stop, crawl toward commercialization BioWorld News",
+    "date": "2026-12-02",
+    "score": 16,
+    "tags": [
+     "Brain-computer interface"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "bci"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-12-04",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1xcqnsa",
+    "kind": "news",
+    "title": "Paradromics Achieves Real-Time Speech With Connexus Brain-Computer Interface",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONGY0ajgwdkhRdDlYM1dWSm0wUVdla0JJY19rS1VyX3FRWmJ6VlpQck43aUs0TThveWVSRTBCaUVYZnpOZzFVU0hfa214ZjZQVjdZbmN2WVFuUlJnczBKWjNHMXBYRDF4cVExdUFldVNTMHhmdWV3VHpNdF9SMHR5M3I0MjdVZ3RiNjF5QTNGdXVBUU5uczc5ZlZCZWNib2JmZEgwRVI4dXpYa250NWNwcW80T3lhUQ?oc=5",
+    "outlet": "Medical Product Outsourcing",
+    "topic": "Company watch",
+    "summary": "Paradromics Achieves Real-Time Speech With Connexus Brain-Computer Interface Medical Product Outsourcing",
+    "date": "2026-12-03",
+    "score": 16,
+    "tags": [
+     "Brain-computer interface"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain-computer interface"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-12-05",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-18p970n",
+    "kind": "news",
+    "title": "Dr. Andres Lozano and Dr. Jerrold Vitek Join Subsense’s Advisory Board to Guide the Clinical Path for NanoBCI",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX3NzeEcyZEo3dW04d0NjT1U2X21IMTROSGcxOHNTc3BCYlRPYThFbEp6MmVia1RwWVF0UHZYODVTU3Rkc1IzQkxsdnAxd2E0Qm9BYkJmZXMtMUZ5eFVLbF9PWl9CSkRua2lwTF9mSUxIU1hLT296R19xTjhJQjhUTW5JVG00OVJFNTE2c2R5MTFfdw?oc=5",
+    "outlet": "Yahoo Finance",
+    "topic": "Company watch",
+    "summary": "Dr. Andres Lozano and Dr. Jerrold Vitek Join Subsense’s Advisory Board to Guide the Clinical Path for NanoBCI Yahoo Finance",
+    "date": "2026-12-01",
+    "score": 16,
+    "tags": [
+     "Brain-computer interface"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "bci"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-12-06",
+    "isNew": true,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-5rxud2",
+    "kind": "news",
+    "title": "Neuroethics becomes a new front in US-China BCI race",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYzVfQ014UGpnX0JKb1VfUGlYRlA2RE83dUw1UHNIMHcwY3ozYzQ2UTRuMkx0TzZLbnJrRzFHQ0ItZU0wbGhRX2dpLVI2Mzc0RFB5ZEIxaUNXUzRUOXRVREJvXzZMS1N4Z2thTk1POUdvd2p0UTFaYzJRQUlpdE84Z3BTV2pxX0RBWTBsOVc1bG9DbFhEWjN3bg?oc=5",
+    "outlet": "BioWorld News",
+    "topic": "Company watch",
+    "summary": "Neuroethics becomes a new front in US-China BCI race BioWorld News",
+    "date": "2026-12-03",
+    "score": 16,
+    "tags": [
+     "Brain-computer interface"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "bci"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-12-04",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1hc52ox",
+    "kind": "news",
+    "title": "A study of an implant for blood pressure problems after spinal cord injury has enrolled 34 people.",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXJmcVpsTmR2d2NMd3hzNXFOS1pLNEFGRWo3NW9DTFJONTNacnF6d3lOQzdkQlc3VEc3STRnMmM1LUNBV1lOZG1xSm5jdGk2T2l4dWlvel96bUM4Sm1LVmxhY2dLZkdWVFA4RWNSTDFjYXE0Sy1HMHlCZjNDWG43eEx6SlNDSDdpdWtZejJVTWVva2NBSFUxM1NoaHVNcnJkWEVVMzFVMlRkeU5fRzlJV3JXY2xsQQ?oc=5",
+    "outlet": "Stock Titan",
+    "topic": "Company watch",
+    "summary": "A study of an implant for blood pressure problems after spinal cord injury has enrolled 34 people. Stock Titan",
+    "date": "2026-12-03",
+    "score": 15,
+    "tags": [
+     "Autonomic / blood pressure / bladder / bowel"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "auto",
+      "label": "Autonomic / blood pressure / bladder / bowel",
+      "matched": [
+       "blood pressure"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for autonomic / blood pressure / bladder / bowel.",
+    "firstSeen": "2026-12-06",
+    "isNew": true,
     "explored": false,
     "exploredNote": null
    }
@@ -15493,9 +15554,9 @@
       "date": "2026-12-01"
      },
      {
-      "title": "A Rancher, a Spine Injury and a New Research Project - University of Colorado Anschutz",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSncyTDdTNTMyNzVSaEdkbWZWb056djZtaGdMWUEzVjJMSm9GVnFtQWlJby1vbDJOdE5FeFdwLUhHQVRMSTUxQnFWYndNVkpfNXh3aUYzWHR6bnQxOFhPZ3lUMzUyMVJpVHRaTVZIekh4aFZnV0lfbE5iMnNYOTdFcDFYemZpZ0xOTFRLbUNmZVU4UHEwWHFv0gGnAUFVX3lxTE9sYzJYNlY3WHM3OTczWDFlU3VKTnhJTWNjOXhHRnJqQXNhSlRGd3ZlUk8xLUVkdXFNNWVqYXVJRmNzUjlzMjZJMlpLNFB2RzVxdXEyZkxCbGdLYUxSVjVGYS10eTMxN1hFc2djeWV2TUtwYTRheG1YczhnRU5UbllKQWI0TF9SRVBoQzNCYW05ek52VnRSdmx6VW9RMzVtdXdtTUZOWU5n?oc=5",
-      "date": "2026-09-29"
+      "title": "HHS Announces More Than $35 Million in New Grants for Disability Research, Technology, and Training - HHS.gov",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcEpQb1oyQy1mRnUtMG43RGN3bWJ6U0hjSE5fQndGM1RtazVSRlEwTVNSMGJuV1ZoVE5TaWpWaXdhdEhJZ0pGNnZ4ZVdTdHl2M0dxbUxGSVlMeFZWWmItX3d4N25zR1YwVmtwQ3d6MjVPRk1qWWpvNk9vZFZTRkNZR25xU1drVEF0Q1E4dGVlOFB6WVk2dmpQel95UFl1Zw?oc=5",
+      "date": "2026-10-28"
      }
     ],
     "date": null,
@@ -15530,9 +15591,9 @@
       "date": "2026-10-06"
      },
      {
-      "title": "'Gives you hope': New simulator at Kennedy Krieger helps patients regain driving independence - WMAR 2 News Baltimore",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeFZqcmczWDZRM1ZKMkJXRHAyeC1JbGdnaVVfaW9TNkJJVWdHOEt6LTJaLWtFLV9JRnZZQWhzbEdRUWJTTC1mTjZJMU1SZFZ0ZmN1QzBjYmtUZ3U4QzgwSVNMb24yaURXbVFxTU1SZUNjNGJDOUNlSVRkQjRxSnFuaGthVjJpUjFHOWZfLW1Wa09hcEdMREUwRFRpZ2FIbmt5dmZuaHRsUk92Nl84ZXo5eG9BRzQ4NFplLXRZY3lJRFBucVZhT2ViWl9GZkQ2NlV3ODlJeklSQ3I5TU0?oc=5",
-      "date": "2026-09-24"
+      "title": "Driving simulator gives new hope to Kennedy Krieger patients with spinal cord injury - Baltimore Fishbowl",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWkRUWU5IMmtBMVppdUtQUzhsSElwN29aYVYzLW5UalhGd0QzdTN1Z1FFRGc5d19IMW1hZHI3czNZZFhXdFNVS2hGRDBNTmExNThwaFFvTERXWXNjZmJvOUFUNUVZbEY5R3BnU1NRdkZydENNWG1zZ3N5XzhsSk5OeTc0eGtPdTlXeEZybjd3M2dlcHVRRTMtQ2YyZWZHcGlHU0NGTmhkM2p0ZGxlUGU0ZjRSRm9tZmQ5ZXUzZGpfV28?oc=5",
+      "date": "2026-09-16"
      },
      {
       "title": "Pediatric Spine Program Provides Comprehensive, Multidisciplinary Care - Johns Hopkins Medicine",
@@ -15670,14 +15731,14 @@
     "linkStatus": "unverified",
     "recentNews": [
      {
-      "title": "Rehabilitation for adults and children after traumatic injury - Mayo Clinic",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZjkyWXNYdFVPVHBWTGF5TTAwUW15eWZnS0hNUDFPaDVhWjFxeHFYSDVNVHlRYzdrd2paRWZPQnU2bWJJSEI4X204ZGxwZVEwNVVqTGVWWDM1dnktaFQ2WlJoaFQ5d1EyUE1zaFd3eDlFNVlPTnRGakc5clYxaGk3VDNQcm50WE9ZNFhXTTI0bDZNeHJYZk8xbTVqQ1hZOUJtdl9IWUx3ODc2TUVqQWtmTEkwS0JoSGhfUUQ1aF8tQ3JOYWd2aTYtVW1hUjZ6T1N2?oc=5",
-      "date": "2026-09-10"
-     },
-     {
       "title": "3D-printed spinal implants: A personalized fit - Mayo Clinic News Network",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOanZRRTdkR1FJZ0gyNzEwWndBWTNBMk5ZbGJ2N0lsXzVfZXhFNi12RUR0NU9wOWQxQmpsdGpiZTJmZ2VMQzlma21vMXpzUHdodTYyVlJZMzA4Z3BuaFZnd1hEalVGVXVxRHowYmJwUEplOUZpbjlndGF0cDJsVEQwN0gxdjludlMtQ1AyemstaElSVVczcWhTOURXS2NJVlNudFAxVUN5WUlYRUVpYWJGa2NMY2R6U2V2UnFVTw?oc=5",
       "date": "2026-10-13"
+     },
+     {
+      "title": "Rehabilitation for adults and children after traumatic injury - Mayo Clinic",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZjkyWXNYdFVPVHBWTGF5TTAwUW15eWZnS0hNUDFPaDVhWjFxeHFYSDVNVHlRYzdrd2paRWZPQnU2bWJJSEI4X204ZGxwZVEwNVVqTGVWWDM1dnktaFQ2WlJoaFQ5d1EyUE1zaFd3eDlFNVlPTnRGakc5clYxaGk3VDNQcm50WE9ZNFhXTTI0bDZNeHJYZk8xbTVqQ1hZOUJtdl9IWUx3ODc2TUVqQWtmTEkwS0JoSGhfUUQ1aF8tQ3JOYWd2aTYtVW1hUjZ6T1N2?oc=5",
+      "date": "2026-09-10"
      },
      {
       "title": "Longtime Mellencamp Guitarist Back on Stage After Mayo Clinic Team Finds Rare Cause of Mobility Loss | Newswise - Newswise",
