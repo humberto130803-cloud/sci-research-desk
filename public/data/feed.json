@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T03:02:16.166Z",
- "date": "2026-12-12",
+ "generatedAt": "2026-12-13T01:49:02.088Z",
+ "date": "2026-12-13",
  "profile": {
   "displayName": "",
   "siteTitle": "SCI Research Desk",
@@ -1165,80 +1165,6 @@
     "exploredNote": null
    },
    {
-    "id": "NCT06464744",
-    "kind": "trial",
-    "title": "Efficacy of rTMS Treatment After Spinal Cord Injury",
-    "officialTitle": "Investigating the Efficacy of rTMS Treatment in Improving Motor Function After Spinal Cord Injury: A Placebo-controlled Study",
-    "url": "https://clinicaltrials.gov/study/NCT06464744",
-    "summary": "There is accumulating evidence that neuromodulation by repetitive transcranial magnetic stimulation (rTMS) of the motor cortex holds promise as a treatment for rehabilitation of motor function following a spinal cord injury. This study is designed to assess the clinical potential of non-invasive stimulation of the primary motor cortex to improve motor functions.The results will help to evaluate the clinical relevance of motor cortex stimulation for motor functions in patients with spinal cord injury. The outcomes of this study could potentially support the initiation of a larger clinical trial and the development of a new routine treatment.",
-    "conditions": [
-     "Spinal Cord Injuries",
-     "Myelopathy"
-    ],
-    "interventions": [
-     "PROCEDURE: Repetitive transcranial magnetic stimulation (rTMS)",
-     "PROCEDURE: Placebo stimulation using a placebo coil"
-    ],
-    "sponsor": "Oslo University Hospital",
-    "status": "RECRUITING",
-    "phase": "NA",
-    "studyType": "INTERVENTIONAL",
-    "enrollment": 20,
-    "minAge": 18,
-    "maxAge": 80,
-    "stdAges": [
-     "ADULT",
-     "OLDER_ADULT"
-    ],
-    "sex": "ALL",
-    "date": "2026-10-28",
-    "startDate": "2024-01-15",
-    "completionDate": "2029-09",
-    "locations": [
-     {
-      "facility": "Oslo University Hospital - Rikshospitalet",
-      "city": "Oslo",
-      "state": "Norway",
-      "country": "Norway",
-      "status": "RECRUITING"
-     }
-    ],
-    "countries": [
-     "Norway"
-    ],
-    "contact": {
-     "name": "Mark Züchner, MD, PhD",
-     "email": "mark.zuchner@medisin.uio.no",
-     "phone": "+47 23070000"
-    },
-    "eligibilityText": "Inclusion Criteria: * Age over 18 years and less than 80 years * Chronic patients with an incomplete cervical and/or thoracic spinal cord injury (traumatic and non-traumatic) affecting upper and/or lower extremities (i.e., C4-T12 and classified as ASIA C or D) (Figure 138). * Capable and willing to provide informed consent and able to adhere to the treatment schedule * Patients who can be followed for the whole duration of the study 6.3 Exclusion criteria * Contraindication to rTMS: * past severe head trauma * history of epilepsy or ongoing epilepsy * active cerebral tumor * intracranial hypertension * implanted ferromagnetic devices such as cardiac pacemaker and neurostimulator and cochlear implants * pregnancy or lactation. * Any clinically significant or unstable medical or psychiatric disorder * Other ongoing research protocol or recent past protocol within two months before the inclusion * History of treatment with Deep Brain Stimulation (DBS) * Subjects protected by law (guardianship or tutelage measure) * History of substance abuse (alcohol, drugs) * Pending litigation * Impossibility to understand the protocol or to fill out the forms * Chronic use of sedative medication * Participation in another clinical trial evaluating spinal cord injury",
-    "score": 60,
-    "tags": [
-     "Spinal cord stimulation",
-     "Cervical / tetraplegia",
-     "C4–C5 named",
-     "AIS C/D in scope",
-     "Chronic injury",
-     "Age OK (cap 80)"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "neuromodulation"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation, cervical-level, chronic.",
-    "firstSeen": "2026-07-28",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "NCT05863754",
     "kind": "trial",
     "title": "Grasp-Release Assessment of a Networked Neuroprosthesis Device",
@@ -1831,6 +1757,80 @@
     ],
     "eligible": true,
     "why": "Surfaced for hand & arm function and activity-based rehab & exoskeleton, cervical-level.",
+    "firstSeen": "2026-07-28",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "NCT06464744",
+    "kind": "trial",
+    "title": "Efficacy of rTMS Treatment After Spinal Cord Injury",
+    "officialTitle": "Investigating the Efficacy of rTMS Treatment in Improving Motor Function After Spinal Cord Injury: A Placebo-controlled Study",
+    "url": "https://clinicaltrials.gov/study/NCT06464744",
+    "summary": "There is accumulating evidence that neuromodulation by repetitive transcranial magnetic stimulation (rTMS) of the motor cortex holds promise as a treatment for rehabilitation of motor function following a spinal cord injury. This study is designed to assess the clinical potential of non-invasive stimulation of the primary motor cortex to improve motor functions.The results will help to evaluate the clinical relevance of motor cortex stimulation for motor functions in patients with spinal cord injury. The outcomes of this study could potentially support the initiation of a larger clinical trial and the development of a new routine treatment.",
+    "conditions": [
+     "Spinal Cord Injuries",
+     "Myelopathy"
+    ],
+    "interventions": [
+     "PROCEDURE: Repetitive transcranial magnetic stimulation (rTMS)",
+     "PROCEDURE: Placebo stimulation using a placebo coil"
+    ],
+    "sponsor": "Oslo University Hospital",
+    "status": "RECRUITING",
+    "phase": "NA",
+    "studyType": "INTERVENTIONAL",
+    "enrollment": 20,
+    "minAge": 18,
+    "maxAge": 80,
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "sex": "ALL",
+    "date": "2026-10-28",
+    "startDate": "2024-01-15",
+    "completionDate": "2029-09",
+    "locations": [
+     {
+      "facility": "Oslo University Hospital - Rikshospitalet",
+      "city": "Oslo",
+      "state": "Norway",
+      "country": "Norway",
+      "status": "RECRUITING"
+     }
+    ],
+    "countries": [
+     "Norway"
+    ],
+    "contact": {
+     "name": "Mark Züchner, MD, PhD",
+     "email": "mark.zuchner@medisin.uio.no",
+     "phone": "+47 23070000"
+    },
+    "eligibilityText": "Inclusion Criteria: * Age over 18 years and less than 80 years * Chronic patients with an incomplete cervical and/or thoracic spinal cord injury (traumatic and non-traumatic) affecting upper and/or lower extremities (i.e., C4-T12 and classified as ASIA C or D) (Figure 138). * Capable and willing to provide informed consent and able to adhere to the treatment schedule * Patients who can be followed for the whole duration of the study 6.3 Exclusion criteria * Contraindication to rTMS: * past severe head trauma * history of epilepsy or ongoing epilepsy * active cerebral tumor * intracranial hypertension * implanted ferromagnetic devices such as cardiac pacemaker and neurostimulator and cochlear implants * pregnancy or lactation. * Any clinically significant or unstable medical or psychiatric disorder * Other ongoing research protocol or recent past protocol within two months before the inclusion * History of treatment with Deep Brain Stimulation (DBS) * Subjects protected by law (guardianship or tutelage measure) * History of substance abuse (alcohol, drugs) * Pending litigation * Impossibility to understand the protocol or to fill out the forms * Chronic use of sedative medication * Participation in another clinical trial evaluating spinal cord injury",
+    "score": 56,
+    "tags": [
+     "Spinal cord stimulation",
+     "Cervical / tetraplegia",
+     "C4–C5 named",
+     "AIS C/D in scope",
+     "Chronic injury",
+     "Age OK (cap 80)"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "neuromodulation"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation, cervical-level, chronic.",
     "firstSeen": "2026-07-28",
     "isNew": false,
     "explored": false,
@@ -12574,7 +12574,7 @@
     "eligible": true,
     "why": "Surfaced for hand & arm function and autonomic / blood pressure / bladder / bowel, cervical-level.",
     "firstSeen": "2026-12-12",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -12828,7 +12828,7 @@
     "eligible": true,
     "why": "Surfaced for breathing & diaphragm, cervical-level.",
     "firstSeen": "2026-12-12",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -13743,6 +13743,36 @@
     "exploredNote": null
    },
    {
+    "id": "PMID43172363",
+    "kind": "paper",
+    "title": "Spinal cord motion predicts postoperative recovery in degenerative cervical myelopathy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172363/",
+    "doi": "10.1016/j.spinee.2026.12.001",
+    "journal": "The spine journal : official journal of the North American Spine Society",
+    "authors": [
+     "Pfyffer D",
+     "Pfender N",
+     "Zipser CM",
+     "Rosner J"
+    ],
+    "authorLine": "Pfyffer D, Pfender N, Zipser CM et al.",
+    "pubType": "Journal Article",
+    "date": "2026-12-11",
+    "summary": "Identifying degenerative cervical myelopathy (DCM) patients who may best respond to surgical decompression is crucial for refining treatment strategies. New diagnostic tools are urgently needed. Spinal cord motion is increased in DCM and assumed to be part of the pathophysiology, while it contributes to dynamic mechanical strains onto the spinal cord. However, its clinical value, particularly to predict postoperative recovery remains open. To determine the predictive value of preoperative spinal cord motion measurements for postoperative recovery in DCM. Prospective longitudinal cohort study. Forty DCM patients underwent MRI, neurological examination, and neurophysiological assessments (N=24) before and 6 months after decompressive surgery. Postoperative clinical recovery (i.e., mJOA score; sensory and motor assessments; QuickDASH score) and neurophysiological readouts of spinothalamic…",
+    "score": 20,
+    "tags": [
+     "Cervical / tetraplegia"
+    ],
+    "flags": [],
+    "matchedPriorities": [],
+    "eligible": true,
+    "why": "Surfaced for cervical-level.",
+    "firstSeen": "2026-12-13",
+    "isNew": true,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "PMID43076628",
     "kind": "paper",
     "title": "Treatment of the Ambulatory Child With Cerebral Palsy: Identifying, Understanding, and Managing Lower Extremity Deformities.",
@@ -13767,6 +13797,36 @@
     "why": "Surfaced for cervical-level.",
     "firstSeen": "2026-11-24",
     "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "PMID43177220",
+    "kind": "paper",
+    "title": "Correspondence Between Trunk- and Upper-Arm-Worn Accelerometry in Manual Wheelchair Users with Cervical Spinal Cord Injury: An Exploratory Study for Evaluating Physical Activity Assessment in Free-Living Conditions.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177220/",
+    "doi": "10.3390/s26237636",
+    "journal": "Sensors (Basel, Switzerland)",
+    "authors": [
+     "Masaki S",
+     "Takashima A",
+     "Watanabe Y",
+     "Kurabayashi D"
+    ],
+    "authorLine": "Masaki S, Takashima A, Watanabe Y et al.",
+    "pubType": "Journal Article",
+    "date": "2026-12-03",
+    "summary": "Physical activity monitoring is important for long-term health management in people with spinal cord injury (SCI). The use of upper-limb accelerometers has been proposed to measure it. However, such sensors may interfere with daily wheelchair propulsion. This exploratory study examined whether trunk-mounted accelerometers could estimate upper-arm acceleration under free-living conditions. Four young male manual wheelchair users with tetraplegia due to cervical SCI (C7-C8) wore accelerometers on the chest and upper arm continuously for 4 weeks. Signal vector magnitude (SVM) and mean amplitude deviation (MAD) were calculated for 5 s epochs. Generalized additive models predicting arm SVM from each chest metric were evaluated. Models fitted to three participants were tested on the fourth (cross-participant models), and models fitted to each participant's own data were tested on held-out time…",
+    "score": 20,
+    "tags": [
+     "Cervical / tetraplegia"
+    ],
+    "flags": [],
+    "matchedPriorities": [],
+    "eligible": true,
+    "why": "Surfaced for cervical-level.",
+    "firstSeen": "2026-12-13",
+    "isNew": true,
     "explored": false,
     "exploredNote": null
    },
@@ -14013,88 +14073,39 @@
     "exploredNote": null
    },
    {
-    "id": "PMID43103423",
+    "id": "PMID42913645",
     "kind": "paper",
-    "title": "Early Mortality, Operative Utilization, and Limitations of Comparative Evidence in Geriatric Traumatic Cervical Spinal Cord Injury: A Systematic Review.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43103423/",
-    "doi": "10.1177/21925682261514387",
-    "journal": "Global spine journal",
+    "title": "Restoration of volitional lower-limb movement after motor-complete spinal cord injury with brain-spine interface.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42913645/",
+    "doi": "10.1016/j.medj.2026.101334",
+    "journal": "Med (New York, N.Y.)",
     "authors": [
-     "Scarsbrook MW",
-     "Rajaboina B",
-     "Kolodisner JG",
-     "Steidley IG"
+     "Jiang X",
+     "Shi M",
+     "Liu J",
+     "Chen J"
     ],
-    "authorLine": "Scarsbrook MW, Rajaboina B, Kolodisner JG et al.",
-    "pubType": "Journal Article, Review",
-    "date": "2026-11-27",
-    "summary": "Study DesignSystematic Review.ObjectivesTo evaluate early outcomes and operative utilization in geriatric traumatic cervical spinal cord injury (cSCI) and determine whether existing literature provides adequately risk-adjusted comparative evidence between operative and non-operative management.MethodsA PRISMA-guided systematic review was conducted of studies published from 2000-2026 reporting early (in-hospital or &#x2264;90-day) outcomes in adults aged &#x2265;65 years with traumatic cSCI. Overlapping cohorts were identified, and exploratory random-effects meta-analyses of in-hospital mortality and operative utilization were restricted to non-overlapping cohorts. Mortality was summarized by injury phenotype, time window, and neurologic severity. Comparative findings were synthesized narratively because of heterogeneity and confounding by indication.ResultsThirteen reports (31,614…",
-    "score": 16,
-    "tags": [
-     "Cervical / tetraplegia"
-    ],
-    "flags": [],
-    "matchedPriorities": [],
-    "eligible": true,
-    "why": "Surfaced for cervical-level.",
-    "firstSeen": "2026-11-28",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "PMID43086284",
-    "kind": "paper",
-    "title": "Myotome conversion from zero reveals recovery beyond pooled motor scores after cervical spinal cord injury: a proof-of-concept analysis.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43086284/",
-    "doi": "10.1038/s41393-026-01277-z",
-    "journal": "Spinal cord",
-    "authors": [
-     "Aguirre Guemez AV",
-     "Geed S",
-     "Groah SL"
-    ],
-    "authorLine": "Aguirre Guemez AV, Geed S, Groah SL",
+    "authorLine": "Jiang X, Shi M, Liu J et al.",
     "pubType": "Journal Article",
-    "date": "2026-11-25",
-    "summary": "Retrospective proof-of-concept analysis. We propose myotome conversion from zero (MC-0) as a proof-of-concept analytic metric that can better differentiate segmental recovery patterns obscured by pooled motor scores and AIS grade. Data from the Spinal Cord Injury Model Systems Database (SCIMS; 2016-2023). Retrospective proof-of-concept analysis of participants with traumatic cervical SCI from the SCIMS Database. For each key upper-extremity myotome we tabulated the number of low MC-0 (improvement to 1-2/5 from a baseline motor score of 0/5), and high MC-0 (improvement to &#x2265;3/5 from a baseline of 0/5). We analyzed the proportion of upper-extremity myotomes demonstrating MC-0, the proportion without conversion, the distribution of conversion by neurological level of injury, and clinically meaningful UEMS changes, alongside AIS grade stability, between inpatient rehabilitation…",
-    "score": 16,
+    "date": "2026-12-11",
+    "summary": "Spinal cord injury (SCI) interrupts volitional control of lower limbs. Brain-spine interfaces (BSIs), which decode cortical motor intent to trigger epidural electrical stimulation (EES), can provide an artificial pathway linking the brain to spinal motor circuits. Reported benefit, however, has been confined to participants who already retain substantial motor function, leaving unresolved whether those with little or no motor function can benefit, how soon, and how consistently. Three individuals with motor-complete SCI were enrolled in a registered trial (ChiCTR2500095359). None could stand or step with braces, walking aids, or physical assistance. Each received one depth electrode per hemisphere in the lower-limb motor cortex and an epidural paddle spanning the L1-S2 nerve roots. The participants underwent 2-3 weeks of closed-loop BSI training. The interface restored brain-controlled…",
+    "score": 18,
     "tags": [
-     "Cervical / tetraplegia"
+     "Spinal cord stimulation"
     ],
     "flags": [],
-    "matchedPriorities": [],
-    "eligible": true,
-    "why": "Surfaced for cervical-level.",
-    "firstSeen": "2026-11-26",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "PMID43081904",
-    "kind": "paper",
-    "title": "Spontaneous Cervical Spinal Epidural Hematoma in Patients Undergoing Hemodialysis: A Report of Two Cases.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43081904/",
-    "doi": "10.1111/hdi.70136",
-    "journal": "Hemodialysis international. International Symposium on Home Hemodialysis",
-    "authors": [
-     "Jeon HK",
-     "Song SH"
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "epidural electrical stimulation"
+      ]
+     }
     ],
-    "authorLine": "Jeon HK, Song SH",
-    "pubType": "Case Reports, Journal Article",
-    "date": "2026-11-25",
-    "summary": "Spontaneous spinal epidural hematoma is a rare but potentially life-threatening complication in patients undergoing hemodialysis. These patients may be at increased risk due to anticoagulant and antiplatelet therapy, uremia-related platelet dysfunction, and vascular fragility. Early diagnosis and prompt treatment are essential to prevent irreversible spinal cord injury. We report two cases of spontaneous cervical spinal epidural hematoma in patients undergoing hemodialysis. We describe the clinical presentation, radiological findings, treatment strategies, and neurological outcomes of two hemodialysis patients with spontaneous cervical spinal epidural hematoma. Both patients presented with sudden neck pain and neurological deficits and were classified as Grade C according to the American Spinal Injury Association Impairment Scale. One patient showed rapid neurological improvement within…",
-    "score": 16,
-    "tags": [
-     "Cervical / tetraplegia"
-    ],
-    "flags": [],
-    "matchedPriorities": [],
     "eligible": true,
-    "why": "Surfaced for cervical-level.",
-    "firstSeen": "2026-11-25",
+    "why": "Surfaced for spinal cord stimulation.",
+    "firstSeen": "2026-10-24",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14144,10 +14155,10 @@
     "id": "news-db7ou6",
     "kind": "news",
     "title": "YouTube 'suspended' quadriplegic and non-verbal Neuralink patient over his AI voice",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYXBRbDJ6WTJNOWMwVVNCREJBYS1RMUZ5OWFxdFFOanZDYzMzYWkwTDl0MVREb0dHdFVwX1loOWc4cmo0RmlMdkZRdGZPU2h6WHU4eFU1and2ZVlQR056cjNsRmpxOG9FU1dKT2toN25CMGhCTlAyMGZuRzdjVGlZSmI5UE9EcWZQeFotZk14OUdGUGRkLTBBQUxoTGNRYTN3dDF1RC1PdWtXUFNGaTZXb0RKdDgxRHFSQ01mUmdYX2d0VjVMTFhVdHBxMkFyZGFVbXVIV0hVOE5qdTRlb1dRZGVnLXMtQQ?oc=5",
-    "outlet": "AOL.com",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVzFrZXE2UkV1UmRpS2NjT3I0a2EwU3h2QnRZMXlfanM4LVU1NWhnSWhmQ0J0RGtrYkZHMjZSb1RKYUxiczRycGktUUtlNWR4RjBDWUxIUy1obnBLYmhyZVR3V3RZbWVySndpSWM1d3BfdmFkYXJNRFRqRVJKc0taSXJGZlFmRHFpdmVqd2lsdmtpSG5IM28wclhpai1PZUluU2Y0SmI4TmJBR3ZLT2hOa3pyemd4QUZlZks2TG10cEpzM29RVC1R0gHMAUFVX3lxTFBkbHRtUWRJVVVDVXhtN2pyR183SHNTWVpyaTZ4cUNiUzhiVjhRbnJGZ1ptRDZRNTQxeFhrNEtQNzY3cEtyb1lVanVQSUJZNWhyVFRISWdYZHI1RWV2QzQ0c2FEdnVpTUg0Q2w2dHhFMXdTTjN0MkJkWlFMcGk0RWxYbVY1Nm0tOS1qRml5Zll6N3N0bWFTOHdPYkVNcWNOYVNtMlgzdGo5cGdldWNGVTBlcHFmV0ktMUtsRU5pdDBRQ1BpcXJOa0VWUjBadg?oc=5",
+    "outlet": "Daily Express US",
     "topic": "Technology",
-    "summary": "YouTube 'suspended' quadriplegic and non-verbal Neuralink patient over his AI voice AOL.com",
+    "summary": "YouTube 'suspended' quadriplegic and non-verbal Neuralink patient over his AI voice Daily Express US",
     "date": "2026-12-05",
     "score": 26,
     "tags": [
@@ -14159,6 +14170,37 @@
     "eligible": true,
     "why": "Surfaced for cervical-level.",
     "firstSeen": "2026-12-05",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1i6zim6",
+    "kind": "news",
+    "title": "CU Anschutz and Craig Hospital Researchers Explore Spinal Cord Stimulation to Restore Movement",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVFhmUmM1dTBxcHVMMXR5VnRUa1ZZNXhoQTNiSzZFMW5ub0t4QkNCdEJld1VON3BRdm1WeF9kTmU3UUp5TUFQTkpqWlNTbjFTZXFOSzRZOFJ2LUlQU1VfcEUtZ1padk5PNXBrdk92Y2ZCODRjQlVSTjA2V3dKVkx0eGFpYU1ucm5qQm1IZ01WTzdvMHZGQWtZeU0wLVVzYzg2Y1ZWUE5mb1VDYmxVSmM3OG5OdHk2ZExjcWtXU3pPRDJBeWpoWGFkMUpzX2tsQmxK?oc=5",
+    "outlet": "University of Colorado Anschutz",
+    "topic": "Technology",
+    "summary": "CU Anschutz and Craig Hospital Researchers Explore Spinal Cord Stimulation to Restore Movement University of Colorado Anschutz",
+    "date": "2026-12-01",
+    "score": 24,
+    "tags": [
+     "Spinal cord stimulation",
+     "Watchlist: Craig Hospital"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "spinal cord stimulation"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation.",
+    "firstSeen": "2026-12-02",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14260,7 +14302,7 @@
     "id": "news-vbbp5x",
     "kind": "news",
     "title": "Man Controls Robot Arm With Neuralink Brain Implant, Elon Musk Reacts",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2dIYmVKaG51Wk9qWUJCSkFXaEV0WTBsODFkYjNTNVdmc25ncExMYXJpY0RRUHgxUWMzNzhrMW5taHpsOUltOXhybVIySElCSFBNeFFDdUo4UzJFWlBZR0RmaUMxS2ozUnZlZWZMcGszUFNVTGtfaUEwM1Vlc3FhUUp5OGNDeTBRaXFMcmxTUk9XRFlxYVJsc25xRE1DQU53S2dOSmw3QjRvTFI3NUHSAbYBQVVfeXFMTkt4N215aWV2bk9fZVZuRTM5ampQc0dWZmRkZEQ4WHNpa2RQYXE2SGxPa3JiclN1bTk4TkVHU3BkY3pUNG91SVJwOXBzak4xVDZGd2JwMUM0VEtxODItM0M1Ymh4bU5lNlUyaFg5em1nZ3RUTVpPelRUaXB0N1dTV0paUGNjT2ZNRTVrZTBmR0VmQzk0SEE3NUtlNnc3NXJUQ3dNa1oyX1FZNDNwck5DYXpjSHB4Z0E?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2dIYmVKaG51Wk9qWUJCSkFXaEV0WTBsODFkYjNTNVdmc25ncExMYXJpY0RRUHgxUWMzNzhrMW5taHpsOUltOXhybVIySElCSFBNeFFDdUo4UzJFWlBZR0RmaUMxS2ozUnZlZWZMcGszUFNVTGtfaUEwM1Vlc3FhUUp5OGNDeTBRaXFMcmxTUk9XRFlxYVJsc25xRE1DQU53S2dOSmw3QjRvTFI3NUE?oc=5",
     "outlet": "NDTV",
     "topic": "Company watch",
     "summary": "Man Controls Robot Arm With Neuralink Brain Implant, Elon Musk Reacts NDTV",
@@ -14345,7 +14387,7 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-12-12",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -14399,37 +14441,6 @@
     "eligible": true,
     "why": "Surfaced for cervical-level.",
     "firstSeen": "2026-12-08",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1wpulch",
-    "kind": "news",
-    "title": "Elon Musk's Neuralink Gets FDA Green Light for First-Ever Pivotal Brain Implant Trial",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjRZTVVGNlJKXzRwSjVKaEt1cjF4emlFOXhHMjV4RDVqNkZhR2l4M0NGV3poc01IcHJmX0tzWE9tLWpRVTZZckJpUU1NQjdtQmltblhtNVJzYnZDYVBlTmpSV3RJWVd0MVVqSzk1bTZYUElFTzRxT0Y1d1NFVVJ5aXNnU3Y0Q0J1RHpQUjBLcVBLUTZlVG5rc09HWld4ejZNZGNWa0NNd1hZaFV5a1RKc0pBQnduaFdvRW5Zbk1rVGo0RVhvNk5OQXVMZzdDQTNv?oc=5",
-    "outlet": "Medical Device and Diagnostic industry",
-    "topic": "Regulatory",
-    "summary": "Elon Musk's Neuralink Gets FDA Green Light for First-Ever Pivotal Brain Implant Trial Medical Device and Diagnostic industry",
-    "date": "2026-12-08",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-10",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14692,7 +14703,7 @@
     "id": "news-1kqx8ic",
     "kind": "news",
     "title": "WATCH VIDEO: Paralysed for 9 Years, Man Feeds Himself Using His Mind as Neuralink-Powered Robotic Arm Changes His Life",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQem1iVld6dDZ2cEZldU9NbHBLajZWcnU0dWplQmc5UEptbGQzRUkwNjBIVExsWUNrX3dOTmplRXNFU0k2U2pGTHlFSGxsYWRmTWJ6UDF3VEJfaEN1TlJ2VTh4ZU53b2NBSE5uaDFpenlzVHhFOWpnLXVWWEgwYnJnQWhPUm5BT25ZUFlqZFNVQnZ0UjItb1hDcS16Z3FuNlFVcm4xemEwVEFWSUEtMlZBdHhnT0w2SGNuZmNOa0xnLXBXZG1Vbnhzd3pQLTNqTTBZMjN1cFIydkhadTBNZklNLXNYVG9WVW1KOEFidkpPZDlOOWJzRDdXMjQ4VG0?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNDktNWpNQVBPNVVhNHhnZXlkLVpONVFMSDBZSW1wZnlUWlBQNWxOS0haQVVER0RpMU04ZFVjNldIRmRYeGd2MEdvZl9DbXJDLXNNVlNwTWU0U1RQdktSYy1OaFJpSzQtOTFUamFjWXEydFFEQVhnRlBlc2UzMmRheXRtRndDM1VjNkF5ekRmSWNMUUt5VE9tckEzX2xqYllvMFN6NkJBc0tUdHdhb2YzNUllWkJqQ0pSallWbG1DamdVTmx0QU53eWVBTVVHMU9Ld2ZKT0VwOGM5M05KM3oxeDRyeTJ3SmNEdldQQlhIalNJR3BJYjRB?oc=5",
     "outlet": "The Sunday Guardian",
     "topic": "Technology",
     "summary": "WATCH VIDEO: Paralysed for 9 Years, Man Feeds Himself Using His Mind as Neuralink-Powered Robotic Arm Changes His Life The Sunday Guardian",
@@ -14813,37 +14824,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-1p9l6vj",
-    "kind": "news",
-    "title": "Neuralink GTA VI Demo Has a Trial Participant Flying Planes by Imagining Finger Taps",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVBEaEF6WEV6RGRBV2hCLTZQV0FteEN3NVBjc0dnWXVFdk9laThtWVhyRHk5RmtKU3dwb25kNndhNV9mWm5VSFFKb2JncDFiakRmbld2WTNweTFadkZoRE13UG9NU2pDU241eUpTeXNReU5TZ3dzVURMR1M2UmUwd3ltdXhIWTlua3ZNeUVhOFZtY2l1aXp5VElyeHVSTERXckdHX1ZSM0pWSkpJQ2tWa0FR?oc=5",
-    "outlet": "Hardware Busters",
-    "topic": "Company watch",
-    "summary": "Neuralink GTA VI Demo Has a Trial Participant Flying Planes by Imagining Finger Taps Hardware Busters",
-    "date": "2026-11-22",
-    "score": 20,
-    "tags": [
-     "Hand & arm function",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "hand",
-      "label": "Hand & arm function",
-      "matched": [
-       "finger"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for hand & arm function.",
-    "firstSeen": "2026-11-23",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-1jhsuys",
     "kind": "news",
     "title": "Neuralink Patient Uses His Mind to Control Robotic Arm, Feed Himself and Pick Up Dropped Objects",
@@ -14870,6 +14850,37 @@
     "eligible": true,
     "why": "Surfaced for activity-based rehab & exoskeleton.",
     "firstSeen": "2026-12-11",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1p9l6vj",
+    "kind": "news",
+    "title": "Neuralink GTA VI Demo Has a Trial Participant Flying Planes by Imagining Finger Taps",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVBEaEF6WEV6RGRBV2hCLTZQV0FteEN3NVBjc0dnWXVFdk9laThtWVhyRHk5RmtKU3dwb25kNndhNV9mWm5VSFFKb2JncDFiakRmbld2WTNweTFadkZoRE13UG9NU2pDU241eUpTeXNReU5TZ3dzVURMR1M2UmUwd3ltdXhIWTlua3ZNeUVhOFZtY2l1aXp5VElyeHVSTERXckdHX1ZSM0pWSkpJQ2tWa0FR?oc=5",
+    "outlet": "Hardware Busters",
+    "topic": "Company watch",
+    "summary": "Neuralink GTA VI Demo Has a Trial Participant Flying Planes by Imagining Finger Taps Hardware Busters",
+    "date": "2026-11-22",
+    "score": 20,
+    "tags": [
+     "Hand & arm function",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "hand",
+      "label": "Hand & arm function",
+      "matched": [
+       "finger"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for hand & arm function.",
+    "firstSeen": "2026-11-23",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15092,68 +15103,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-1yukbro",
-    "kind": "news",
-    "title": "Can China gain an edge in brain-computer interface race? Neuralink raises stakes",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbi1rakViTXZIenZlVk5BRXZoazVTVS1BWHlzOXRVOHk4WmlnRVRxdFlTTDA1UWxpbHpaUTBWQnZZV285WDVmcFFYcFotU0xRT3ppaDhVTVYtMVN0U0xyX0UxX0hDNkU3a2MweTFQcDJ5blloMUhpdWkzSUxsdGVGNjJ0QTUxMGJRNFZRX2ZCUWlYUWo2RXJJMzF3UFNKTkRfNEZBTk45MkVqdHpQRnFHb25yM3Q1WW8tV1NBckczQkpfR1gyeGlyOTBENlNVLTcxdWkxZGtDdTI4aFFMSm1F0gHfAUFVX3lxTE1TaDVkWkFYanEtb2NCR2I1bmgwODRxUGtrV01sYkhBVFJvVWJRNzlxQ0ctQmQwbnRHUEE5bExjMzZ0UG5vd0hUNHhMTUVJLUFPaHdvRldfVWtSNnpKYmJGdF9rcXRMNHRnd1l3anFxYTQxTUp2OF9Kb1JSdVRXMGREekdWRi1WaExLRUl0anpnV3BoelJXbjNvR3lQLURGMkk5dHNmX0lrNGxUZWhDNHZRQkZ0ZnQyX1BUeXRjMjdvdUxTTUJJMzU5NmJVQWoxZGgxV0dpTk1oTnNmdTZlUDg?oc=5",
-    "outlet": "South China Morning Post",
-    "topic": "Technology",
-    "summary": "Can China gain an edge in brain-computer interface race? Neuralink raises stakes South China Morning Post",
-    "date": "2026-11-26",
-    "score": 18,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain-computer interface"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-a0l57e",
-    "kind": "news",
-    "title": "Neuralink Trial Participant Plays GTA 6 Through His Brain Implant",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbXA0QnlZMzItcV9nX1g2YlNjV1FZR09kc1dPRy1kcDZ2emdRY1dPd2pDUklKU0lPQjhrdmhHY1VXWVR0dGYtS2YzVGtaQlVPRTh4Q0h5My1MYjZPeDdvSE94NW9KdjBuTFpibjFjaFdwczVDVVM5UlBpd1ROQkVMVDlaYzFFWEdtLVBrQUFha3lLVnlYZ3FrS1J1T0s1a3p5alHSAacBQVVfeXFMT0d0amwwWHRKVjlFZXlXdG81d0lLMnY0ZlFrMEctdENFM1NEd0lia1R4S3haTnhXOFJxQ0hzbkc0X1FJN3ZnN3hUa0JmNVJuTTNJM0pkZ1dzWnZ4ckg5Mml1dVdRWTQxRWpsUkdHd1hZMXUta1luX3dIa0c0NFFseWtHbTNYVGVXNWdoY3ZGbHVVbzZlR05Ob2FWdGZ2ajdrMUMwaEV2Skk?oc=5",
-    "outlet": "TechPowerUp",
-    "topic": "Technology",
-    "summary": "Neuralink Trial Participant Plays GTA 6 Through His Brain Implant TechPowerUp",
-    "date": "2026-11-25",
-    "score": 18,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-bw1zpo",
     "kind": "news",
     "title": "Neuralink gets FDA approval for LINK, first US pivotal brain implant trial",
@@ -15271,37 +15220,6 @@
     "eligible": true,
     "why": "Surfaced for spinal cord stimulation.",
     "firstSeen": "2026-12-10",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-be42of",
-    "kind": "news",
-    "title": "Neuralink Trained a Brain Implant to Control a Speedboat in GTA VI - Root-Nation.com",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakQwenNldTAwWHpyaXVraWpEYlFxMHM4amJLLS1hcnluY2wxVDVnbTdGTy1pOE1WWVdHZzRmOS1adlBaQjJGZ0xqeEpWXy1oOEVHWGs0eVIxM1I5UkhpWlQ2VV8wNVBfdW1sNVljR28xRktwSkdIUnlmMGwzakkzNFUzMjg3TUNtSkpGQjdab3pFejB4LUhVSFhFWFF4YzZfbWc?oc=5",
-    "outlet": "Root-Nation.com",
-    "topic": "Technology",
-    "summary": "Neuralink Trained a Brain Implant to Control a Speedboat in GTA VI Root-Nation.com",
-    "date": "2026-11-21",
-    "score": 18,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-21",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15431,14 +15349,14 @@
     "exploredNote": null
    },
    {
-    "id": "news-p8by53",
+    "id": "news-1zek06",
     "kind": "news",
-    "title": "Neuralink secures U.S. patent for BCI that uses living neurons",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb2gwZjJVcGRJSm9yaHhfUWJXMURiY1k2a1NmVDBUR2VSWWJMTzRHQUdSbDJGaU9LYmZsbmJCLVZGcGFCQnBkd3Zfa244aW5SamRFQlpDYWFHZER3LWlLUlNNVzZyVEc5VkxOWHgtNFlOSmNucGxJbjEtbjI2c1hlY0FVZm44LVBnNElGOHVaSlM?oc=5",
-    "outlet": "MobiHealthNews",
+    "title": "Neuralink Gets FDA Approval for First Pivotal Brain Implant Trial",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ1Q0a1U5NG5fNXMwT1ExRUFtSjlUSlZBZUQ3VGo4SDl4aGZHSi15YjhsaTRUOXBENlRlR1d1d0d0bmxDNEpPUEVadEM2V0VYWldhaGNLYVowVmFZVXJxSUtpMkdmOXMyVm5hR3Y3NjAyUTI0MlBYVEFyTGl0X3FOdzVLS09falVjaUNyM2FLREdVd2k3ZzdEVzNic1RaS1Q4VzFkdi1lWTdUYXJDZ1Z2bDNoSklteW1aWVFlQ28ydWpLT0xOUGc?oc=5",
+    "outlet": "UrduPoint",
     "topic": "Technology",
-    "summary": "Neuralink secures U.S. patent for BCI that uses living neurons MobiHealthNews",
-    "date": "2026-11-23",
+    "summary": "Neuralink Gets FDA Approval for First Pivotal Brain Implant Trial UrduPoint",
+    "date": "2026-11-28",
     "score": 18,
     "tags": [
      "Brain-computer interface",
@@ -15450,13 +15368,106 @@
       "key": "bci",
       "label": "Brain-computer interface",
       "matched": [
-       "bci"
+       "brain implant"
       ]
      }
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-23",
+    "firstSeen": "2026-11-28",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-td9jpz",
+    "kind": "news",
+    "title": "Neuralink gets FDA approval for LINK Pivotal Study, advancing brain-computer interface research",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mTUtnUldjY084bDdQWTRlclpZQ2tSRUxuR3RvX3Y5d2hvTzV0LVRXV2xIdXV0OW5iS3lYY3I3Qm5lanFEcTBJNFZKR1JpNTc5WTUzZXdQUm5EMnE2b1NuamQwQTh4eHBVQmItdGkzU214UQ?oc=5",
+    "outlet": "TrueTech Technology News",
+    "topic": "Technology",
+    "summary": "Neuralink gets FDA approval for LINK Pivotal Study, advancing brain-computer interface research TrueTech Technology News",
+    "date": "2026-11-26",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain-computer interface"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-26",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-w92ekz",
+    "kind": "news",
+    "title": "Neuralink Participant Plays GTA VI With Brain Implant Alone",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYzI5WUpWRENWUjBqczZPMjZNc0dGUHUxRzBWMnc1em9qZVJPRHlwSEFPczRyVkpSVlBuQnc3Mm9WWmI2NmFrRm9DT3NhU292UFdfNjJIMkFFSUJKbkxER1hGQl9HakttbFlnM0swU2h6YU50X2tiV1lnMVYtamdjdnM5SGpocFJCOVhhNjdMcEx6QVJDcS1ORDNn?oc=5",
+    "outlet": "BASENOR",
+    "topic": "Company watch",
+    "summary": "Neuralink Participant Plays GTA VI With Brain Implant Alone BASENOR",
+    "date": "2026-11-20",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-12-13",
+    "isNew": true,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1ksxbex",
+    "kind": "news",
+    "title": "Neuralink brain implant lets paralyzed participant play GTA VI",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRGRnaGpWUnNFUm1kWHpVcV91eEV1dy1qUXhIOWdvQXdIdDBibFhGM0R3WkNmOEZhYmNMVjc5UDVjYTdEcG5CNVdBdWYyQ1g4cHp6TVBJT3hZNWRIdXpqNDJmbmw3REo3SXRJVnVUbkVKeFgtazBfVEZ3UEZ4bmgyQ0ttUGQ3QldrclphZk5vVFpSOUc1SzJvTg?oc=5",
+    "outlet": "Interesting Engineering",
+    "topic": "Company watch",
+    "summary": "Neuralink brain implant lets paralyzed participant play GTA VI Interesting Engineering",
+    "date": "2026-11-20",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-22",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15487,9 +15498,9 @@
     "linkStatus": "unverified",
     "recentNews": [
      {
-      "title": "When Survival Is Only the Beginning | Rafik Hariri Institute for Computing and Computational Science & Engineering - Boston University",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51bTdsQzRtRFpnN0FQdzQ1QnF5ak9SaUxseGhUZkxsYjY0SjV1dVg4dWVva040Wjg2azE3cm5kaFhGTmZlVjA2UDFPU3Rid184VmRHcThWU1VIQXFQZGRoSm14TEJabXhZMnNlZmFGT09OeWFERzZaVHV3?oc=5",
-      "date": "2026-09-23"
+      "title": "Free Atlanta rehabilitation clinic gives uninsured Georgians a chance to recover after devastating injuries - 11Alive.com",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNeTB3LUdmNXpOM3p6dFg4Zk9pUG1FS1NRTXQtZTgzaFJja19tX1ZCVDlGNTdUWGJxZlQxaW9iRnkzQjU5R05IQ2JwZDFqSjYyUkIxaGgtV205SU5ETWNLNjdmMDZheHRUbS1VV0hGN0Q1ME5GWVl1NlJRRmxKUDIyc05fVlRiZXRZZ0E2LTgyRm00THF2ek44dExvSUExSlVSNmtYeGk0dWxyMzF1MHExYjlGczZiZ1VIREZRTjN5TnJ3NDdpZU5aSEZFQldEWTBvRVFLVFVuRzlxMU1zWlNuTkROSElxRkREaEpXQ05XWmx0LXh5R3Y1Wm8xdG5DVTNsQ1BlYjkwTXRDVUh0ZUtXUTVVdmJmVktsNG1z?oc=5",
+      "date": "2026-11-17"
      },
      {
       "title": "Ski-A-Rees athlete gives back through injury recovery journey - Your Observer",
@@ -15497,9 +15508,9 @@
       "date": "2026-10-16"
      },
      {
-      "title": "Free Atlanta rehabilitation clinic gives uninsured Georgians a chance to recover after devastating injuries - 11Alive.com",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNeTB3LUdmNXpOM3p6dFg4Zk9pUG1FS1NRTXQtZTgzaFJja19tX1ZCVDlGNTdUWGJxZlQxaW9iRnkzQjU5R05IQ2JwZDFqSjYyUkIxaGgtV205SU5ETWNLNjdmMDZheHRUbS1VV0hGN0Q1ME5GWVl1NlJRRmxKUDIyc05fVlRiZXRZZ0E2LTgyRm00THF2ek44dExvSUExSlVSNmtYeGk0dWxyMzF1MHExYjlGczZiZ1VIREZRTjN5TnJ3NDdpZU5aSEZFQldEWTBvRVFLVFVuRzlxMU1zWlNuTkROSElxRkREaEpXQ05XWmx0LXh5R3Y1Wm8xdG5DVTNsQ1BlYjkwTXRDVUh0ZUtXUTVVdmJmVktsNG1z?oc=5",
-      "date": "2026-11-17"
+      "title": "When Survival Is Only the Beginning | Rafik Hariri Institute for Computing and Computational Science & Engineering - Boston University",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51bTdsQzRtRFpnN0FQdzQ1QnF5ak9SaUxseGhUZkxsYjY0SjV1dVg4dWVva040Wjg2azE3cm5kaFhGTmZlVjA2UDFPU3Rid184VmRHcThWU1VIQXFQZGRoSm14TEJabXhZMnNlZmFGT09OeWFERzZaVHV3?oc=5",
+      "date": "2026-09-23"
      }
     ],
     "date": null,
@@ -15530,14 +15541,14 @@
     "linkStatus": "ok",
     "recentNews": [
      {
+      "title": "CU Anschutz and Craig Hospital Researchers Explore Spinal Cord Stimulation to Restore Movement - University of Colorado Anschutz",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVFhmUmM1dTBxcHVMMXR5VnRUa1ZZNXhoQTNiSzZFMW5ub0t4QkNCdEJld1VON3BRdm1WeF9kTmU3UUp5TUFQTkpqWlNTbjFTZXFOSzRZOFJ2LUlQU1VfcEUtZ1padk5PNXBrdk92Y2ZCODRjQlVSTjA2V3dKVkx0eGFpYU1ucm5qQm1IZ01WTzdvMHZGQWtZeU0wLVVzYzg2Y1ZWUE5mb1VDYmxVSmM3OG5OdHk2ZExjcWtXU3pPRDJBeWpoWGFkMUpzX2tsQmxK?oc=5",
+      "date": "2026-12-01"
+     },
+     {
       "title": "Realizing music and law school dreams: Craig Hospital fuels Colorado musician's recovery after paralysis - CBS News",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVUxdGYwRWU2Mkl5YmJfdTJGRURibHlIa1hNVjNpNXE1eW1vajlIN3hTcV9nMGZkT3JYUEo2bURiLW1jUnRhTXNZMjY2QmtiOFUxU1Z2SUwxRTJEWVpPdFlYOEdJWkFpVlpJdFZHc1dCOXViRjVFVnRWSlZrZC1UYl9qOFdmbFVDSDByZmZLQk05eWhjTnVsZ3lWcUFCQkhLQkZ5cHZETzI0Z1VfMmc?oc=5",
       "date": "2026-11-23"
-     },
-     {
-      "title": "A Rancher, a Spine Injury and a New Research Project - University of Colorado Anschutz",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSncyTDdTNTMyNzVSaEdkbWZWb056djZtaGdMWUEzVjJMSm9GVnFtQWlJby1vbDJOdE5FeFdwLUhHQVRMSTUxQnFWYndNVkpfNXh3aUYzWHR6bnQxOFhPZ3lUMzUyMVJpVHRaTVZIekh4aFZnV0lfbE5iMnNYOTdFcDFYemZpZ0xOTFRLbUNmZVU4UHEwWHFv0gGnAUFVX3lxTE9sYzJYNlY3WHM3OTczWDFlU3VKTnhJTWNjOXhHRnJqQXNhSlRGd3ZlUk8xLUVkdXFNNWVqYXVJRmNzUjlzMjZJMlpLNFB2RzVxdXEyZkxCbGdLYUxSVjVGYS10eTMxN1hFc2djeWV2TUtwYTRheG1YczhnRU5UbllKQWI0TF9SRVBoQzNCYW05ek52VnRSdmx6VW9RMzVtdXdtTUZOWU5n?oc=5",
-      "date": "2026-09-29"
      },
      {
       "title": "SCI Ventures: Breakthroughs, Partnerships, and Progress - Christopher & Dana Reeve Foundation",
@@ -15582,9 +15593,9 @@
       "date": "2026-09-30"
      },
      {
-      "title": "Master protocol trials could reimagine the future of rare disease research - EurekAlert!",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fcFRqNzdQa2RvNTRkellFZUlNckEyQUl4S1p4MmxZYjNBVVYyOHZEZzU5VF9pRHNwMV9aazNpVGZTOWJHTFJZUHJlbVFZLTdCY2pBMU9ULWdOSGw2?oc=5",
-      "date": "2026-10-05"
+      "title": "Aidan Takes Big Steps In Recovery After Charles County Boating Accident - The BayNet",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLWdKSTJKWnBsalpHMlY3ZGMtOVJFaEFBNDlfd1ZVWUw2eGZGS3N2QUZfcEFzdjhlbVVBaUFmQzNBNENyZ3ZJVnBYTnZiMWxEbU1YY0E1MU4yZDdCdVlwX3Ztdk1MVWxYaWc5OUc4anlKNExYNkpHXzdvZ28xaWZWNGdBRU5yTlpsbzAwS2JWR1FVanBfd1NJaVNB?oc=5",
+      "date": "2026-12-11"
      }
     ],
     "date": null,
@@ -15717,9 +15728,9 @@
     "linkStatus": "unverified",
     "recentNews": [
      {
-      "title": "Brooks Rehabilitation opens hospital on Mayo Clinic’s Phoenix campus - Mayo Clinic News Network",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQUhqOXpBdmdkX29wS1BKVkY4X1QyNXBGanRTczFOVC10c0ZiR0VKSDV1U20zeDExUkNOLWlBQ1lvNW9vczRVOUtZVWRrWHppcnZZekRJRVlyc0tqQWhsMkN0WmpOLTdxT2gtZnVlVWJtcXdXN3IyS21GbnhyQ1V4VEJmdU5qckxTY1lzV0FJM2ctczQ3dDFXem5XRnd1LW90c2VBRndWYVFsUUF6UUIzUW5BQ3I?oc=5",
-      "date": "2026-12-11"
+      "title": "3D-printed spinal implants: A personalized fit - Mayo Clinic News Network",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOanZRRTdkR1FJZ0gyNzEwWndBWTNBMk5ZbGJ2N0lsXzVfZXhFNi12RUR0NU9wOWQxQmpsdGpiZTJmZ2VMQzlma21vMXpzUHdodTYyVlJZMzA4Z3BuaFZnd1hEalVGVXVxRHowYmJwUEplOUZpbjlndGF0cDJsVEQwN0gxdjludlMtQ1AyemstaElSVVczcWhTOURXS2NJVlNudFAxVUN5WUlYRUVpYWJGa2NMY2R6U2V2UnFVTw?oc=5",
+      "date": "2026-10-13"
      },
      {
       "title": "Spinal arteriovenous fistula: A guitarist's recovery - Mayo Clinic News Network",
@@ -15727,9 +15738,9 @@
       "date": "2026-11-05"
      },
      {
-      "title": "$72M rehab hospital opens on Mayo Clinic Phoenix campus - Becker's Hospital Review",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONlJwbW14UTVONjBvYVdQRTJYc1NhV1dta2JCRlBTTWJHajRTOVJlekZ6VU5Wc3U2MTFESG1heVRaY09ERW5Zb1Q5bWZvQzFxX3E4ZW5LZ0dfdkp2a1phM1NxNHhudHp5OElCRmRvUGZJV1lhNnBoNmdHQURFYzVuOW92M2xRT05zMTRKYlBQVWo5U1lGb3ZQR21TX1Zucnd3SC00?oc=5",
-      "date": "2026-12-10"
+      "title": "Longtime Mellencamp Guitarist Back on Stage After Mayo Clinic Team Finds Rare Cause of Mobility Loss | Newswise - Newswise",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZzJ3S04tdi01NHc5OWl1TThUTTZlcGZRUnNwZHpMVmp0Yk5ETVhqXzl0aHNOYnF5QmZsNmYtMlhwdTNNSDZrelQ0bHdIeVRPWV9IRW1hUnFNbFAydEZuLVFFcW5FZkhNaS1zY0g2bVo3bmFER2xaRUtqX3ZNd2Y3NVpqX0xKZWUxUEFGZFotdHJoWnRWTWtzQWp4ZUhTVFpMVWdES3FKMGV3bnhFUF9HTVloYWRjeFBMbjg3Y2RId0hQaGxvdm81a2M4dXNPMUnSAc8BQVVfeXFMT2cyd0tOLXYtNTR3OTlpdU04VE02ZXBmUVJzcGR6TFZqdGJORE1Yal85dGhzTmJxeUJmbDZmLTJYcHUzTUg2a3pUNGx3SHlUT1lfSEVtYVJxTWxQMnRGbi1RRXFuRWZITWktc2NINm1aN25hREdsWkVLal92TXdmNzVaal9MSmVlMVBBRmRaLXRyaFp0Vk1rc0FqeGVIU1RaTFVnREtxSjBld254RVBfR01ZaGFkY3hQTG44N2NkSHdIUGhsb3ZvNWtjOHVzTzFJ?oc=5",
+      "date": "2026-11-05"
      }
     ],
     "date": null,
