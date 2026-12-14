@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T01:49:02.088Z",
- "date": "2026-12-13",
+ "generatedAt": "2026-12-14T01:34:18.165Z",
+ "date": "2026-12-14",
  "profile": {
   "displayName": "",
   "siteTitle": "SCI Research Desk",
@@ -19,8 +19,7 @@
   },
   "lines": [
    "No new open studies since yesterday.",
-   "2 new papers.",
-   "1 new technology item."
+   "1 new paper."
   ],
   "closingSoon": [
    {
@@ -44,9 +43,9 @@
    "newOpenTrials": 0,
    "ageBlocked": 45,
    "papers": 60,
-   "newPapers": 2,
+   "newPapers": 1,
    "news": 45,
-   "newNews": 1,
+   "newNews": 0,
    "centers": 12,
    "archived": 0
   }
@@ -4560,80 +4559,6 @@
     "exploredNote": null
    },
    {
-    "id": "NCT07597161",
-    "kind": "trial",
-    "title": "Neuromodulation for Metabolic Dysfunction",
-    "officialTitle": "Effects of Noninvasive Spinal Cord Neuromodulation on Metabolic Function",
-    "url": "https://clinicaltrials.gov/study/NCT07597161",
-    "summary": "This study evaluates the use of noninvasive transcutaneous spinal cord stimulation (tSCS) to improve glucose regulation and metabolic function in individuals with and without spinal cord injury (SCI) across a spectrum of metabolic states, including no diabetes, prediabetes, and type 2 diabetes (T2D).",
-    "conditions": [
-     "Spinal Cord Injuries (SCI)",
-     "Prediabetes / Type 2 Diabetes"
-    ],
-    "interventions": [
-     "DEVICE: Transcutaneous Spinal Cord Stimulation (tSCS)",
-     "DEVICE: Sham transcutaneous spinal cord stimulation (tSCS)"
-    ],
-    "sponsor": "Rahul Sachdeva",
-    "status": "RECRUITING",
-    "phase": "NA",
-    "studyType": "INTERVENTIONAL",
-    "enrollment": 120,
-    "minAge": 18,
-    "maxAge": null,
-    "stdAges": [
-     "ADULT",
-     "OLDER_ADULT"
-    ],
-    "sex": "ALL",
-    "date": "2026-10-29",
-    "startDate": "2026-10-20",
-    "completionDate": "2030-12",
-    "locations": [
-     {
-      "facility": "Department of Physical Medicine and Rehabilitation-Research Suite",
-      "city": "Lexington",
-      "state": "Kentucky",
-      "country": "United States",
-      "status": "RECRUITING"
-     }
-    ],
-    "countries": [
-     "United States"
-    ],
-    "contact": {
-     "name": "Rahul Sachedva, PhD",
-     "email": "rsa327@uky.edu",
-     "phone": "859-257-4888"
-    },
-    "eligibilityText": "Inclusion Criteria: * Participants must be at least 18 years of age and able to provide informed consent. * Chronic spinal cord injury (at least 1 year post-injury) with neurological level of injury T6 or above, classified as AIS A-D, or able-bodied individuals without a history of spinal cord injury or neurological disorder * Participants must meet criteria for normal glucose metabolism, prediabetes, or type 2 diabetes, determined using HbA1c, fasting plasma glucose, fasting insulin, or oral glucose tolerance testing (OGTT). Normal glucose metabolism is defined as HbA1c less than 5.7% and fasting plasma glucose less than or equal to 100 mg/dL. Impaired glucose metabolism (prediabetes or type 2 diabetes) will be identified by HbA1c greater than or equal to 5.7%, fasting plasma glucose greater than100 mg/dL (5.6 mmol/L), fasting insulin greater than 8.5-10 µIU/mL after at least 8 hours of fasting, or 2-hour plasma glucose greater than 140 mg/dL (7.8 mmol/L) during a standard OGTT performed using a 75 g anhydrous glucose load dissolved in water. * Participants taking diabetes medications may be included if their medication regimen has been stable for at least 12 weeks before enrollment. This ensures observed metabolic changes are attributable to tSCS rather than recent medication adjustments. Medication use will be documented and included as a covariate in analyses to account for potential effects Exclusion Criteria: * Unstable medical conditions (e.g., cardiac disease, active infections). * Implanted devices (e.g., pacemakers, neurostimulators, ITB pumps). * Change of medications that alter glucose metabolism (e.g., corticosteroids). * Frequent, symptomatic hypoglycemia. * Inability to tolerate stimulation procedures or complete study protocols. * Diagnosis of Type 1 diabetes mellitus. * Skin breakdown, eczema, or other dermatological conditions (e.g., psoriasis) affecting the skin at the site of electrodes placement. * Females who are pregnant, breastfeeding, or int",
-    "score": 46,
-    "tags": [
-     "Spinal cord stimulation",
-     "AIS C/D in scope",
-     "Chronic injury",
-     "Age OK (no upper limit)"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "transcutaneous spinal",
-       "spinal cord stimulation",
-       "neuromodulation"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation, chronic.",
-    "firstSeen": "2026-10-29",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "NCT06611748",
     "kind": "trial",
     "title": "Restoration of Hand Function in Cervical SCI",
@@ -6223,6 +6148,80 @@
     "eligible": true,
     "why": "Surfaced for hand & arm function, cervical-level.",
     "firstSeen": "2026-07-28",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "NCT07597161",
+    "kind": "trial",
+    "title": "Neuromodulation for Metabolic Dysfunction",
+    "officialTitle": "Effects of Noninvasive Spinal Cord Neuromodulation on Metabolic Function",
+    "url": "https://clinicaltrials.gov/study/NCT07597161",
+    "summary": "This study evaluates the use of noninvasive transcutaneous spinal cord stimulation (tSCS) to improve glucose regulation and metabolic function in individuals with and without spinal cord injury (SCI) across a spectrum of metabolic states, including no diabetes, prediabetes, and type 2 diabetes (T2D).",
+    "conditions": [
+     "Spinal Cord Injuries (SCI)",
+     "Prediabetes / Type 2 Diabetes"
+    ],
+    "interventions": [
+     "DEVICE: Transcutaneous Spinal Cord Stimulation (tSCS)",
+     "DEVICE: Sham transcutaneous spinal cord stimulation (tSCS)"
+    ],
+    "sponsor": "Rahul Sachdeva",
+    "status": "RECRUITING",
+    "phase": "NA",
+    "studyType": "INTERVENTIONAL",
+    "enrollment": 120,
+    "minAge": 18,
+    "maxAge": null,
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "sex": "ALL",
+    "date": "2026-10-29",
+    "startDate": "2026-10-20",
+    "completionDate": "2030-12",
+    "locations": [
+     {
+      "facility": "Department of Physical Medicine and Rehabilitation-Research Suite",
+      "city": "Lexington",
+      "state": "Kentucky",
+      "country": "United States",
+      "status": "RECRUITING"
+     }
+    ],
+    "countries": [
+     "United States"
+    ],
+    "contact": {
+     "name": "Rahul Sachedva, PhD",
+     "email": "rsa327@uky.edu",
+     "phone": "859-257-4888"
+    },
+    "eligibilityText": "Inclusion Criteria: * Participants must be at least 18 years of age and able to provide informed consent. * Chronic spinal cord injury (at least 1 year post-injury) with neurological level of injury T6 or above, classified as AIS A-D, or able-bodied individuals without a history of spinal cord injury or neurological disorder * Participants must meet criteria for normal glucose metabolism, prediabetes, or type 2 diabetes, determined using HbA1c, fasting plasma glucose, fasting insulin, or oral glucose tolerance testing (OGTT). Normal glucose metabolism is defined as HbA1c less than 5.7% and fasting plasma glucose less than or equal to 100 mg/dL. Impaired glucose metabolism (prediabetes or type 2 diabetes) will be identified by HbA1c greater than or equal to 5.7%, fasting plasma glucose greater than100 mg/dL (5.6 mmol/L), fasting insulin greater than 8.5-10 µIU/mL after at least 8 hours of fasting, or 2-hour plasma glucose greater than 140 mg/dL (7.8 mmol/L) during a standard OGTT performed using a 75 g anhydrous glucose load dissolved in water. * Participants taking diabetes medications may be included if their medication regimen has been stable for at least 12 weeks before enrollment. This ensures observed metabolic changes are attributable to tSCS rather than recent medication adjustments. Medication use will be documented and included as a covariate in analyses to account for potential effects Exclusion Criteria: * Unstable medical conditions (e.g., cardiac disease, active infections). * Implanted devices (e.g., pacemakers, neurostimulators, ITB pumps). * Change of medications that alter glucose metabolism (e.g., corticosteroids). * Frequent, symptomatic hypoglycemia. * Inability to tolerate stimulation procedures or complete study protocols. * Diagnosis of Type 1 diabetes mellitus. * Skin breakdown, eczema, or other dermatological conditions (e.g., psoriasis) affecting the skin at the site of electrodes placement. * Females who are pregnant, breastfeeding, or int",
+    "score": 42,
+    "tags": [
+     "Spinal cord stimulation",
+     "AIS C/D in scope",
+     "Chronic injury",
+     "Age OK (no upper limit)"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "transcutaneous spinal",
+       "spinal cord stimulation",
+       "neuromodulation"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation, chronic.",
+    "firstSeen": "2026-10-29",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -13326,26 +13325,25 @@
     "exploredNote": null
    },
    {
-    "id": "PMID42864140",
+    "id": "PMID43179264",
     "kind": "paper",
-    "title": "Real-world device survival, revision burden and observed pain patterns after epidural spinal cord stimulation for neuropathic pain in adults with spinal cord injury: protocol for a longitudinal observational cohort study using routine clinical data.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42864140/",
-    "doi": "10.1136/bmjopen-2026-125558",
-    "journal": "BMJ open",
+    "title": "Evidence-Based Clinical Practice Guidelines on Epidural Stimulation for Chronic Pain: A Consensus Report From a Multispecialty Working Group From the North American Neuromodulation Society.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179264/",
+    "doi": "10.1016/j.neurom.2026.08.009",
+    "journal": "Neuromodulation : journal of the International Neuromodulation Society",
     "authors": [
-     "Jagadeesan SK",
-     "Khan E",
-     "Sandarage R",
-     "Chalil A"
+     "Hunt C",
+     "Elmofty DH",
+     "Ali RP",
+     "Anitescu M"
     ],
-    "authorLine": "Jagadeesan SK, Khan E, Sandarage R et al.",
-    "pubType": "Journal Article",
-    "date": "2026-10-12",
-    "summary": "Neuropathic pain affects 40&#x2013;70% of people with chronic spinal cord injury (SCI), but real-world device survival, revision burden and pain trajectories after epidural spinal cord stimulation (eSCS) remain poorly characterised, with no Canadian programme-level evidence base. This protocol describes a 10-year longitudinal observational cohort study quantifying long-term device survival, revision burden and observed documentation-based pain patterns after eSCS for SCI-associated neuropathic pain at a single quaternary centre, under pre-specified protocol governance. Design: longitudinal observational cohort with retrospective and rolling accrual from finalised routine clinical documentation. Setting: The Ottawa Hospital, Ottawa, Canada (single quaternary academic centre). Participants: adults (&#x2265;18 years) with confirmed SCI undergoing eSCS implantation for neuropathic pain, 1…",
+    "authorLine": "Hunt C, Elmofty DH, Ali RP et al.",
+    "pubType": "Journal Article, Review",
+    "date": "2026-09-05",
+    "summary": "Epidural neuromodulation platforms include spinal cord stimulation (SCS) and dorsal root ganglion (DRG) stimulation. Condition-specific approvals exist for adult patients across both platforms, with expanding indications that lack a comprehensive analysis of the clinical data. We conducted a comprehensive evidence appraisal of SCS and DRG stimulation for indication-specific chronic pain conditions and generated stratified recommendations informed by the quality, strength, and certainty of the evidence. The North American Neuromodulation Society convened an Epidural Stimulation Guideline Development Group consisting of a multidisciplinary expert panel from its membership, with conflict-of-interest governance and oversight from the Guidelines Oversight Committee. A systematic literature search of Ovid MEDLINE, Embase, Cochrane CENTRAL, and Scopus was conducted through July 1, 2025.…",
     "score": 24,
     "tags": [
      "Spinal cord stimulation",
-     "Neuropathic pain & spasticity",
      "Chronic injury"
     ],
     "flags": [],
@@ -13354,22 +13352,16 @@
       "key": "stim",
       "label": "Spinal cord stimulation",
       "matched": [
+       "epidural stimulation",
        "spinal cord stimulation",
-       "scs"
-      ]
-     },
-     {
-      "key": "pain",
-      "label": "Neuropathic pain & spasticity",
-      "matched": [
-       "neuropathic pain"
+       "neuromodulation"
       ]
      }
     ],
     "eligible": true,
-    "why": "Surfaced for spinal cord stimulation and neuropathic pain & spasticity, chronic.",
-    "firstSeen": "2026-10-13",
-    "isNew": false,
+    "why": "Surfaced for spinal cord stimulation, chronic.",
+    "firstSeen": "2026-12-14",
+    "isNew": true,
     "explored": false,
     "exploredNote": null
    },
@@ -13458,45 +13450,6 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface and activity-based rehab & exoskeleton, chronic.",
     "firstSeen": "2026-11-13",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "PMID42864413",
-    "kind": "paper",
-    "title": "Autonomic function and signal complexity reflect level and severity of traumatic spinal cord injury.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42864413/",
-    "doi": "10.1038/s41393-026-01285-z",
-    "journal": "Spinal cord",
-    "authors": [
-     "Alhamdan M",
-     "Tegenborg Sjöström L",
-     "Hånell A",
-     "Lewén A"
-    ],
-    "authorLine": "Alhamdan M, Tegenborg Sjöström L, Hånell A et al.",
-    "pubType": "Journal Article, Observational Study",
-    "date": "2026-11-01",
-    "summary": "Observational single-centre cohort study. To investigate heart rate variability (HRV), baroreflex sensitivity (BRS), and signal complexity (SC) and their relationships with neurological injury level and severity, as well as their prognostic value for six-month mortality and functional recovery in patients with traumatic spinal cord injury (TSCI). Uppsala University Hospital, Sweden. This study included 164 adult patients with TSCI treated in neurointensive care (NIC) (2008-2022). Continuous high-frequency physiological data from the first 7 post-injury days were analysed to derive HRV, BRS, and SC for heart rate (HR), mean arterial pressure, systolic blood pressure, and diastolic blood pressure (DBP). Associations with neurological injury level, injury severity, NIC physiology, neurological improvement, and six-month mortality were assessed. Patients with cervical injuries had higher…",
-    "score": 23,
-    "tags": [
-     "Autonomic / blood pressure / bladder / bowel",
-     "Cervical / tetraplegia"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "auto",
-      "label": "Autonomic / blood pressure / bladder / bowel",
-      "matched": [
-       "blood pressure"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for autonomic / blood pressure / bladder / bowel, cervical-level.",
-    "firstSeen": "2026-10-13",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -13768,7 +13721,7 @@
     "eligible": true,
     "why": "Surfaced for cervical-level.",
     "firstSeen": "2026-12-13",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -13826,36 +13779,6 @@
     "eligible": true,
     "why": "Surfaced for cervical-level.",
     "firstSeen": "2026-12-13",
-    "isNew": true,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "PMID42869062",
-    "kind": "paper",
-    "title": "Degenerative cervical myelopathy: early detection and the potential for preventing disability.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42869062/",
-    "doi": "10.1016/S1474-4422(26)00314-5",
-    "journal": "The Lancet. Neurology",
-    "authors": [
-     "Zipser CM",
-     "Hupp M",
-     "David G",
-     "Valošek J"
-    ],
-    "authorLine": "Zipser CM, Hupp M, David G et al.",
-    "pubType": "Journal Article, Review",
-    "date": "2026-12-01",
-    "summary": "Degenerative cervical myelopathy (DCM), the most common non-traumatic spinal cord injury, is a prevalent, progressive, and highly disabling neurological disease, causing heterogeneous impairment ranging from sensory loss and impaired hand dexterity to gait, balance, and autonomic dysfunction. Disability often persists despite surgical decompression, and untreated disease can progress to irreversible neurological injury, including tetraplegia. Current clinical management is largely reactive, with diagnosis and intervention typically only after neurological deterioration has become clinically apparent and radiographic evidence of cervical myelopathy is established. Advances in multimodal diagnostics over the past 5 years are now enabling the detection of subtle spinal cord injury, biological disease activity, and subclinical neurodegeneration before overt clinical disability. Quantitative…",
-    "score": 20,
-    "tags": [
-     "Cervical / tetraplegia"
-    ],
-    "flags": [],
-    "matchedPriorities": [],
-    "eligible": true,
-    "why": "Surfaced for cervical-level.",
-    "firstSeen": "2026-10-14",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14109,6 +14032,65 @@
     "isNew": false,
     "explored": false,
     "exploredNote": null
+   },
+   {
+    "id": "PMID43103423",
+    "kind": "paper",
+    "title": "Early Mortality, Operative Utilization, and Limitations of Comparative Evidence in Geriatric Traumatic Cervical Spinal Cord Injury: A Systematic Review.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43103423/",
+    "doi": "10.1177/21925682261514387",
+    "journal": "Global spine journal",
+    "authors": [
+     "Scarsbrook MW",
+     "Rajaboina B",
+     "Kolodisner JG",
+     "Steidley IG"
+    ],
+    "authorLine": "Scarsbrook MW, Rajaboina B, Kolodisner JG et al.",
+    "pubType": "Journal Article, Review",
+    "date": "2026-11-27",
+    "summary": "Study DesignSystematic Review.ObjectivesTo evaluate early outcomes and operative utilization in geriatric traumatic cervical spinal cord injury (cSCI) and determine whether existing literature provides adequately risk-adjusted comparative evidence between operative and non-operative management.MethodsA PRISMA-guided systematic review was conducted of studies published from 2000-2026 reporting early (in-hospital or &#x2264;90-day) outcomes in adults aged &#x2265;65 years with traumatic cSCI. Overlapping cohorts were identified, and exploratory random-effects meta-analyses of in-hospital mortality and operative utilization were restricted to non-overlapping cohorts. Mortality was summarized by injury phenotype, time window, and neurologic severity. Comparative findings were synthesized narratively because of heterogeneity and confounding by indication.ResultsThirteen reports (31,614…",
+    "score": 16,
+    "tags": [
+     "Cervical / tetraplegia"
+    ],
+    "flags": [],
+    "matchedPriorities": [],
+    "eligible": true,
+    "why": "Surfaced for cervical-level.",
+    "firstSeen": "2026-11-28",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "PMID43086284",
+    "kind": "paper",
+    "title": "Myotome conversion from zero reveals recovery beyond pooled motor scores after cervical spinal cord injury: a proof-of-concept analysis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43086284/",
+    "doi": "10.1038/s41393-026-01277-z",
+    "journal": "Spinal cord",
+    "authors": [
+     "Aguirre Guemez AV",
+     "Geed S",
+     "Groah SL"
+    ],
+    "authorLine": "Aguirre Guemez AV, Geed S, Groah SL",
+    "pubType": "Journal Article",
+    "date": "2026-11-25",
+    "summary": "Retrospective proof-of-concept analysis. We propose myotome conversion from zero (MC-0) as a proof-of-concept analytic metric that can better differentiate segmental recovery patterns obscured by pooled motor scores and AIS grade. Data from the Spinal Cord Injury Model Systems Database (SCIMS; 2016-2023). Retrospective proof-of-concept analysis of participants with traumatic cervical SCI from the SCIMS Database. For each key upper-extremity myotome we tabulated the number of low MC-0 (improvement to 1-2/5 from a baseline motor score of 0/5), and high MC-0 (improvement to &#x2265;3/5 from a baseline of 0/5). We analyzed the proportion of upper-extremity myotomes demonstrating MC-0, the proportion without conversion, the distribution of conversion by neurological level of injury, and clinically meaningful UEMS changes, alongside AIS grade stability, between inpatient rehabilitation…",
+    "score": 16,
+    "tags": [
+     "Cervical / tetraplegia"
+    ],
+    "flags": [],
+    "matchedPriorities": [],
+    "eligible": true,
+    "why": "Surfaced for cervical-level.",
+    "firstSeen": "2026-11-26",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
    }
   ],
   "news": [
@@ -14170,37 +14152,6 @@
     "eligible": true,
     "why": "Surfaced for cervical-level.",
     "firstSeen": "2026-12-05",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1i6zim6",
-    "kind": "news",
-    "title": "CU Anschutz and Craig Hospital Researchers Explore Spinal Cord Stimulation to Restore Movement",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVFhmUmM1dTBxcHVMMXR5VnRUa1ZZNXhoQTNiSzZFMW5ub0t4QkNCdEJld1VON3BRdm1WeF9kTmU3UUp5TUFQTkpqWlNTbjFTZXFOSzRZOFJ2LUlQU1VfcEUtZ1padk5PNXBrdk92Y2ZCODRjQlVSTjA2V3dKVkx0eGFpYU1ucm5qQm1IZ01WTzdvMHZGQWtZeU0wLVVzYzg2Y1ZWUE5mb1VDYmxVSmM3OG5OdHk2ZExjcWtXU3pPRDJBeWpoWGFkMUpzX2tsQmxK?oc=5",
-    "outlet": "University of Colorado Anschutz",
-    "topic": "Technology",
-    "summary": "CU Anschutz and Craig Hospital Researchers Explore Spinal Cord Stimulation to Restore Movement University of Colorado Anschutz",
-    "date": "2026-12-01",
-    "score": 24,
-    "tags": [
-     "Spinal cord stimulation",
-     "Watchlist: Craig Hospital"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "spinal cord stimulation"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation.",
-    "firstSeen": "2026-12-02",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14268,41 +14219,10 @@
     "exploredNote": null
    },
    {
-    "id": "news-kbiwjo",
-    "kind": "news",
-    "title": "Neuralink says FDA approved its LINK brain implant trial for ALS",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rZHFjMFZxbFFCc00wUjNCS1d1b0Z1bXlyT0dKLVZuVjRVakZhdEdiUmxfd3Z2bWlqbFR4NGhiZHFtTHZQUVYwMFNiUWtsQ1hXSzZTMmxxQkt6a1dReXUxQ0xwd05NR2w3LWVlZ0N2N3JQc1RkaENsSA?oc=5",
-    "outlet": "The Rundown AI",
-    "topic": "Company watch",
-    "summary": "Neuralink says FDA approved its LINK brain implant trial for ALS The Rundown AI",
-    "date": "2026-11-29",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-30",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-vbbp5x",
     "kind": "news",
     "title": "Man Controls Robot Arm With Neuralink Brain Implant, Elon Musk Reacts",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2dIYmVKaG51Wk9qWUJCSkFXaEV0WTBsODFkYjNTNVdmc25ncExMYXJpY0RRUHgxUWMzNzhrMW5taHpsOUltOXhybVIySElCSFBNeFFDdUo4UzJFWlBZR0RmaUMxS2ozUnZlZWZMcGszUFNVTGtfaUEwM1Vlc3FhUUp5OGNDeTBRaXFMcmxTUk9XRFlxYVJsc25xRE1DQU53S2dOSmw3QjRvTFI3NUE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2dIYmVKaG51Wk9qWUJCSkFXaEV0WTBsODFkYjNTNVdmc25ncExMYXJpY0RRUHgxUWMzNzhrMW5taHpsOUltOXhybVIySElCSFBNeFFDdUo4UzJFWlBZR0RmaUMxS2ozUnZlZWZMcGszUFNVTGtfaUEwM1Vlc3FhUUp5OGNDeTBRaXFMcmxTUk9XRFlxYVJsc25xRE1DQU53S2dOSmw3QjRvTFI3NUHSAbYBQVVfeXFMTkt4N215aWV2bk9fZVZuRTM5ampQc0dWZmRkZEQ4WHNpa2RQYXE2SGxPa3JiclN1bTk4TkVHU3BkY3pUNG91SVJwOXBzak4xVDZGd2JwMUM0VEtxODItM0M1Ymh4bU5lNlUyaFg5em1nZ3RUTVpPelRUaXB0N1dTV0paUGNjT2ZNRTVrZTBmR0VmQzk0SEE3NUtlNnc3NXJUQ3dNa1oyX1FZNDNwck5DYXpjSHB4Z0E?oc=5",
     "outlet": "NDTV",
     "topic": "Company watch",
     "summary": "Man Controls Robot Arm With Neuralink Brain Implant, Elon Musk Reacts NDTV",
@@ -14616,28 +14536,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-vw4kj4",
-    "kind": "news",
-    "title": "Factors Driving Quadriplegia Treatment Growth: Increasing",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXhzUmVLeUY1MUhubU5YRGZrZ2JFdUEwdGR6dEZUMWdFLXdXazl2R2w0M3BoTVJDRS05OFMxUXZsOE1YWVFxVDVDN1lUQXlEd0Y5R1k4TTFMWTVnNmRnQ2NNMEx1anVuZ3JLSG80Y2lYblFhVjFMaDdGT0ROZDZwTkRIUHF0ZGlyRzhWYTI4Z25hSE1iOGJB?oc=5",
-    "outlet": "openPR.com",
-    "topic": "Technology",
-    "summary": "Factors Driving Quadriplegia Treatment Growth: Increasing openPR.com",
-    "date": "2026-12-10",
-    "score": 20,
-    "tags": [
-     "Cervical / tetraplegia"
-    ],
-    "flags": [],
-    "matchedPriorities": [],
-    "eligible": true,
-    "why": "Surfaced for cervical-level.",
-    "firstSeen": "2026-12-11",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-11hruza",
     "kind": "news",
     "title": "How Neuralink helps you move robotic arms with your mind",
@@ -14731,6 +14629,37 @@
     "exploredNote": null
    },
    {
+    "id": "news-15q226n",
+    "kind": "news",
+    "title": "Onward Medical to Present Its Spinal Cord Stimulation Technologies at an Investor Conference",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNc0wyOTJzZXdYUElKeVU5RlJoX2N2Q3hXUGNqdmpEN2IzOXlPYjgyaUd1cjdfd2pzX1l1VGhNU0ZOeXdSWnhQcDlmdnF1blNyT0V1YVB6MHN1UDZZS2REeVlRMU01VnBEY2VVS3FUeEtmYlZ5UmtySndVOHNQeWJaOTFqZGVXQV9MdWY5XzFaN3drQnNWN3FyVFZjRHROYjZXaEEzVzBnT0ZJSUpkWXBkNWx2a0c3NTlVN0M1UUJfWVc4RmdHbmVRc3FiVDNtZXhmbVFBSEpjTER4aVRwSjd3eXZVcWI1Zw?oc=5",
+    "outlet": "Idéal Investisseur",
+    "topic": "Company watch",
+    "summary": "Onward Medical to Present Its Spinal Cord Stimulation Technologies at an Investor Conference Idéal Investisseur",
+    "date": "2026-11-26",
+    "score": 20,
+    "tags": [
+     "Spinal cord stimulation",
+     "Watchlist: Onward Medical"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "spinal cord stimulation"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation.",
+    "firstSeen": "2026-11-26",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "news-lirxxv",
     "kind": "news",
     "title": "Robotic Arm Embodiment to Restore Physical Autonomy",
@@ -14793,37 +14722,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-anek06",
-    "kind": "news",
-    "title": "Neuralink implant helps paralyzed man use robotic arm to bring a drink to his mouth",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUhhbEt0UUlma0xVT29fSE0ySGVmdG1iVU1uU2ZiUkxyQlhEZG50SEhHTWF4NU9vNFBPSVhJZFo0bDNRY2ZjVFlGNUpaQTF0Njk4dWYyRUN0YmpXUEFBR1ZZVzZwS212SEl2aHVrVGFDSlk4M25EcTdDTVFIV3hwMDQxaENfNG9NNFI3UkVtQU5rN3c?oc=5",
-    "outlet": "Interesting Engineering",
-    "topic": "Company watch",
-    "summary": "Neuralink implant helps paralyzed man use robotic arm to bring a drink to his mouth Interesting Engineering",
-    "date": "2026-12-09",
-    "score": 20,
-    "tags": [
-     "Activity-based rehab & exoskeleton",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "rehab",
-      "label": "Activity-based rehab & exoskeleton",
-      "matched": [
-       "robotic"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for activity-based rehab & exoskeleton.",
-    "firstSeen": "2026-12-10",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-1jhsuys",
     "kind": "news",
     "title": "Neuralink Patient Uses His Mind to Control Robotic Arm, Feed Himself and Pick Up Dropped Objects",
@@ -14881,6 +14779,37 @@
     "eligible": true,
     "why": "Surfaced for hand & arm function.",
     "firstSeen": "2026-11-23",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-anek06",
+    "kind": "news",
+    "title": "Neuralink implant helps paralyzed man use robotic arm to bring a drink to his mouth",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUhhbEt0UUlma0xVT29fSE0ySGVmdG1iVU1uU2ZiUkxyQlhEZG50SEhHTWF4NU9vNFBPSVhJZFo0bDNRY2ZjVFlGNUpaQTF0Njk4dWYyRUN0YmpXUEFBR1ZZVzZwS212SEl2aHVrVGFDSlk4M25EcTdDTVFIV3hwMDQxaENfNG9NNFI3UkVtQU5rN3c?oc=5",
+    "outlet": "Interesting Engineering",
+    "topic": "Company watch",
+    "summary": "Neuralink implant helps paralyzed man use robotic arm to bring a drink to his mouth Interesting Engineering",
+    "date": "2026-12-09",
+    "score": 20,
+    "tags": [
+     "Activity-based rehab & exoskeleton",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "rehab",
+      "label": "Activity-based rehab & exoskeleton",
+      "matched": [
+       "robotic"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for activity-based rehab & exoskeleton.",
+    "firstSeen": "2026-12-10",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15041,37 +14970,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-1lkfyen",
-    "kind": "news",
-    "title": "Neuralink Brain Implant Allows Participant With Paralysis to Play GTA 6",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMWlGcWdzdzEyMll2TU9pazhHbFFGajNPQ1Q4SGNET3IyR1dUbkRaclRnZG5FOWlEUkxJaWE0RDhnQk9vVkxLdWViR2VMaEtZWTd3Mmt0bERjVUdLNy11TUwtajZPekdTYWhFam5PZkQ0eFMxRWJLLVk1SE9IaG5peg?oc=5",
-    "outlet": "ColombiaOne.com",
-    "topic": "Technology",
-    "summary": "Neuralink Brain Implant Allows Participant With Paralysis to Play GTA 6 ColombiaOne.com",
-    "date": "2026-11-24",
-    "score": 18,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-25",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-23ank8",
     "kind": "news",
     "title": "Neuralink Wins FDA Clearance for Pivotal Trial, Implantable Brain-Computer Interface Nears Market Filing",
@@ -15098,6 +14996,37 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-26",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1lkfyen",
+    "kind": "news",
+    "title": "Neuralink Brain Implant Allows Participant With Paralysis to Play GTA 6",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMWlGcWdzdzEyMll2TU9pazhHbFFGajNPQ1Q4SGNET3IyR1dUbkRaclRnZG5FOWlEUkxJaWE0RDhnQk9vVkxLdWViR2VMaEtZWTd3Mmt0bERjVUdLNy11TUwtajZPekdTYWhFam5PZkQ0eFMxRWJLLVk1SE9IaG5peg?oc=5",
+    "outlet": "ColombiaOne.com",
+    "topic": "Technology",
+    "summary": "Neuralink Brain Implant Allows Participant With Paralysis to Play GTA 6 ColombiaOne.com",
+    "date": "2026-11-24",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-25",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15160,6 +15089,37 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-26",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-etgrdm",
+    "kind": "news",
+    "title": "Neuralink Participant Billy Plays GTA VI With His Brain Implant",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53SS1TNG4zNkh6cDZsSzdiNXhHQzhKcVVRQmhiUHhHQzJzT1ZVYmtnV0hxelhyTDc0S2FIWWdLQklrbFUyYWtCTnBkakdFd3YtMzdvMF84dDFrV3hXb3RYZGRqMU93cjBicmdWME9nUUQyb09hQmVHWnFiMnBsdw?oc=5",
+    "outlet": "Happy Gamer",
+    "topic": "Technology",
+    "summary": "Neuralink Participant Billy Plays GTA VI With His Brain Implant Happy Gamer",
+    "date": "2026-11-23",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-24",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15437,7 +15397,7 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-12-13",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -15468,6 +15428,37 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-22",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-nwro4",
+    "kind": "news",
+    "title": "Neuralink shows a trial participant playing GTA VI with its brain implant",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVGVVLTAtM0VNMG1UQjJDVE1qNS02RlhxQTh0ckMwd0Zsb1owS0RFYURVM2JBOXo4ODlVektuZk5yamRmVkI0WHhCcDhzWTFTRk9aU3ZCbVl2TGhsSUZlVVhJdi1wdDRabEJYX0RQYXhoVTNWSnAxZU51LW9EeGplZFNZTkJYSEZRbUpNNFpVVDlvT01oc3VQb0VGdkkwMVBzalllb1lydWtEandEMUNxOVF3X3MteG8?oc=5",
+    "outlet": "Inven Global",
+    "topic": "Company watch",
+    "summary": "Neuralink shows a trial participant playing GTA VI with its brain implant Inven Global",
+    "date": "2026-11-20",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-21",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15503,14 +15494,14 @@
       "date": "2026-11-17"
      },
      {
-      "title": "Ski-A-Rees athlete gives back through injury recovery journey - Your Observer",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYS1IdW92cDFWU3JxLUJLTzZYNHBMS0VROXh5RWU5ZW53a0I3VTMtLVRySExjamJBcmU0UGJHd24xXzl4czdxOVZ5SDI2Z1JZYmJwZ2xKRllrQjRiOVBWcHRHOG1Ed2NaNW5LVWF3enU0a3BRX0s4eDd3NzdlSm1hNFVvbnNqNm42aFhuV1lFZWxjdDA?oc=5",
-      "date": "2026-10-16"
-     },
-     {
       "title": "When Survival Is Only the Beginning | Rafik Hariri Institute for Computing and Computational Science & Engineering - Boston University",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51bTdsQzRtRFpnN0FQdzQ1QnF5ak9SaUxseGhUZkxsYjY0SjV1dVg4dWVva040Wjg2azE3cm5kaFhGTmZlVjA2UDFPU3Rid184VmRHcThWU1VIQXFQZGRoSm14TEJabXhZMnNlZmFGT09OeWFERzZaVHV3?oc=5",
       "date": "2026-09-23"
+     },
+     {
+      "title": "Ski-A-Rees athlete gives back through injury recovery journey - Your Observer",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYS1IdW92cDFWU3JxLUJLTzZYNHBMS0VROXh5RWU5ZW53a0I3VTMtLVRySExjamJBcmU0UGJHd24xXzl4czdxOVZ5SDI2Z1JZYmJwZ2xKRllrQjRiOVBWcHRHOG1Ed2NaNW5LVWF3enU0a3BRX0s4eDd3NzdlSm1hNFVvbnNqNm42aFhuV1lFZWxjdDA?oc=5",
+      "date": "2026-10-16"
      }
     ],
     "date": null,
@@ -15541,19 +15532,19 @@
     "linkStatus": "ok",
     "recentNews": [
      {
-      "title": "CU Anschutz and Craig Hospital Researchers Explore Spinal Cord Stimulation to Restore Movement - University of Colorado Anschutz",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVFhmUmM1dTBxcHVMMXR5VnRUa1ZZNXhoQTNiSzZFMW5ub0t4QkNCdEJld1VON3BRdm1WeF9kTmU3UUp5TUFQTkpqWlNTbjFTZXFOSzRZOFJ2LUlQU1VfcEUtZ1padk5PNXBrdk92Y2ZCODRjQlVSTjA2V3dKVkx0eGFpYU1ucm5qQm1IZ01WTzdvMHZGQWtZeU0wLVVzYzg2Y1ZWUE5mb1VDYmxVSmM3OG5OdHk2ZExjcWtXU3pPRDJBeWpoWGFkMUpzX2tsQmxK?oc=5",
-      "date": "2026-12-01"
-     },
-     {
       "title": "Realizing music and law school dreams: Craig Hospital fuels Colorado musician's recovery after paralysis - CBS News",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVUxdGYwRWU2Mkl5YmJfdTJGRURibHlIa1hNVjNpNXE1eW1vajlIN3hTcV9nMGZkT3JYUEo2bURiLW1jUnRhTXNZMjY2QmtiOFUxU1Z2SUwxRTJEWVpPdFlYOEdJWkFpVlpJdFZHc1dCOXViRjVFVnRWSlZrZC1UYl9qOFdmbFVDSDByZmZLQk05eWhjTnVsZ3lWcUFCQkhLQkZ5cHZETzI0Z1VfMmc?oc=5",
       "date": "2026-11-23"
      },
      {
-      "title": "SCI Ventures: Breakthroughs, Partnerships, and Progress - Christopher & Dana Reeve Foundation",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTXFCTkNtLUd6MWtfOTB0VWpvVUV4ZzUyMmg2bWRqM0F2dVFMNXV4clJvcWJsaEpCYjZuOGNiWGp1VDhsZmpwNnlJQ0VweWg1aXFtTGJINnRqMklKa0lFSHdnOWcxZWluVi1CS3FVVXp4VkxqREQ5dVh4cFlFR3hIdmdrcHhnQkR5U3ktaU10aFpKeEl4Zl9vX3hoVHByWHNTNVRaVWFLaVE3ZUNldEJvTFFVU3M1N3hOV2Z2MEZHMnJyODR2aXZyV29tQVM?oc=5",
-      "date": "2026-09-14"
+      "title": "A Rancher, a Spine Injury and a New Research Project - University of Colorado Anschutz",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSncyTDdTNTMyNzVSaEdkbWZWb056djZtaGdMWUEzVjJMSm9GVnFtQWlJby1vbDJOdE5FeFdwLUhHQVRMSTUxQnFWYndNVkpfNXh3aUYzWHR6bnQxOFhPZ3lUMzUyMVJpVHRaTVZIekh4aFZnV0lfbE5iMnNYOTdFcDFYemZpZ0xOTFRLbUNmZVU4UHEwWHFv0gGnAUFVX3lxTE9sYzJYNlY3WHM3OTczWDFlU3VKTnhJTWNjOXhHRnJqQXNhSlRGd3ZlUk8xLUVkdXFNNWVqYXVJRmNzUjlzMjZJMlpLNFB2RzVxdXEyZkxCbGdLYUxSVjVGYS10eTMxN1hFc2djeWV2TUtwYTRheG1YczhnRU5UbllKQWI0TF9SRVBoQzNCYW05ek52VnRSdmx6VW9RMzVtdXdtTUZOWU5n?oc=5",
+      "date": "2026-09-29"
+     },
+     {
+      "title": "Craig Hospital fuels Colorado musician's recovery after paralysis - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdzhEZTBLUUxPT25xZzNXdzhneWVZUUE4ZG56d3NwZzVIT0ZxNDgwaWQyOTN2cVpDazczMzlSc3ozWGE3bmxHTmJkdnZUczRPdTBxTmkwLUxLQ25NSW1MUW90OXpZbnUtcmhDdm5PUTlXb2ItdTlFZW4zOHg1VHJrNGdZSVZqdi02Nkx2YVBpeWt6YkYwN0NNZm5ZZ2hraWt4aWgyc0RMSQ?oc=5",
+      "date": "2026-11-23"
      }
     ],
     "date": null,
@@ -15593,9 +15584,9 @@
       "date": "2026-09-30"
      },
      {
-      "title": "Aidan Takes Big Steps In Recovery After Charles County Boating Accident - The BayNet",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLWdKSTJKWnBsalpHMlY3ZGMtOVJFaEFBNDlfd1ZVWUw2eGZGS3N2QUZfcEFzdjhlbVVBaUFmQzNBNENyZ3ZJVnBYTnZiMWxEbU1YY0E1MU4yZDdCdVlwX3Ztdk1MVWxYaWc5OUc4anlKNExYNkpHXzdvZ28xaWZWNGdBRU5yTlpsbzAwS2JWR1FVanBfd1NJaVNB?oc=5",
-      "date": "2026-12-11"
+      "title": "Master protocol trials could reimagine the future of rare disease research - Medical Xpress",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeWx5Nk4zeGVRcGhJc1phYXJ0ano5bkQ4UUVLazA0MzNMdk1sZmxlclI5Y05XSElLYmtiZmVfSlpRdlcxZkJuVEFuUEZJUkZjX3ZZTDhPeElhM01YRWhTMkx1VzlaZXgydE5UYl82bHJJU2VzYzJiZGVhUW9yWVNrQjZqUlZJN0Jyb2lN?oc=5",
+      "date": "2026-10-05"
      }
     ],
     "date": null,
@@ -15663,9 +15654,9 @@
       "date": "2026-10-02"
      },
      {
-      "title": "Laila Ali makes history with Greatest Sports Legends Dinner honor 40 years after iconic father - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOVM5Nmo5ZXJ3MEFMRVRiMjZ3cFpPSjRPaFFjZ29YWVlFNnRIaG9odk0wdUJhOGVJbUFLRFZrc3ZrQ0JkNVM1dDl4XzN4Qjc2U0s5blhSSEtaaFVoaEJvVWhGQllWeW16UV9MZFlBbjBWYURfblRvZXpwNVRYMWlwdUE5R1lwUE02X0tHTjJ3V2t3VDBQNW5oN0pSVExJS1hLdmNCNlZQNEhtWU1ITFFiYVRYSWI3M1kycndvNi1Fc0lYNTBGRVRCLTVuem4?oc=5",
-      "date": "2026-10-03"
+      "title": "From Thought to Movement: Ph.D. Student Advances Technology for Spinal Cord Injury - University of Miami",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTFVOOXM1TXM4SHB3TGNSUzdwTVNCU3FCQ3RDLWNacWUwZ21YUEw4NmxUNFdNN0U2eXlsenJxUURkUllSX0RKY05FT2FGTUJWUmlnOHoxRWNnQzZ6UjFUeUlPbHhEd3lvTUp1N2FYdC1kdlRvczRrYktYLXJPc3REZWFBRQ?oc=5",
+      "date": "2026-11-02"
      }
     ],
     "date": null,
