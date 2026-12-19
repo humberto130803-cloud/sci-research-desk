@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T16:04:01.648Z",
- "date": "2026-12-18",
+ "generatedAt": "2026-12-19T15:22:41.505Z",
+ "date": "2026-12-19",
  "profile": {
   "displayName": "",
   "siteTitle": "SCI Research Desk",
@@ -19,7 +19,7 @@
   },
   "lines": [
    "No new open studies since yesterday.",
-   "1 new technology item."
+   "2 new technology items."
   ],
   "closingSoon": [
    {
@@ -45,7 +45,7 @@
    "papers": 60,
    "newPapers": 0,
    "news": 45,
-   "newNews": 1,
+   "newNews": 2,
    "centers": 12,
    "archived": 0
   }
@@ -12160,75 +12160,6 @@
     "exploredNote": null
    },
    {
-    "id": "PMID43143136",
-    "kind": "paper",
-    "title": "Neuroimmune modulation as a unifying platform for analgesic discovery and functional recovery after spinal cord injury: Insights from neural stem cell transplantation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43143136/",
-    "doi": "10.1016/j.expneurol.2026.116151",
-    "journal": "Experimental neurology",
-    "authors": [
-     "Gholami AA",
-     "Berezhanskiy PV",
-     "Mansurova N",
-     "Gulnoza T"
-    ],
-    "authorLine": "Gholami AA, Berezhanskiy PV, Mansurova N et al.",
-    "pubType": "Journal Article, Review",
-    "date": "2026-12-05",
-    "summary": "Spinal cord injury (SCI) affects over 27 million people worldwide, causing not only paralysis but also spasticity, neuropathic pain, and bladder dysfunction, complications for which no restorative therapies exist. Neural stem cells (NSCs) offer a promising strategy due to their capacity for self-renewal, multipotency, and multimodal mechanisms of action. This review synthesizes evidence across four domains. For spasticity, preclinical studies demonstrate robust anti-spasticity signals through GABAergic replacement, but human trials show only safety without proven efficacy. For neuropathic pain, NSC-mediated GABAergic replacement and immunomodulation produce significant analgesia in animal models, with emerging human data showing clinically meaningful reduction. For bladder function, NSC transplantation restores detrusor-sphincter coordination through new neural relay formation.…",
-    "score": 35,
-    "tags": [
-     "Spinal cord stimulation",
-     "Regenerative / cell therapy",
-     "Autonomic / blood pressure / bladder / bowel",
-     "Neuropathic pain & spasticity",
-     "Watchlist: Restorative Therapies"
-    ],
-    "flags": [
-     {
-      "level": "info",
-      "text": "Off-target topic: animal model."
-     }
-    ],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "scs"
-      ]
-     },
-     {
-      "key": "regen",
-      "label": "Regenerative / cell therapy",
-      "matched": [
-       "stem cell"
-      ]
-     },
-     {
-      "key": "auto",
-      "label": "Autonomic / blood pressure / bladder / bowel",
-      "matched": [
-       "bladder function"
-      ]
-     },
-     {
-      "key": "pain",
-      "label": "Neuropathic pain & spasticity",
-      "matched": [
-       "neuropathic pain",
-       "spasticity"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation and regenerative / cell therapy.",
-    "firstSeen": "2026-12-06",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "PMID43135264",
     "kind": "paper",
     "title": "Assessing the relative impact of grasp type and object properties on activity in the inferior frontal gyrus during a grasping task.",
@@ -12507,6 +12438,75 @@
     "eligible": true,
     "why": "Surfaced for spinal cord stimulation and regenerative / cell therapy.",
     "firstSeen": "2026-12-17",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "PMID43143136",
+    "kind": "paper",
+    "title": "Neuroimmune modulation as a unifying platform for analgesic discovery and functional recovery after spinal cord injury: Insights from neural stem cell transplantation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143136/",
+    "doi": "10.1016/j.expneurol.2026.116151",
+    "journal": "Experimental neurology",
+    "authors": [
+     "Gholami AA",
+     "Berezhanskiy PV",
+     "Mansurova N",
+     "Gulnoza T"
+    ],
+    "authorLine": "Gholami AA, Berezhanskiy PV, Mansurova N et al.",
+    "pubType": "Journal Article, Review",
+    "date": "2026-12-05",
+    "summary": "Spinal cord injury (SCI) affects over 27 million people worldwide, causing not only paralysis but also spasticity, neuropathic pain, and bladder dysfunction, complications for which no restorative therapies exist. Neural stem cells (NSCs) offer a promising strategy due to their capacity for self-renewal, multipotency, and multimodal mechanisms of action. This review synthesizes evidence across four domains. For spasticity, preclinical studies demonstrate robust anti-spasticity signals through GABAergic replacement, but human trials show only safety without proven efficacy. For neuropathic pain, NSC-mediated GABAergic replacement and immunomodulation produce significant analgesia in animal models, with emerging human data showing clinically meaningful reduction. For bladder function, NSC transplantation restores detrusor-sphincter coordination through new neural relay formation.…",
+    "score": 31,
+    "tags": [
+     "Spinal cord stimulation",
+     "Regenerative / cell therapy",
+     "Autonomic / blood pressure / bladder / bowel",
+     "Neuropathic pain & spasticity",
+     "Watchlist: Restorative Therapies"
+    ],
+    "flags": [
+     {
+      "level": "info",
+      "text": "Off-target topic: animal model."
+     }
+    ],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "scs"
+      ]
+     },
+     {
+      "key": "regen",
+      "label": "Regenerative / cell therapy",
+      "matched": [
+       "stem cell"
+      ]
+     },
+     {
+      "key": "auto",
+      "label": "Autonomic / blood pressure / bladder / bowel",
+      "matched": [
+       "bladder function"
+      ]
+     },
+     {
+      "key": "pain",
+      "label": "Neuropathic pain & spasticity",
+      "matched": [
+       "neuropathic pain",
+       "spasticity"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation and regenerative / cell therapy.",
+    "firstSeen": "2026-12-06",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -13619,53 +13619,6 @@
     "exploredNote": null
    },
    {
-    "id": "PMID43054296",
-    "kind": "paper",
-    "title": "Real-world use of transcutaneous spinal neuromodulation combined with activity-based rehabilitation across neurological disorders: a retrospective post-market study.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43054296/",
-    "doi": "10.3389/fmedt.2026.1984753",
-    "journal": "Frontiers in medical technology",
-    "authors": [
-     "Gad P",
-     "Desai S",
-     "Gujjewar S",
-     "Kandhari S"
-    ],
-    "authorLine": "Gad P, Desai S, Gujjewar S et al.",
-    "pubType": "Journal Article",
-    "date": "2026-11-04",
-    "summary": "Transcutaneous spinal neuromodulation (TSN) is the first therapy approved by US FDA and is delivered in conjunction with activity-based rehabilitation, but evidence describing routine clinical use across heterogeneous neurological populations remains limited. To characterize the real-world implementation and documented safety of TSN delivered via xStep-assisted rehabilitation and to describe within-participant changes in routinely collected clinical outcomes. This retrospective observational study reviewed de-identified records from 50 individuals with cerebral palsy (CP; n &#x2009;=&#x2009;29), spinal cord injury (SCI; n &#x2009;=&#x2009;11), or other neurological or structural conditions ( n &#x2009;=&#x2009;10). xStep was incorporated into individualized activity-based rehabilitation for approximately 1&#x2005;h per session, 2-5 days per week. Outcomes available in routine records…",
-    "score": 22,
-    "tags": [
-     "Spinal cord stimulation",
-     "Activity-based rehab & exoskeleton"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "transcutaneous spinal",
-       "neuromodulation"
-      ]
-     },
-     {
-      "key": "rehab",
-      "label": "Activity-based rehab & exoskeleton",
-      "matched": [
-       "activity-based"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation and activity-based rehab & exoskeleton.",
-    "firstSeen": "2026-11-19",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "PMID43185336",
     "kind": "paper",
     "title": "Spinal Cord Stimulation for Neuropathic Pain in Spinal Cord Injury: A Systematic Review.",
@@ -14181,6 +14134,53 @@
     "exploredNote": null
    },
    {
+    "id": "PMID43054296",
+    "kind": "paper",
+    "title": "Real-world use of transcutaneous spinal neuromodulation combined with activity-based rehabilitation across neurological disorders: a retrospective post-market study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43054296/",
+    "doi": "10.3389/fmedt.2026.1984753",
+    "journal": "Frontiers in medical technology",
+    "authors": [
+     "Gad P",
+     "Desai S",
+     "Gujjewar S",
+     "Kandhari S"
+    ],
+    "authorLine": "Gad P, Desai S, Gujjewar S et al.",
+    "pubType": "Journal Article",
+    "date": "2026-11-04",
+    "summary": "Transcutaneous spinal neuromodulation (TSN) is the first therapy approved by US FDA and is delivered in conjunction with activity-based rehabilitation, but evidence describing routine clinical use across heterogeneous neurological populations remains limited. To characterize the real-world implementation and documented safety of TSN delivered via xStep-assisted rehabilitation and to describe within-participant changes in routinely collected clinical outcomes. This retrospective observational study reviewed de-identified records from 50 individuals with cerebral palsy (CP; n &#x2009;=&#x2009;29), spinal cord injury (SCI; n &#x2009;=&#x2009;11), or other neurological or structural conditions ( n &#x2009;=&#x2009;10). xStep was incorporated into individualized activity-based rehabilitation for approximately 1&#x2005;h per session, 2-5 days per week. Outcomes available in routine records…",
+    "score": 18,
+    "tags": [
+     "Spinal cord stimulation",
+     "Activity-based rehab & exoskeleton"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "transcutaneous spinal",
+       "neuromodulation"
+      ]
+     },
+     {
+      "key": "rehab",
+      "label": "Activity-based rehab & exoskeleton",
+      "matched": [
+       "activity-based"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation and activity-based rehab & exoskeleton.",
+    "firstSeen": "2026-11-19",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "PMID43119945",
     "kind": "paper",
     "title": "Transspinal stimulation preceding step training affects supraspinal modulation of spinal networks in human SCI: a pilot randomized controlled trial.",
@@ -14194,7 +14194,7 @@
      "Knikou M"
     ],
     "authorLine": "Sayed Ahmad AM, Pulverenti TS, Harel NY, Knikou M",
-    "pubType": "Journal Article, Randomized Controlled Trial",
+    "pubType": "Journal Article, Multicenter Study, Randomized Controlled Trial",
     "date": "2026-12-01",
     "summary": "Pilot sham-controlled randomized clinical trial. To establish whether a rehabilitation program composed of transspinal stimulation delivered as a primer before step training alters corticospinal excitability in individuals with spinal cord injury (SCI). Klab4Recovery SCI Research Lab at CUNY and James J. Peters Veterans Affairs Medical Center, New York, USA. Nine participants with chronic SCI received an average of 40 sessions with 30&#x2009;Hz transspinal stimulation delivered for 30&#x2009;mins during standing (active or sham) or while supine (active) followed by 30&#x2009;mins of robotic assisted step training. Before and after completing all training sessions, we assessed tibialis anterior (TA) motor evoked potentials (MEP) recruitment curves, TA MEP phase-dependent modulation during assisted stepping, and the effects of subthreshold transcranial magnetic stimulation on the soleus…",
     "score": 18,
@@ -14295,12 +14295,12 @@
     "id": "news-db7ou6",
     "kind": "news",
     "title": "YouTube 'suspended' quadriplegic and non-verbal Neuralink patient over his AI voice",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSTFmTk1LTHVsWmktTTJqM1NVRVFqd0xRcEY0NEczUXBJX2RxWVRXbE9xWXRlckQ0N0x4ZjlWNkhvMWxheXprZ2RLQVhqOTFWMHJ2X1Q3dTZHYlRJWldRS3MyZnNVRVJMalBfaTZGcENUamlJR25VU3lTU2NiWTZudHE2dzNQbFpzZk9JVQ?oc=5",
-    "outlet": "AOL.ca",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2VXY3ctektKMUNUNWlGbzZEUVRWMWJiTzB3ZEZvdThpTnhKamRiNU9VREFZVDdmYlRmY0l4dHVMYkNxUUVDeE85dWFQNU54LU1FZktaeEZQSEJpV0s2UGhWTjk2a2dYSWNqcEJKOTFpNGZGTUd5TUVRZHRiWFRWR3Rjd29ONzdvd3Zoczln?oc=5",
+    "outlet": "AOL.com",
     "topic": "Technology",
-    "summary": "YouTube 'suspended' quadriplegic and non-verbal Neuralink patient over his AI voice AOL.ca",
+    "summary": "YouTube 'suspended' quadriplegic and non-verbal Neuralink patient over his AI voice AOL.com",
     "date": "2026-12-05",
-    "score": 26,
+    "score": 22,
     "tags": [
      "Cervical / tetraplegia",
      "Watchlist: Neuralink"
@@ -14372,7 +14372,7 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-12-18",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -14435,6 +14435,37 @@
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-12-06",
     "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-14rup90",
+    "kind": "news",
+    "title": "Synchron's BCI Trial Pause and J&J's Monarch Launch Expose the Gap Between Technical Hype and Clinical Evidence",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsaXZtcnF3d0VlQm1JWHhYdUR6dnNpVk1iYV82TjdKeW9iUXRPNVBWOFFEQzNuQ0J1SWJndmNoX2tmdlJwN0ZQMGlNTWhZMFA2ZU1ORzQ2cGdQWVU?oc=5",
+    "outlet": "BigGo Finance",
+    "topic": "Company watch",
+    "summary": "Synchron's BCI Trial Pause and J&J's Monarch Launch Expose the Gap Between Technical Hype and Clinical Evidence BigGo Finance",
+    "date": "2026-12-18",
+    "score": 22,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Synchron"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "bci"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-12-19",
+    "isNew": true,
     "explored": false,
     "exploredNote": null
    },
@@ -14608,6 +14639,37 @@
     "exploredNote": null
    },
    {
+    "id": "news-1cet2ko",
+    "kind": "news",
+    "title": "Neuralink Robot Arm: Patient Billy Controls Robotic Arm with Thoughts Alone",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeWpYTlNxVkJLUDBINXhqb1NpNmdrdW9SWW5YT1V6WUxESG5hV2tvVHVEcXFPVm5MWDlINm9mZDhIVGtmT0xMSl9VZzNMUVotTWlFc0IzNzN0dUE1WlhFd1ZZczk0dWhtUjNVMlBkcngwaWRRYzN2QXlxX1FCNy00RlB4QnpqaVU?oc=5",
+    "outlet": "theopenpress.in",
+    "topic": "Technology",
+    "summary": "Neuralink Robot Arm: Patient Billy Controls Robotic Arm with Thoughts Alone theopenpress.in",
+    "date": "2026-12-08",
+    "score": 20,
+    "tags": [
+     "Activity-based rehab & exoskeleton",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "rehab",
+      "label": "Activity-based rehab & exoskeleton",
+      "matched": [
+       "robotic"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for activity-based rehab & exoskeleton.",
+    "firstSeen": "2026-12-08",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "news-1i6zim6",
     "kind": "news",
     "title": "CU Anschutz and Craig Hospital Researchers Explore Spinal Cord Stimulation to Restore Movement",
@@ -14696,6 +14758,37 @@
     "eligible": true,
     "why": "Surfaced for activity-based rehab & exoskeleton.",
     "firstSeen": "2026-12-11",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-y3sst0",
+    "kind": "news",
+    "title": "Neuralink enables paralyzed man to control robotic arm with thoughts",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTXJRT3lsMElJZTdJVUdjbXIzc0ZwMkppU0ZyV1JKeEZXenRYUmxfcWxwbDJxU3NaOUZiLXdCOExORHBtSHNRcWNsdXZmRmpJWXBqYkRVQUpyaXdzRm9DYnM3TUhiZ1FuTU9IeEZhVUZlNVBmLVV1Ym5EUjl2dFFnMVo3N3N5Q3ZqVDZF?oc=5",
+    "outlet": "UkrMedia News",
+    "topic": "Technology",
+    "summary": "Neuralink enables paralyzed man to control robotic arm with thoughts UkrMedia News",
+    "date": "2026-12-08",
+    "score": 20,
+    "tags": [
+     "Activity-based rehab & exoskeleton",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "rehab",
+      "label": "Activity-based rehab & exoskeleton",
+      "matched": [
+       "robotic"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for activity-based rehab & exoskeleton.",
+    "firstSeen": "2026-12-10",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14918,6 +15011,37 @@
     "exploredNote": null
    },
    {
+    "id": "news-pne4rr",
+    "kind": "news",
+    "title": "Neuralink Says FDA Allowed Unsupervised Robotic Arm Use: Home Data Now Trains Brain Decoder",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVHRxcUx4ZzB1QlNCWkxOMktFLXhibjdLelp4NkFpbFp6eHhEUWRDam04UElhTTYzOGZYT1lMa2s1NjV6VW1SYVZxTlVBVXh4MUxINjdTOGNESVVBb2xaZ1JwUEhxRHdvdTJZeEZ6XzRCQ3BFWkUxc1ZFaVRUbTVBZ0Y2T0FyVjYyYTRVcU4tUmlVMGVNRmJDLXpTLWpRS3dONzZidHBXQXFNNXV6YVJYY3g1RE93My1yTjhDTG9jb1I0TEZNc2d6NlhuWHR2aXNadDAwaG5sbzByR0RkN1E?oc=5",
+    "outlet": "Tech Times",
+    "topic": "Company watch",
+    "summary": "Neuralink Says FDA Allowed Unsupervised Robotic Arm Use: Home Data Now Trains Brain Decoder Tech Times",
+    "date": "2026-12-10",
+    "score": 20,
+    "tags": [
+     "Activity-based rehab & exoskeleton",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "rehab",
+      "label": "Activity-based rehab & exoskeleton",
+      "matched": [
+       "robotic"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for activity-based rehab & exoskeleton.",
+    "firstSeen": "2026-12-11",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "news-sy6wjk",
     "kind": "news",
     "title": "Spinal cord stimulation restores voluntary leg movement after complete paralysis - News-Medical",
@@ -15009,36 +15133,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-1e5szek",
-    "kind": "news",
-    "title": "Spinal cord stimulation enabled 47 people to move their legs — News-Medical",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXc5bVdqeW0wMGxURkdZTGtRNW1kU0tlMVRwLUVLdzlQS1pCNUJETE1SbzQtekhuRUR6ZGFNU3FVSDNZOERDb2xhWlI5QTltd24xcmlaLU9iczA2QzlseVdZdGkxaVd2ZkhTMk1mUzBvVWVoaDc5ZE16TkdqSkowaDNGbmd0T053aVVRcDdKajl2NkduTHk2SmtPWlMyOW02YUVvb3BXT3B2YTNqSGpYNg?oc=5",
-    "outlet": "UA.NEWS",
-    "topic": "Technology",
-    "summary": "Spinal cord stimulation enabled 47 people to move their legs — News-Medical UA.NEWS",
-    "date": "2026-12-09",
-    "score": 18,
-    "tags": [
-     "Spinal cord stimulation"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "spinal cord stimulation"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation.",
-    "firstSeen": "2026-12-10",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-xxa2wr",
     "kind": "news",
     "title": "What Is a Brain-Computer Interface (BCI)?",
@@ -15096,37 +15190,6 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-12-03",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1zek06",
-    "kind": "news",
-    "title": "Neuralink Gets FDA Approval for First Pivotal Brain Implant Trial",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ1Q0a1U5NG5fNXMwT1ExRUFtSjlUSlZBZUQ3VGo4SDl4aGZHSi15YjhsaTRUOXBENlRlR1d1d0d0bmxDNEpPUEVadEM2V0VYWldhaGNLYVowVmFZVXJxSUtpMkdmOXMyVm5hR3Y3NjAyUTI0MlBYVEFyTGl0X3FOdzVLS09falVjaUNyM2FLREdVd2k3ZzdEVzNic1RaS1Q4VzFkdi1lWTdUYXJDZ1Z2bDNoSklteW1aWVFlQ28ydWpLT0xOUGc?oc=5",
-    "outlet": "UrduPoint",
-    "topic": "Technology",
-    "summary": "Neuralink Gets FDA Approval for First Pivotal Brain Implant Trial UrduPoint",
-    "date": "2026-11-28",
-    "score": 18,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-28",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15473,14 +15536,14 @@
     "exploredNote": null
    },
    {
-    "id": "news-lij788",
+    "id": "news-ifq1t7",
     "kind": "news",
-    "title": "Man Plays GTA 6 With Neuralink Brain Implant, Elon Musk Reacts",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0M1dXNhbU9MUnJZVHJqdjNtbXpRSXVUc0syai0wN2JXcGpTQ3NRUkFnN2EwWEdYdW5rQTRhNHdIY0FoZ0p1cGliclpnTkNjOHdGa1pBc2Ywc05nZ1NwanhFQS1OclNGOEVwUFdVTUtVbm8weHNETUNISTZOVndlTUptaU01aURfZTREU3dNdkIxU09vbDZXNS11cGVHVm5rcU1KNtIBrAFBVV95cUxQdFFsSDJOSVhZZWFFMGtkUGdDT21vWjhfcG1NWTR4Q2NtNzRuaE03REgxTFo0ckhiNl85VjRlcWw1d0lNSWtrSjY0TlVTNUFnNGM4SjJNY3ZNSFBCeTE5ZDRSWmptaFFrVVpnSnRQbmMwMnNxcTNRWFJDWC00Sy1WRmxwUWV0R2NmWEZoMzdIdVY4Z2VacXZtOWpHMzNvai11RnZQNWN3RFNDenRU?oc=5",
-    "outlet": "NDTV",
+    "title": "Neuralink wins FDA approval for pivotal trial of brain implant in people with ALS",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRmpZNmhmNmhHb2JmQTZoTDBydmdFZUhBZm04SlhpdlltbnpObXdDN3lTcmhfSmNmVlBKbng1WFRVZEVDRlBHdnJ4b2pyam1zZmN4VHNJUmhGYkxodXdvbUxhMFFiSTdJbVBLZlNtS1dKS01iWjJEamVYY05Ma1diTlVB?oc=5",
+    "outlet": "CEO Economy",
     "topic": "Company watch",
-    "summary": "Man Plays GTA 6 With Neuralink Brain Implant, Elon Musk Reacts NDTV",
-    "date": "2026-11-21",
+    "summary": "Neuralink wins FDA approval for pivotal trial of brain implant in people with ALS CEO Economy",
+    "date": "2026-11-29",
     "score": 18,
     "tags": [
      "Brain-computer interface",
@@ -15498,8 +15561,8 @@
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-16",
-    "isNew": false,
+    "firstSeen": "2026-12-19",
+    "isNew": true,
     "explored": false,
     "exploredNote": null
    },
@@ -15530,68 +15593,6 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-26",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-b1cdel",
-    "kind": "news",
-    "title": "FDA Clears Neuralink ALS Trial: What the Brain Implant Must Show",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjdXajJXaE5fRUxLbVFUVGFlN3I2eG9OQU1kTmVmSWNCaUl3SWZTZDBSM1RxTzQwcU1SQUlsOUFmc3hEUWYtMmM5M3ExZEdTRTRka1N3eUNpUTZuMk5IVC1Za3ZxaDhmc1RWdE1mMUdIdE5HVTZyUXZtbm1lYlRZUmFR?oc=5",
-    "outlet": "TechRepublic",
-    "topic": "Company watch",
-    "summary": "FDA Clears Neuralink ALS Trial: What the Brain Implant Must Show TechRepublic",
-    "date": "2026-11-27",
-    "score": 18,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-27",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1rhf3fm",
-    "kind": "news",
-    "title": "Neuralink Patient Pilots GTA VI Speedboat by Thought as Brain Implant Gaming Demo Goes Public",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xczVkSmNTMDJMNHRnLWpEUGsxb0dldFdyMmJkeWdCMnRFeGY1bnlaZ2NRc0YzcGY4dC1rdVhCYzVGSF9Kc3NVRk1vVDBtTEdyMDZ1ZTM5SzZNZkpVMExRYzRaSEFWX1cyTmJ2bXBBdE5fOGJneFE?oc=5",
-    "outlet": "BigGo Finance",
-    "topic": "Company watch",
-    "summary": "Neuralink Patient Pilots GTA VI Speedboat by Thought as Brain Implant Gaming Demo Goes Public BigGo Finance",
-    "date": "2026-11-21",
-    "score": 18,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-22",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15707,14 +15708,14 @@
     "linkStatus": "ok",
     "recentNews": [
      {
-      "title": "'Gives you hope': New simulator at Kennedy Krieger helps patients regain driving independence - WMAR 2 News Baltimore",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeFZqcmczWDZRM1ZKMkJXRHAyeC1JbGdnaVVfaW9TNkJJVWdHOEt6LTJaLWtFLV9JRnZZQWhzbEdRUWJTTC1mTjZJMU1SZFZ0ZmN1QzBjYmtUZ3U4QzgwSVNMb24yaURXbVFxTU1SZUNjNGJDOUNlSVRkQjRxSnFuaGthVjJpUjFHOWZfLW1Wa09hcEdMREUwRFRpZ2FIbmt5dmZuaHRsUk92Nl84ZXo5eG9BRzQ4NFplLXRZY3lJRFBucVZhT2ViWl9GZkQ2NlV3ODlJeklSQ3I5TU0?oc=5",
-      "date": "2026-09-24"
-     },
-     {
       "title": "Driving simulator at Kennedy Krieger Institute helps spinal cord injury patients regain independence - WBAL-TV",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOalJaOXVaNmZ5S0NiVzhjbjcyZ2dJbWNMb0dRVnZYYlk1SDNQWV9ENXdRNzJ3cXN6WkYtLTB3RVoyNkE5QVNBWk9HS09VMTdRTFFwMGx3ZUJkalBDRWlONW9ROUtZWlRESWhjQ0VLSzFqY0ctbnFFLWxneHYxbmdCcGMwUC1OQ3ozRE5QZE5uTQ?oc=5",
       "date": "2026-10-06"
+     },
+     {
+      "title": "'Gives you hope': New simulator at Kennedy Krieger helps patients regain driving independence - WMAR 2 News Baltimore",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeFZqcmczWDZRM1ZKMkJXRHAyeC1JbGdnaVVfaW9TNkJJVWdHOEt6LTJaLWtFLV9JRnZZQWhzbEdRUWJTTC1mTjZJMU1SZFZ0ZmN1QzBjYmtUZ3U4QzgwSVNMb24yaURXbVFxTU1SZUNjNGJDOUNlSVRkQjRxSnFuaGthVjJpUjFHOWZfLW1Wa09hcEdMREUwRFRpZ2FIbmt5dmZuaHRsUk92Nl84ZXo5eG9BRzQ4NFplLXRZY3lJRFBucVZhT2ViWl9GZkQ2NlV3ODlJeklSQ3I5TU0?oc=5",
+      "date": "2026-09-24"
      },
      {
       "title": "Pediatric Spine Program Provides Comprehensive, Multidisciplinary Care - Johns Hopkins Medicine",
@@ -15897,7 +15898,7 @@
      {
       "title": "Pedri and Raphinha reflect on visiting sick kids for Christmas at charity gala - Yahoo Sports",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmhwVThtU3BERkI3WkhkbUQ5ZFd3R3ZiU3NLZjVaRTdsUmg0WUF5ZTBTU2lvOXZUeFhubW1tazBzV0Z6cHI1S1pwQnBjNE95Z3dwS3QwZnE5M2hvVU5fR0JzanRjN0lwaHlyUnI3YUhxU0Z5N2VBcTc1MXJnUWdvWndmU3JMX0VySW9UdXVINlVUUGQ0NnpfYw?oc=5",
-      "date": "2026-12-10"
+      "date": "2026-12-09"
      }
     ],
     "date": null,
@@ -16003,7 +16004,7 @@
     "kind": "center",
     "title": "AASDAP / Walk Again Project",
     "summary": "Long-running brain-machine-interface and rehabilitation project in chronic paraplegia and tetraplegia.",
-    "linkStatus": "ok",
+    "linkStatus": "unreachable",
     "recentNews": [],
     "date": null,
     "score": 0,
