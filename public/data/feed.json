@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T17:02:44.535Z",
- "date": "2026-12-24",
+ "generatedAt": "2026-12-25T17:04:35.007Z",
+ "date": "2026-12-25",
  "profile": {
   "displayName": "",
   "siteTitle": "SCI Research Desk",
@@ -19,7 +19,6 @@
   },
   "lines": [
    "No new open studies since yesterday.",
-   "5 new papers.",
    "3 new technology items."
   ],
   "closingSoon": [
@@ -44,7 +43,7 @@
    "newOpenTrials": 0,
    "ageBlocked": 45,
    "papers": 60,
-   "newPapers": 5,
+   "newPapers": 0,
    "news": 45,
    "newNews": 3,
    "centers": 12,
@@ -1837,99 +1836,6 @@
     "exploredNote": null
    },
    {
-    "id": "NCT07224256",
-    "kind": "trial",
-    "title": "VOICE: An Early Feasibility Study of a Precise Robotically Implanted Brain-Computer Interface for Communication Restoration",
-    "officialTitle": "VOICE: An Early Feasibility Study of a Precise Robotically Implanted Brain-Computer Interface for Communication Restoration",
-    "url": "https://clinicaltrials.gov/study/NCT07224256",
-    "summary": "The VOICE Study is an early feasibility study to evaluate the initial clinical safety and efficacy of the N1 and R1 Systems device design concept in providing an ability to communicate. The Neuralink N1 Implant is intended to provide the ability to communicate to individuals with severe and irreversible speech production impairment. It is indicated for adults with neurological conditions of the central speech pathways who have impaired upper limb function. The N1 Implant is a skull-mounted, wireless, rechargeable implant connected to electrode threads that are implanted in the brain by the R1 Robot, a robotic electrode thread inserter.",
-    "conditions": [
-     "Tetraplegia/Tetraparesis",
-     "Quadriplegia",
-     "Cervical Spinal Cord Injury",
-     "Amyotrophic Lateral Sclerosis",
-     "Quadriplegia/Tetraplegia",
-     "Tetraplegic; Paralysis",
-     "Stroke"
-    ],
-    "interventions": [
-     "DEVICE: N1 Implant",
-     "DEVICE: R1 Robot"
-    ],
-    "sponsor": "Neuralink Corp",
-    "status": "RECRUITING",
-    "phase": "NA",
-    "studyType": "INTERVENTIONAL",
-    "enrollment": 6,
-    "minAge": 22,
-    "maxAge": 75,
-    "stdAges": [
-     "ADULT",
-     "OLDER_ADULT"
-    ],
-    "sex": "ALL",
-    "date": "2026-11-10",
-    "startDate": "2025-10-03",
-    "completionDate": "2031-10",
-    "locations": [
-     {
-      "facility": "The University of Texas Southwestern Medical Center",
-      "city": "Dallas",
-      "state": "Texas",
-      "country": "United States",
-      "status": "RECRUITING"
-     }
-    ],
-    "countries": [
-     "United States"
-    ],
-    "contact": {
-     "name": "Neuralink Clinical Team",
-     "email": "voice-study@neuralink.com",
-     "phone": "+1 (650) 250-0520"
-    },
-    "eligibilityText": "Inclusion Criteria: Adults with diagnosis of ALS, PLS, stroke, or Spinal Cord Injury who have severe speech impairment and impaired upper limb function. * Life expectancy ≥ 12 months. * Ability to communicate in English * Presence of a stable caregiver Exclusion Criteria * Moderate to high risk for serious perioperative adverse events * Morbid obesity (Body Mass Index \\> 40) * History of poorly controlled seizures or epilepsy * History of poorly controlled diabetes * Requires magnetic resonance imaging (MRI) for any ongoing medical conditions * Acquired or hereditary immunosuppression * Psychiatric or psychological disorder * Brain MRI demonstrating hemorrhage, tumor, distorted or adverse anatomy. * Any condition which, in the opinion of the Investigator, would compromise your ability to safely participate in the study or undergo the implantation procedure",
-    "score": 56,
-    "tags": [
-     "Hand & arm function",
-     "Brain-computer interface",
-     "Activity-based rehab & exoskeleton",
-     "Cervical / tetraplegia",
-     "Watchlist: Neuralink",
-     "Age OK (cap 75)"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "hand",
-      "label": "Hand & arm function",
-      "matched": [
-       "upper limb"
-      ]
-     },
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain-computer interface"
-      ]
-     },
-     {
-      "key": "rehab",
-      "label": "Activity-based rehab & exoskeleton",
-      "matched": [
-       "robotic"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for hand & arm function and brain-computer interface, cervical-level.",
-    "firstSeen": "2026-07-28",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "NCT06515223",
     "kind": "trial",
     "title": "Improving Pelvic Rehabilitation Using Epidural Stimulation After Spinal Cord Injury",
@@ -2975,84 +2881,6 @@
     "exploredNote": null
    },
    {
-    "id": "NCT05681936",
-    "kind": "trial",
-    "title": "Functional and Structural Changes in the Central Nervous System Following Spinal Cord Injury",
-    "officialTitle": "Functional and Structural Changes in the Central Nervous System Following Spinal Cord Injury",
-    "url": "https://clinicaltrials.gov/study/NCT05681936",
-    "summary": "Building on recent improvements, state-of-the-art functional MRI will be applied as an advanced diagnostic tool for the lumbosacral cord in spinal cord injury (SCI) patients to characterize the remaining neuronal activity of the motor and sensory neurons. Alterations in the activity pattern will reveal the effect upon task-related spinal cord activity of the lower motor neurons and sensory neurons undergoing trauma-induced neurodegeneration, at a spatial specificity that has not been possible so far. Results of this study will be of crucial importance because SCI patients can only profit from regeneration-inducing therapies if spinal neuronal function is preserved below the level of lesion.",
-    "conditions": [
-     "Spinal Cord Injuries",
-     "Neurogenic Bladder Dysfunction",
-     "Degenerative Cervical Spinal Stenosis"
-    ],
-    "interventions": [],
-    "sponsor": "University of Zurich",
-    "status": "RECRUITING",
-    "phase": "",
-    "studyType": "OBSERVATIONAL",
-    "enrollment": 225,
-    "minAge": 18,
-    "maxAge": null,
-    "stdAges": [
-     "ADULT",
-     "OLDER_ADULT"
-    ],
-    "sex": "ALL",
-    "date": "2026-12-11",
-    "startDate": "2023-01-01",
-    "completionDate": "2030-04-30",
-    "locations": [
-     {
-      "facility": "Balgrist University Hospital",
-      "city": "Zurich",
-      "state": "",
-      "country": "Switzerland",
-      "status": "RECRUITING"
-     }
-    ],
-    "countries": [
-     "Switzerland"
-    ],
-    "contact": {
-     "name": "Gergely David, Dr.",
-     "email": "gergely.david@balgrist.ch",
-     "phone": "+41 44 510 72 13"
-    },
-    "eligibilityText": "Inclusion Criteria: * Age \\> 18 years * Informed consent * Willing to take part and follow requirements of the protocol Patients additionally need to fulfil the following study-specific inclusion criteria: Cross-sectional study: * Chronic traumatic SCI (\\> 12 months after injury) or * Diagnosed degenerative spondylotic myelopathy (DCM) Longitudinal study: * Acute traumatic SCI (\\ 35 * Individuals especially in need of protection (according to Research with Human Subjects published by the Swiss Academy of Medical Sciences)",
-    "score": 52,
-    "tags": [
-     "Regenerative / cell therapy",
-     "Autonomic / blood pressure / bladder / bowel",
-     "Cervical / tetraplegia",
-     "Chronic injury",
-     "Age OK (no upper limit)"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "regen",
-      "label": "Regenerative / cell therapy",
-      "matched": [
-       "regeneration"
-      ]
-     },
-     {
-      "key": "auto",
-      "label": "Autonomic / blood pressure / bladder / bowel",
-      "matched": [
-       "neurogenic bladder"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for regenerative / cell therapy and autonomic / blood pressure / bladder / bowel, cervical-level, chronic.",
-    "firstSeen": "2026-07-28",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "NCT07433959",
     "kind": "trial",
     "title": "Neuromodulation to Improve Grasping Function After SCI",
@@ -3382,6 +3210,99 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface and activity-based rehab & exoskeleton, cervical-level.",
     "firstSeen": "2026-12-16",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "NCT07224256",
+    "kind": "trial",
+    "title": "VOICE: An Early Feasibility Study of a Precise Robotically Implanted Brain-Computer Interface for Communication Restoration",
+    "officialTitle": "VOICE: An Early Feasibility Study of a Precise Robotically Implanted Brain-Computer Interface for Communication Restoration",
+    "url": "https://clinicaltrials.gov/study/NCT07224256",
+    "summary": "The VOICE Study is an early feasibility study to evaluate the initial clinical safety and efficacy of the N1 and R1 Systems device design concept in providing an ability to communicate. The Neuralink N1 Implant is intended to provide the ability to communicate to individuals with severe and irreversible speech production impairment. It is indicated for adults with neurological conditions of the central speech pathways who have impaired upper limb function. The N1 Implant is a skull-mounted, wireless, rechargeable implant connected to electrode threads that are implanted in the brain by the R1 Robot, a robotic electrode thread inserter.",
+    "conditions": [
+     "Tetraplegia/Tetraparesis",
+     "Quadriplegia",
+     "Cervical Spinal Cord Injury",
+     "Amyotrophic Lateral Sclerosis",
+     "Quadriplegia/Tetraplegia",
+     "Tetraplegic; Paralysis",
+     "Stroke"
+    ],
+    "interventions": [
+     "DEVICE: N1 Implant",
+     "DEVICE: R1 Robot"
+    ],
+    "sponsor": "Neuralink Corp",
+    "status": "RECRUITING",
+    "phase": "NA",
+    "studyType": "INTERVENTIONAL",
+    "enrollment": 6,
+    "minAge": 22,
+    "maxAge": 75,
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "sex": "ALL",
+    "date": "2026-11-10",
+    "startDate": "2025-10-03",
+    "completionDate": "2031-10",
+    "locations": [
+     {
+      "facility": "The University of Texas Southwestern Medical Center",
+      "city": "Dallas",
+      "state": "Texas",
+      "country": "United States",
+      "status": "RECRUITING"
+     }
+    ],
+    "countries": [
+     "United States"
+    ],
+    "contact": {
+     "name": "Neuralink Clinical Team",
+     "email": "voice-study@neuralink.com",
+     "phone": "+1 (650) 250-0520"
+    },
+    "eligibilityText": "Inclusion Criteria: Adults with diagnosis of ALS, PLS, stroke, or Spinal Cord Injury who have severe speech impairment and impaired upper limb function. * Life expectancy ≥ 12 months. * Ability to communicate in English * Presence of a stable caregiver Exclusion Criteria * Moderate to high risk for serious perioperative adverse events * Morbid obesity (Body Mass Index \\> 40) * History of poorly controlled seizures or epilepsy * History of poorly controlled diabetes * Requires magnetic resonance imaging (MRI) for any ongoing medical conditions * Acquired or hereditary immunosuppression * Psychiatric or psychological disorder * Brain MRI demonstrating hemorrhage, tumor, distorted or adverse anatomy. * Any condition which, in the opinion of the Investigator, would compromise your ability to safely participate in the study or undergo the implantation procedure",
+    "score": 52,
+    "tags": [
+     "Hand & arm function",
+     "Brain-computer interface",
+     "Activity-based rehab & exoskeleton",
+     "Cervical / tetraplegia",
+     "Watchlist: Neuralink",
+     "Age OK (cap 75)"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "hand",
+      "label": "Hand & arm function",
+      "matched": [
+       "upper limb"
+      ]
+     },
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain-computer interface"
+      ]
+     },
+     {
+      "key": "rehab",
+      "label": "Activity-based rehab & exoskeleton",
+      "matched": [
+       "robotic"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for hand & arm function and brain-computer interface, cervical-level.",
+    "firstSeen": "2026-07-28",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -4554,6 +4475,84 @@
     ],
     "eligible": true,
     "why": "Surfaced for hand & arm function, cervical-level, chronic.",
+    "firstSeen": "2026-07-28",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "NCT05681936",
+    "kind": "trial",
+    "title": "Functional and Structural Changes in the Central Nervous System Following Spinal Cord Injury",
+    "officialTitle": "Functional and Structural Changes in the Central Nervous System Following Spinal Cord Injury",
+    "url": "https://clinicaltrials.gov/study/NCT05681936",
+    "summary": "Building on recent improvements, state-of-the-art functional MRI will be applied as an advanced diagnostic tool for the lumbosacral cord in spinal cord injury (SCI) patients to characterize the remaining neuronal activity of the motor and sensory neurons. Alterations in the activity pattern will reveal the effect upon task-related spinal cord activity of the lower motor neurons and sensory neurons undergoing trauma-induced neurodegeneration, at a spatial specificity that has not been possible so far. Results of this study will be of crucial importance because SCI patients can only profit from regeneration-inducing therapies if spinal neuronal function is preserved below the level of lesion.",
+    "conditions": [
+     "Spinal Cord Injuries",
+     "Neurogenic Bladder Dysfunction",
+     "Degenerative Cervical Spinal Stenosis"
+    ],
+    "interventions": [],
+    "sponsor": "University of Zurich",
+    "status": "RECRUITING",
+    "phase": "",
+    "studyType": "OBSERVATIONAL",
+    "enrollment": 225,
+    "minAge": 18,
+    "maxAge": null,
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "sex": "ALL",
+    "date": "2026-12-11",
+    "startDate": "2023-01-01",
+    "completionDate": "2030-04-30",
+    "locations": [
+     {
+      "facility": "Balgrist University Hospital",
+      "city": "Zurich",
+      "state": "",
+      "country": "Switzerland",
+      "status": "RECRUITING"
+     }
+    ],
+    "countries": [
+     "Switzerland"
+    ],
+    "contact": {
+     "name": "Gergely David, Dr.",
+     "email": "gergely.david@balgrist.ch",
+     "phone": "+41 44 510 72 13"
+    },
+    "eligibilityText": "Inclusion Criteria: * Age \\> 18 years * Informed consent * Willing to take part and follow requirements of the protocol Patients additionally need to fulfil the following study-specific inclusion criteria: Cross-sectional study: * Chronic traumatic SCI (\\> 12 months after injury) or * Diagnosed degenerative spondylotic myelopathy (DCM) Longitudinal study: * Acute traumatic SCI (\\ 35 * Individuals especially in need of protection (according to Research with Human Subjects published by the Swiss Academy of Medical Sciences)",
+    "score": 48,
+    "tags": [
+     "Regenerative / cell therapy",
+     "Autonomic / blood pressure / bladder / bowel",
+     "Cervical / tetraplegia",
+     "Chronic injury",
+     "Age OK (no upper limit)"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "regen",
+      "label": "Regenerative / cell therapy",
+      "matched": [
+       "regeneration"
+      ]
+     },
+     {
+      "key": "auto",
+      "label": "Autonomic / blood pressure / bladder / bowel",
+      "matched": [
+       "neurogenic bladder"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for regenerative / cell therapy and autonomic / blood pressure / bladder / bowel, cervical-level, chronic.",
     "firstSeen": "2026-07-28",
     "isNew": false,
     "explored": false,
@@ -5859,94 +5858,6 @@
     "eligible": true,
     "why": "Surfaced for activity-based rehab & exoskeleton, cervical-level, chronic.",
     "firstSeen": "2026-07-28",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "NCT07929558",
-    "kind": "trial",
-    "title": "Abdominal Neuromuscular Electrical Stimulation to Treat Neurogenic Bowel Dysfunction in Chronic SCI",
-    "officialTitle": "ESBo-SCI: Abdominal Neuromuscular Electrical Stimulation to Treat Neurogenic Bowel Dysfunction in Chronic SCI",
-    "url": "https://clinicaltrials.gov/study/NCT07929558",
-    "summary": "Difficulty with bowel movements is one of the most serious side effects of spinal cord injury and one that most severely restricts everyday life. Many people affected take 30 to 60 minutes, or considerably longer, to pass stools. This is accompanied by a significantly slowed bowel transit, which often leads to a feeling of fullness, flatulence and chronic pain. The study investigates a method suitable for everyday use to support bowel function: electrical stimulation of the abdominal muscles. This involves applying adhesive electrodes to the abdomen and controlling them via a small device. The treatment is carried out independently at home - 30 minutes before each planned bowel movement. Two stimulation settings are being compared: i) Motor stimulation: The current strength causes a noticeable contraction of the abdominal muscles. ii) Sensory stimulation: The intensity is lower and is…",
-    "conditions": [
-     "Spinal Cord Injuries (Complete and Incomplete)"
-    ],
-    "interventions": [
-     "OTHER: Sensory NMES Modality",
-     "OTHER: Motor NMES Modality"
-    ],
-    "sponsor": "Swiss Paraplegic Research, Nottwil",
-    "status": "NOT_YET_RECRUITING",
-    "phase": "NA",
-    "studyType": "INTERVENTIONAL",
-    "enrollment": 41,
-    "minAge": 18,
-    "maxAge": null,
-    "stdAges": [
-     "ADULT",
-     "OLDER_ADULT"
-    ],
-    "sex": "ALL",
-    "date": "2026-11-10",
-    "startDate": "2027-01-01",
-    "completionDate": "2030-12-31",
-    "locations": [
-     {
-      "facility": "University of Alberta",
-      "city": "Edmonton",
-      "state": "Alberta",
-      "country": "Canada",
-      "status": ""
-     },
-     {
-      "facility": "Sunnaas Rehabilitation Hospital",
-      "city": "Oslo",
-      "state": "Oslo",
-      "country": "Norway",
-      "status": ""
-     },
-     {
-      "facility": "Swiss Paraplegic Center Nottwil",
-      "city": "Nottwil",
-      "state": "Canton of Lucerne",
-      "country": "Switzerland",
-      "status": ""
-     }
-    ],
-    "countries": [
-     "Canada",
-     "Norway",
-     "Switzerland"
-    ],
-    "contact": {
-     "name": "Ines Bersch, PhD",
-     "email": "ines.bersch@paraplegie.ch",
-     "phone": "+41 41 939 4206"
-    },
-    "eligibilityText": "Inclusion Criteria: * Traumatic or non-traumatic spinal cord injury. * Neurological level of injury C1 to L5. * American Spinal Injury Association (ASIA) Impairment Scale (AIS) grade A, B, C, or D. * Chronicity ≥1 year post-injury. * Age ≥18 years. * Documented defecation time \\>30 minutes per routine with an expressed desire to reduce time spent on bowel care. * Established and stable conservative bowel management protocol. * Signed informed consent Exclusion Criteria: * Active chronic inflammatory bowel disease (e.g., Crohn's disease, ulcerative colitis). * Concurrent regular opioid therapy. * Active malignant disease in the abdominal or pelvic region. * Patients currently undergoing primary acute rehabilitation. * Presence of an implanted sacral anterior root stimulator (Brindley stimulator). * Prior surgical diversion of the gastrointestinal tract (e.g., colostomy, ileostomy). * Pregnancy (confirmed via urine pregnancy test in females of childbearing potential aged 18-49 years). * Open skin lesions or active dermatological defects at designated electrode placement sites. * Exacerbation of severe autonomic dysreflexia provoked during electrical stimulation testing. * Inability to comply with study protocols or operate the device due to substantial cognitive deficits or language barriers.",
-    "score": 43,
-    "tags": [
-     "Autonomic / blood pressure / bladder / bowel",
-     "Cervical / tetraplegia",
-     "Chronic injury",
-     "Age OK (no upper limit)"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "auto",
-      "label": "Autonomic / blood pressure / bladder / bowel",
-      "matched": [
-       "bowel function",
-       "neurogenic bowel"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for autonomic / blood pressure / bladder / bowel, cervical-level, chronic.",
-    "firstSeen": "2026-11-10",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -7703,6 +7614,79 @@
     ],
     "eligible": true,
     "why": "Surfaced for hand & arm function, cervical-level.",
+    "firstSeen": "2026-07-28",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "NCT07204184",
+    "kind": "trial",
+    "title": "Multisite Transspinal Stimulation for Augmenting Recovery in Spinal Cord Injury",
+    "officialTitle": "Cervical and Lumbosacral Transspinal Stimulation to Reconnect the Injured Human Spinal Cord",
+    "url": "https://clinicaltrials.gov/study/NCT07204184",
+    "summary": "A well-established rehabilitation strategy for improvements of standing and walking ability in persons with spinal cord injury (SCI) is step training on a motorized treadmill with body weight support. A promising intervention is stimulation of the spinal cord through the skin (transspinal). No single intervention is likely to significantly improve long-term function after SCI on its own. Rather, combinatorial treatments that work synergistically and can be used at different clinical settings is the answer to target recovery in people with SCI. The objective of this clinical trial is to develop a non-invasive combinatorial intervention that can be used worldwide in different clinical settings. The investigators will use cervical and lumbosacral transspinal stimulation to augment the benefits of locomotor training and affect vital body functions after SCI. The investigators will deliver…",
+    "conditions": [
+     "Spinal Cord Injuries (Complete and Incomplete)"
+    ],
+    "interventions": [
+     "DEVICE: Multisite transspinal stimulation at rest",
+     "DEVICE: Multisite transspinal stimulation during robotic gait training"
+    ],
+    "sponsor": "Maria Knikou, PT, MBA, PhD",
+    "status": "RECRUITING",
+    "phase": "NA",
+    "studyType": "INTERVENTIONAL",
+    "enrollment": 36,
+    "minAge": 18,
+    "maxAge": 70,
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "sex": "ALL",
+    "date": "2026-03-18",
+    "startDate": "2026-02-19",
+    "completionDate": "2028-06-30",
+    "locations": [
+     {
+      "facility": "College of Staten Island (Building 5N-218)",
+      "city": "Staten Island",
+      "state": "New York",
+      "country": "United States",
+      "status": "RECRUITING"
+     }
+    ],
+    "countries": [
+     "United States"
+    ],
+    "contact": {
+     "name": "MARIA KNIKOU, PT, MBA, PhD",
+     "email": "maria.knikou@csi.cuny.edu",
+     "phone": "+1-718-982-3316"
+    },
+    "eligibilityText": "Inclusion Criteria: * Willingness to comply with all study procedures and availability for the duration of the study. * Ability to understand the consent form and sign the consent form. * In good general health as evidenced by medical history. * Diagnosed with incomplete SCI (AIS B, C, D). * Bone mineral density of the hip (proximal femur) T-score \\<3.5 SD from age- and gender-matched normative data. * Lesion above thoracic (T) 10 to ensure absent lower motoneuron lesion. * The presence of soleus and FCR H-reflexes. * Absent permanent ankle joint contractures prevent passive or active ankle movement because corticospinal and spinal excitability is based on the ankle angle. The ankle straps of the Lokomat also require flexible ankle joints. * A diagnosis of first time SCI due to trauma, vascular, or orthopedic pathology. * Time after SCI of more than 6 months. * Stable medical condition without cardiopulmonary disease or cognitive impairment. Exclusion Criteria: * Supraspinal lesions. * Neuropathies of the peripheral nervous system. * Significant degenerative neurological disorders of the spine or spinal cord. * Diagnosed with AIS A. * Presence of pressure sores. * Advanced urinary tract infection. * Neoplastic or vascular disorders of the spine or spinal cord. * Participation in an ongoing research study or new rehabilitation program. * Pregnant women or women who suspect they may be or may become pregnant will be excluded from participation because the risks of thoracolumbar stimulation to the fetus are unknown. * People with cochlear implants, pacemakers, implanted infusion device, and/or implanted stimulators of any type and purpose will be excluded to avoid their malfunction due to stimulation.",
+    "score": 40,
+    "tags": [
+     "Activity-based rehab & exoskeleton",
+     "Cervical / tetraplegia",
+     "AIS C/D in scope",
+     "Age OK (cap 70)"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "rehab",
+      "label": "Activity-based rehab & exoskeleton",
+      "matched": [
+       "locomotor training",
+       "robotic",
+       "gait training"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for activity-based rehab & exoskeleton, cervical-level.",
     "firstSeen": "2026-07-28",
     "isNew": false,
     "explored": false,
@@ -11700,57 +11684,6 @@
     "exploredNote": null
    },
    {
-    "id": "PMID42921395",
-    "kind": "paper",
-    "title": "Effect of epidural spinal cord stimulation combined with personalized neurorehabilitation in chronic motor-complete spinal cord injury: study protocol for the phase II single-arm feasibility RESTORES (RESToration Of Rehabilitative function with Epidural spinal Stimulation) trial.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42921395/",
-    "doi": "10.3389/fneur.2026.1967078",
-    "journal": "Frontiers in neurology",
-    "authors": [
-     "Wan KR",
-     "Ng ZYV",
-     "Wee SK",
-     "Misbaah F"
-    ],
-    "authorLine": "Wan KR, Ng ZYV, Wee SK et al.",
-    "pubType": "Journal Article, Clinical Trial Protocol",
-    "date": "2026-10-09",
-    "summary": "Chronic motor-complete spinal cord injury (SCI) results in profound neurological disability with minimal prospects for functional recovery using conventional rehabilitation strategies. Emerging evidence suggests that epidural spinal cord stimulation (eSCS) can activate dormant spinal locomotor networks and restore volitional and autonomic functions when combined with intensive activity-based training. However, systematic evaluation of multimodal neuromodulation approaches integrating advanced rehabilitation and computational neurophysiology remains limited. The RESTORES trial (RESToration Of Rehabilitative function with Epidural spinal Stimulation) is a prospective, single-arm Phase II feasibility study enrolling 15 adults with chronic (&#x2265;1&#x202f;year) motor-complete SCI (American Spinal Injury Association Impairment scale (AIS) A or B) between C5 and T12. Participants will…",
-    "score": 48,
-    "tags": [
-     "Spinal cord stimulation",
-     "Activity-based rehab & exoskeleton",
-     "Cervical / tetraplegia",
-     "C4–C5 named",
-     "Chronic injury"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "spinal cord stimulation",
-       "neuromodulation",
-       "scs"
-      ]
-     },
-     {
-      "key": "rehab",
-      "label": "Activity-based rehab & exoskeleton",
-      "matched": [
-       "activity-based"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation and activity-based rehab & exoskeleton, cervical-level, chronic.",
-    "firstSeen": "2026-10-25",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "PMID43191809",
     "kind": "paper",
     "title": "\"ALPHABET\" Procedure for Digital Flexion, Extension, and Intrinsic Function Reconstruction in a Total Brachial Plexus Injury with Shoulder and Elbow Recovery: A Case Report.",
@@ -11844,55 +11777,6 @@
     "eligible": true,
     "why": "Surfaced for hand & arm function and spinal cord stimulation, cervical-level.",
     "firstSeen": "2026-11-01",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "PMID42926584",
-    "kind": "paper",
-    "title": "Human single-neuron correlates of somatosensation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42926584/",
-    "doi": "10.64898/2026.10.07.757446",
-    "journal": "bioRxiv : the preprint server for biology",
-    "authors": [
-     "Liu B",
-     "Bjanes D",
-     "She L",
-     "Pejsa K"
-    ],
-    "authorLine": "Liu B, Bjanes D, She L et al.",
-    "pubType": "Journal Article, Preprint",
-    "date": "2026-11-02",
-    "summary": "Understanding the neural correlates of consciousness poses a central challenge in neuroscience, with longstanding debate over which cortical areas underlie subjective sensory perception. In the tactile domain, posterior parietal cortex (PPC) and primary somatosensory cortex (S1) are candidate cortical substrates for neural correlates of consciousness due to their crucial roles in somatosensory processing. Yet whether and how these regions contribute to conscious tactile perception remains unclear. Here, to address this issue, we leveraged chronic intracortical recordings to simultaneously monitor large ensembles of single neurons in grasp related cortical areas from three participants with tetraplegia while natural vibrotactile stimuli were delivered to a sensate region of the upper limb. We demonstrate that an orchestration of neural activity emerged across the grasp-related…",
-    "score": 40,
-    "tags": [
-     "Hand & arm function",
-     "Brain-computer interface",
-     "Cervical / tetraplegia",
-     "Chronic injury"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "hand",
-      "label": "Hand & arm function",
-      "matched": [
-       "upper limb",
-       "grasp"
-      ]
-     },
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "intracortical"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for hand & arm function and brain-computer interface, cervical-level, chronic.",
-    "firstSeen": "2026-10-25",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -11998,56 +11882,6 @@
     "eligible": true,
     "why": "Surfaced for hand & arm function and brain-computer interface, cervical-level.",
     "firstSeen": "2026-12-24",
-    "isNew": true,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "PMID42925109",
-    "kind": "paper",
-    "title": "Combined neuromodulation techniques via a central-peripheral-central strategy facilitate functional recovery from AIS A to AIS C in a patient with complete spinal cord injury: A case report.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42925109/",
-    "doi": "10.1080/10790268.2026.2728732",
-    "journal": "The journal of spinal cord medicine",
-    "authors": [
-     "Jiang X",
-     "Zhang L",
-     "Li S",
-     "Sun C"
-    ],
-    "authorLine": "Jiang X, Zhang L, Li S et al.",
-    "pubType": "Journal Article",
-    "date": "2026-10-23",
-    "summary": "Complete spinal cord injury (SCI) has traditionally been considered irreversible. However, accumulating evidence suggests that subclinical neural pathways may persist. Multimodal combined neuromodulation targeting brain-spinal-peripheral circuits holds promise to unlock latent neural plasticity, but clinical evidence for its application in patients with clinically complete SCI remains limited. A 53-year-old male with chronic complete T9 SCI (AIS A) received a sequential multimodal neuromodulation protocol consisting of spinal cord electrical stimulation (SCS), brain-computer interface (BCI) training, primary motor cortex intermittent theta-burst stimulation (iTBS), and peripheral magnetic stimulation (pMS) of the bilateral iliopsoas muscles, alongside 12 months of conventional rehabilitation. After one year of intervention, his neurological status improved from AIS A to AIS C (T 9 to T…",
-    "score": 38,
-    "tags": [
-     "Spinal cord stimulation",
-     "Brain-computer interface",
-     "AIS C/D in scope",
-     "Chronic injury"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "neuromodulation",
-       "scs"
-      ]
-     },
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain-computer interface",
-       "bci"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation and brain-computer interface, chronic.",
-    "firstSeen": "2026-10-25",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -12217,7 +12051,7 @@
     "eligible": true,
     "why": "Surfaced for spinal cord stimulation and activity-based rehab & exoskeleton, cervical-level.",
     "firstSeen": "2026-12-24",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -12512,7 +12346,7 @@
     "eligible": true,
     "why": "Surfaced for hand & arm function and spinal cord stimulation.",
     "firstSeen": "2026-12-24",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -12676,62 +12510,6 @@
     "eligible": true,
     "why": "Surfaced for spinal cord stimulation and regenerative / cell therapy.",
     "firstSeen": "2026-12-06",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "PMID42927573",
-    "kind": "paper",
-    "title": "Molecular Mechanisms of Immunomodulation by Neural Stem Cells in Spinal Cord Injury: From Macrophage Polarization to Therapeutic Plasticity.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42927573/",
-    "doi": "10.1007/s11033-026-13070-5",
-    "journal": "Molecular biology reports",
-    "authors": [
-     "Gholami AA",
-     "Babaloo H",
-     "Rahmatov K",
-     "Ward A"
-    ],
-    "authorLine": "Gholami AA, Babaloo H, Rahmatov K et al.",
-    "pubType": "Journal Article, Review",
-    "date": "2026-10-25",
-    "summary": "Spinal cord injury (SCI) triggers a chronic neuroinflammatory cascade driven by persistent M1 macrophage polarization, creating a hostile microenvironment that inhibits axonal regeneration and perpetuates secondary tissue damage. Neural stem cells (NSCs) offer a promising therapeutic strategy through immunomodulation, reshaping the inflammatory landscape rather than merely replacing lost neurons. This review synthesizes evidence on the molecular mechanisms by which NSCs reprogram the immune response. NSCs suppress TLR4/NF-&#x3ba;B signaling to shift macrophages from a neurotoxic M1 phenotype toward a pro-regenerative M2 phenotype, engage in reciprocal dialogue with T cells and microglia to create a neurogenic niche, secrete neurotrophic factors that upregulate KCC2 and restore GABAergic inhibition, and modulate purinergic signaling to attenuate neuropathic pain. However, the evidence…",
-    "score": 31,
-    "tags": [
-     "Spinal cord stimulation",
-     "Regenerative / cell therapy",
-     "Neuropathic pain & spasticity",
-     "Chronic injury"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "scs"
-      ]
-     },
-     {
-      "key": "regen",
-      "label": "Regenerative / cell therapy",
-      "matched": [
-       "stem cell",
-       "regeneration"
-      ]
-     },
-     {
-      "key": "pain",
-      "label": "Neuropathic pain & spasticity",
-      "matched": [
-       "neuropathic pain"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation and regenerative / cell therapy, chronic.",
-    "firstSeen": "2026-10-26",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -13167,7 +12945,7 @@
     "eligible": true,
     "why": "Surfaced for breathing & diaphragm, cervical-level.",
     "firstSeen": "2026-12-24",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -13547,7 +13325,7 @@
     "eligible": true,
     "why": "Surfaced for hand & arm function and spinal cord stimulation.",
     "firstSeen": "2026-12-24",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -14064,36 +13842,6 @@
     "exploredNote": null
    },
    {
-    "id": "PMID43172363",
-    "kind": "paper",
-    "title": "Spinal cord motion predicts postoperative recovery in degenerative cervical myelopathy.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43172363/",
-    "doi": "10.1016/j.spinee.2026.12.001",
-    "journal": "The spine journal : official journal of the North American Spine Society",
-    "authors": [
-     "Pfyffer D",
-     "Pfender N",
-     "Zipser CM",
-     "Rosner J"
-    ],
-    "authorLine": "Pfyffer D, Pfender N, Zipser CM et al.",
-    "pubType": "Journal Article",
-    "date": "2026-12-11",
-    "summary": "Identifying degenerative cervical myelopathy (DCM) patients who may best respond to surgical decompression is crucial for refining treatment strategies. New diagnostic tools are urgently needed. Spinal cord motion is increased in DCM and assumed to be part of the pathophysiology, while it contributes to dynamic mechanical strains onto the spinal cord. However, its clinical value, particularly to predict postoperative recovery remains open. To determine the predictive value of preoperative spinal cord motion measurements for postoperative recovery in DCM. Prospective longitudinal cohort study. Forty DCM patients underwent MRI, neurological examination, and neurophysiological assessments (N=24) before and 6 months after decompressive surgery. Postoperative clinical recovery (i.e., mJOA score; sensory and motor assessments; QuickDASH score) and neurophysiological readouts of spinothalamic…",
-    "score": 20,
-    "tags": [
-     "Cervical / tetraplegia"
-    ],
-    "flags": [],
-    "matchedPriorities": [],
-    "eligible": true,
-    "why": "Surfaced for cervical-level.",
-    "firstSeen": "2026-12-13",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "PMID43076628",
     "kind": "paper",
     "title": "Treatment of the Ambulatory Child With Cerebral Palsy: Identifying, Understanding, and Managing Lower Extremity Deformities.",
@@ -14246,6 +13994,222 @@
     "isNew": false,
     "explored": false,
     "exploredNote": null
+   },
+   {
+    "id": "PMID43229918",
+    "kind": "paper",
+    "title": "Real-World Complications Associated with Diaphragm Pacing Systems: A 10-Year Analysis of the FDA MAUDE Database.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229918/",
+    "doi": "10.46292/sci26-00036",
+    "journal": "Topics in spinal cord injury rehabilitation",
+    "authors": [
+     "George R",
+     "Fang CJ",
+     "Zheng M",
+     "Cachila P"
+    ],
+    "authorLine": "George R, Fang CJ, Zheng M et al.",
+    "pubType": "Journal Article",
+    "date": "2026-01-01",
+    "summary": "Diaphragm pacing systems (DPS) provide an alternative to mechanical ventilation for patients with high cervical spinal cord injuries (SCI) and central sleep apnea (CSA). Despite their efficacy, long-term reliability and maintenance challenges persist. Characterizing real-world failures is essential for nursing staff managing these high-risk patients. To characterize the frequency and type of adverse events associated with DPS reported to the FDA, focusing on complications relevant to bedside nursing and patient safety. A retrospective review of the FDA Manufacturer and User Facility Device Experience (MAUDE) database was conducted for the period from January 2016 to January 2026. Queries included terms such as \"NeuRx,\" \"Avery biomedical,\" and \"remed&#x113; System.\" Reports were categorized into 3 domains: (1) mechanical/device failures, (2) clinical complications, and (3) human…",
+    "score": 20,
+    "tags": [
+     "Breathing & diaphragm",
+     "Cervical / tetraplegia"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "resp",
+      "label": "Breathing & diaphragm",
+      "matched": [
+       "diaphragm pacing"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for breathing & diaphragm, cervical-level.",
+    "firstSeen": "2026-12-23",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "PMID42941364",
+    "kind": "paper",
+    "title": "Comparing Nerve Transfer Versus Tendon Transfer and Conservative Management for Restoring Finger Extension Following Tetraplegia: A Cost-Effectiveness Analysis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42941364/",
+    "doi": "10.3390/jcm15207849",
+    "journal": "Journal of clinical medicine",
+    "authors": [
+     "Arunachalam Sakthiyendran N",
+     "Cushman CJ",
+     "Hernandez EJ",
+     "Mackay BJ"
+    ],
+    "authorLine": "Arunachalam Sakthiyendran N, Cushman CJ, Hernandez EJ, Mackay BJ",
+    "pubType": "Journal Article",
+    "date": "2026-10-12",
+    "summary": "Background/Objectives: Cervical spinal cord injury (SCI) frequently causes tetraplegia and severe upper-limb dysfunction with substantial societal cost. Restoring finger extension is a priority, since even modest gains improve independence. Tendon transfer and supinator-to-posterior interosseous nerve transfer (SUP-PIN) both restore hand function, but their relative economic value is unclear. We assessed the lifetime cost-effectiveness of SUP-PIN versus tendon transfer and conservative management for finger extension in patients with mid-cervical SCIs who are candidates for both reconstructive strategies. Methods: A decision-analytic model combining a decision-tree front end with a lifetime Markov state-transition structure (one-year cycles, 3% annual discounting, half-cycle correction) compared SUP-PIN, tendon transfer, and conservative (nonoperative) care over a lifetime horizon,…",
+    "score": 19,
+    "tags": [
+     "Hand & arm function",
+     "Cervical / tetraplegia"
+    ],
+    "flags": [
+     {
+      "level": "info",
+      "text": "Off-target topic: cost-effectiveness."
+     }
+    ],
+    "matchedPriorities": [
+     {
+      "key": "hand",
+      "label": "Hand & arm function",
+      "matched": [
+       "hand function",
+       "nerve transfer",
+       "tendon transfer"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for hand & arm function, cervical-level.",
+    "firstSeen": "2026-10-27",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "PMID42986543",
+    "kind": "paper",
+    "title": "The Innovative Therapeutic Strategies of Mesenchymal Stem Cells in the Neuroinflammation Caused by Spinal Cord Injury.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42986543/",
+    "doi": "10.1007/s12035-026-06293-x",
+    "journal": "Molecular neurobiology",
+    "authors": [
+     "Wang C",
+     "Li Y",
+     "Du K",
+     "Yang L"
+    ],
+    "authorLine": "Wang C, Li Y, Du K et al.",
+    "pubType": "Journal Article, Review",
+    "date": "2026-11-05",
+    "summary": "Spinal cord injury (SCI) is a kind of central nervous system injury disease. It frequently causes partial or total loss of sensory, motor, and sphincter functions below the injury level. The neuroinflammation refers to a series of inflammatory responses triggered by tissue tearing, hemorrhage, and edema within spinal cord. A neuroinflammatory cascade is one of the key pathological processes following SCI, involving the activation of multiple cell populations and release of various inflammatory mediators. The neuroinflammatory exacerbates spinal cord injury and neurological dysfunction. Owing to abundant source, low immunogenicity, and potent anti-inflammatory and immunomodulatory capacities, mesenchymal stem cells (MSCs) have demonstrated considerable therapeutic potential in SCI. This review summarizes the innovative therapeutic strategies of MSCs in neuroinflammation caused by SCI,…",
+    "score": 19,
+    "tags": [
+     "Spinal cord stimulation",
+     "Regenerative / cell therapy"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "scs"
+      ]
+     },
+     {
+      "key": "regen",
+      "label": "Regenerative / cell therapy",
+      "matched": [
+       "stem cell",
+       "mesenchymal"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation and regenerative / cell therapy.",
+    "firstSeen": "2026-11-06",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "PMID42977714",
+    "kind": "paper",
+    "title": "Conventional transcutaneous spinal stimulation waveforms recruit sensory pathways more effectively than burst-modulated high-frequency waveforms.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42977714/",
+    "doi": "10.1152/japplphysiol.90326.2026",
+    "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+    "authors": [
+     "Provencher J",
+     "Finn HT",
+     "Taylor JL",
+     "Gandevia SC"
+    ],
+    "authorLine": "Provencher J, Finn HT, Taylor JL et al.",
+    "pubType": "Journal Article",
+    "date": "2027-01-01",
+    "summary": "Transcutaneous spinal stimulation (TSS) can improve motor function in people with paresis, although outcomes remain inconsistent across studies. Different stimulation parameters may influence the effectiveness and sensory fiber selectivity of TSS. Here, we systematically compared the ability of 10 TSS waveforms applied over the T11-L1 vertebral levels to evoke a soleus muscle response in people with intact neurological function ( n = 12). Burst-modulated high-frequency waveforms (2 kHz, 5 kHz, and 10 kHz) were compared with a conventional square waveform of the same total cathodal phase duration (400 &#x3bc;s); a longer conventional waveform (1,000 &#x3bc;s) was also tested. All waveforms were delivered in biphasic and monophasic pulse types. Relative to the conventional 400-&#x3bc;s waveform, response threshold intensities were lower with the 1,000-&#x3bc;s waveform (-28 to -27%) and…",
+    "score": 18,
+    "tags": [
+     "Spinal cord stimulation"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "transcutaneous spinal"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation.",
+    "firstSeen": "2026-11-04",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "PMID43184263",
+    "kind": "paper",
+    "title": "Association Between Epidural Stimulation Lead Migration and Changes in Activation Thresholds of Lumbosacral Sensorimotor Circuitry in Individuals With Spinal Cord Injury.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184263/",
+    "doi": "10.1016/j.neurom.2026.11.002",
+    "journal": "Neuromodulation : journal of the International Neuromodulation Society",
+    "authors": [
+     "Fernandez KA",
+     "Thoreson AR",
+     "Linde MB",
+     "Asp AJ"
+    ],
+    "authorLine": "Fernandez KA, Thoreson AR, Linde MB et al.",
+    "pubType": "Journal Article",
+    "date": "2026-11-19",
+    "summary": "Percutaneous leads are known to migrate from their initial implant location during trial stimulation in individuals with neuropathic pain. However, lead migration has not been characterized in individuals with spinal cord injury (SCI) who receive spinal stimulation to improve motor dysfunction. Furthermore, the impact of lead migration on motor activation threshold is unknown. Therefore, we separately tested the hypothesis that electrodes would migrate caudally and medially over time and that motor activation thresholds would increase from postsurgery to the end of the study (EOS). Twenty unique participants, over 22 implantation events, with traumatic SCI underwent biplanar fluoroscopy and computed tomography imaging to capture percutaneous lead location and to determine migration over approximately two weeks or four weeks, depending on the clinical trial. MATLAB code was developed and…",
+    "score": 18,
+    "tags": [
+     "Spinal cord stimulation",
+     "Neuropathic pain & spasticity"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "epidural stimulation"
+      ]
+     },
+     {
+      "key": "pain",
+      "label": "Neuropathic pain & spasticity",
+      "matched": [
+       "neuropathic pain"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation and neuropathic pain & spasticity.",
+    "firstSeen": "2026-12-15",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
    }
   ],
   "news": [
@@ -14352,14 +14316,37 @@
     "exploredNote": null
    },
    {
-    "id": "news-ygmqo9",
+    "id": "news-db7ou6",
     "kind": "news",
-    "title": "Neuralink Files Pivotal BCI Trial for 20 Paralysis Patients",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWWxkU0xKbWdEcWNvLU1HWkswNklHeVdlUERqV3p0ZE5wRHdiOWF3M0x4ZUFKSUo4ZG1kTHRHTlRNRmdWVDZKR3g5V0F2OW9xZ3RlaEtrQmZXd1JBcVpMeFJfcmQ0aHFvRWtrS0s3bjl5RzVrS3h2RS1ab2VwRk1BcXl0ajJGbzM0bHJPNXFGbS0yaTB1Vk9Za29B?oc=5",
-    "outlet": "BASENOR",
+    "title": "YouTube 'suspended' quadriplegic and non-verbal Neuralink patient over his AI voice",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSTFmTk1LTHVsWmktTTJqM1NVRVFqd0xRcEY0NEczUXBJX2RxWVRXbE9xWXRlckQ0N0x4ZjlWNkhvMWxheXprZ2RLQVhqOTFWMHJ2X1Q3dTZHYlRJWldRS3MyZnNVRVJMalBfaTZGcENUamlJR25VU3lTU2NiWTZudHE2dzNQbFpzZk9JVQ?oc=5",
+    "outlet": "AOL.ca",
     "topic": "Technology",
-    "summary": "Neuralink Files Pivotal BCI Trial for 20 Paralysis Patients BASENOR",
-    "date": "2026-12-14",
+    "summary": "YouTube 'suspended' quadriplegic and non-verbal Neuralink patient over his AI voice AOL.ca",
+    "date": "2026-12-05",
+    "score": 22,
+    "tags": [
+     "Cervical / tetraplegia",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [],
+    "eligible": true,
+    "why": "Surfaced for cervical-level.",
+    "firstSeen": "2026-12-05",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-y3zvv5",
+    "kind": "news",
+    "title": "Neuralink Completes First Implant in Pivotal ALS Study as Brain-Computer Interface Enters Pre-Market Validation",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XMS1QeXZfdy1EZzNXdEZteVJfYk55OGJBMm13Q3VHTGdSem9xc0tBUzNVSFBCUXQzb3BEb21vSTdTZHMtbF9oTFF6dnphdVZ0SENRZThzeHJ0cUEzOGNRTC1XVU1YUjBIOEtkN1lzWnpnS1RzNkE?oc=5",
+    "outlet": "BigGo Finance",
+    "topic": "Technology",
+    "summary": "Neuralink Completes First Implant in Pivotal ALS Study as Brain-Computer Interface Enters Pre-Market Validation BigGo Finance",
+    "date": "2026-12-25",
     "score": 22,
     "tags": [
      "Brain-computer interface",
@@ -14371,14 +14358,14 @@
       "key": "bci",
       "label": "Brain-computer interface",
       "matched": [
-       "bci"
+       "brain-computer interface"
       ]
      }
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-18",
-    "isNew": false,
+    "firstSeen": "2026-12-25",
+    "isNew": true,
     "explored": false,
     "exploredNote": null
    },
@@ -14409,6 +14396,75 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-12-24",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1deulr9",
+    "kind": "news",
+    "title": "NeuroXess Reports 10,000-Hour Motor BCI Milestone as Paralyzed Patient Walks With Exoskeleton",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0cyNlF1YVltX0tjMW9pZHNqTFBoZEJWYnpPMl92LW1SSGZmSGNfNGc5TGhFa1hDRTVkSFNjZ0h3aDlmQXVvQ3AwcFAxTzBva2hqQ2xnaHNuejlsNWw4M3dvMFIwRkVlXzd5aWZrVXJ5cGJIdVd1NDI1NE1ZcmVLNGlEaXVHa1B1SXF4OHJ1MXQ1Z0Rt?oc=5",
+    "outlet": "Pandaily",
+    "topic": "Technology",
+    "summary": "NeuroXess Reports 10,000-Hour Motor BCI Milestone as Paralyzed Patient Walks With Exoskeleton Pandaily",
+    "date": "2026-12-25",
+    "score": 22,
+    "tags": [
+     "Brain-computer interface",
+     "Activity-based rehab & exoskeleton"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "bci"
+      ]
+     },
+     {
+      "key": "rehab",
+      "label": "Activity-based rehab & exoskeleton",
+      "matched": [
+       "exoskeleton"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface and activity-based rehab & exoskeleton.",
+    "firstSeen": "2026-12-25",
+    "isNew": true,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1t01uyy",
+    "kind": "news",
+    "title": "Neuralink implants first patient in pivotal ALS brain-computer interface trial",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcDNSVEFQN1NOdW5IUUxMQlVwZjNzVlJEUDM1N25PTHg2eTNrempBV0JCUmFYM2I2QTByLVdMd1kxV1JGZTdpQWF6ZFdlTko1VGxTM296MjVTZk1DR1AtZzYzeWJyRExOeXJOeUdYTFEtNDJSTXBPYTdBdnB3b0NHY3M3dnhEb0NsT2dsRUF2aGxORUZycEVIOHJGU3BPMGxmQzZF?oc=5",
+    "outlet": "CEO Economy",
+    "topic": "Company watch",
+    "summary": "Neuralink implants first patient in pivotal ALS brain-computer interface trial CEO Economy",
+    "date": "2026-12-25",
+    "score": 22,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain-computer interface"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-12-25",
     "isNew": true,
     "explored": false,
     "exploredNote": null
@@ -14440,7 +14496,7 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-12-24",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -14664,7 +14720,7 @@
     "eligible": true,
     "why": "Surfaced for activity-based rehab & exoskeleton.",
     "firstSeen": "2026-12-24",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -14700,37 +14756,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-1ksxbex",
-    "kind": "news",
-    "title": "Neuralink brain implant lets paralyzed participant play GTA VI",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRGRnaGpWUnNFUm1kWHpVcV91eEV1dy1qUXhIOWdvQXdIdDBibFhGM0R3WkNmOEZhYmNMVjc5UDVjYTdEcG5CNVdBdWYyQ1g4cHp6TVBJT3hZNWRIdXpqNDJmbmw3REo3SXRJVnVUbkVKeFgtazBfVEZ3UEZ4bmgyQ0ttUGQ3QldrclphZk5vVFpSOUc1SzJvTg?oc=5",
-    "outlet": "Interesting Engineering",
-    "topic": "Company watch",
-    "summary": "Neuralink brain implant lets paralyzed participant play GTA VI Interesting Engineering",
-    "date": "2026-11-20",
-    "score": 18,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-22",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-nwro4",
     "kind": "news",
     "title": "Neuralink shows a trial participant playing GTA VI with its brain implant",
@@ -14757,6 +14782,37 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-21",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1ksxbex",
+    "kind": "news",
+    "title": "Neuralink brain implant lets paralyzed participant play GTA VI",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRGRnaGpWUnNFUm1kWHpVcV91eEV1dy1qUXhIOWdvQXdIdDBibFhGM0R3WkNmOEZhYmNMVjc5UDVjYTdEcG5CNVdBdWYyQ1g4cHp6TVBJT3hZNWRIdXpqNDJmbmw3REo3SXRJVnVUbkVKeFgtazBfVEZ3UEZ4bmgyQ0ttUGQ3QldrclphZk5vVFpSOUc1SzJvTg?oc=5",
+    "outlet": "Interesting Engineering",
+    "topic": "Company watch",
+    "summary": "Neuralink brain implant lets paralyzed participant play GTA VI Interesting Engineering",
+    "date": "2026-11-20",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-22",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15134,37 +15190,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-rjwh1t",
-    "kind": "news",
-    "title": "Neuralink Says FDA Cleared Its First Pivotal Brain Implant Trial",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXhBenQyQXg3NVo4RVFGdVdSSnhxSV83SnFSdWNZNENuV0M1UzVtUHJsaGJNc2xuRnBLZlVNcmpxTjF0MTFHam5qTzVFMEdTbXBnV3oxYUczYUNrcTZfVVZaU2ZONDZjcDZXb05rMGJtU1BEUnc1VmZKYmszZ01jSUthR0RfZ0NNN3lMUjlB?oc=5",
-    "outlet": "Tesla North",
-    "topic": "Company watch",
-    "summary": "Neuralink Says FDA Cleared Its First Pivotal Brain Implant Trial Tesla North",
-    "date": "2026-11-25",
-    "score": 18,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-b1cdel",
     "kind": "news",
     "title": "FDA Clears Neuralink ALS Trial: What the Brain Implant Must Show",
@@ -15191,6 +15216,37 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-27",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-rjwh1t",
+    "kind": "news",
+    "title": "Neuralink Says FDA Cleared Its First Pivotal Brain Implant Trial",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXhBenQyQXg3NVo4RVFGdVdSSnhxSV83SnFSdWNZNENuV0M1UzVtUHJsaGJNc2xuRnBLZlVNcmpxTjF0MTFHam5qTzVFMEdTbXBnV3oxYUczYUNrcTZfVVZaU2ZONDZjcDZXb05rMGJtU1BEUnc1VmZKYmszZ01jSUthR0RfZ0NNN3lMUjlB?oc=5",
+    "outlet": "Tesla North",
+    "topic": "Company watch",
+    "summary": "Neuralink Says FDA Cleared Its First Pivotal Brain Implant Trial Tesla North",
+    "date": "2026-11-25",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-11-26",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15253,37 +15309,6 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-12-08",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1st2hak",
-    "kind": "news",
-    "title": "Elon Musk Shares Video of Paralysed Man Playing GTA 6 With His Mind Using Neuralink Brain Implant",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjNsVDVfWjlIMWhIaGlpMGpEM3BmMURxVG95dklrR3VqSnVhRGhCSjJpR3NfUUhqcEdPSGN5a1N2bUJPSVhhVWQtNldEZ0xRSnZqbFcxMnhQV0FUazVUQjNvNmh0V2o2Sk44aURsVlA5WC01bVVDcWFqbWxTbEZYNDRpUUkxQVJmeFRr?oc=5",
-    "outlet": "www.techtimes.co.uk",
-    "topic": "Company watch",
-    "summary": "Elon Musk Shares Video of Paralysed Man Playing GTA 6 With His Mind Using Neuralink Brain Implant www.techtimes.co.uk",
-    "date": "2026-11-22",
-    "score": 18,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-22",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15555,68 +15580,6 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-26",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-dqusqn",
-    "kind": "news",
-    "title": "Neuralink Wins FDA Approval for LINK, Its First Pivotal BCI Trial",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODZMNEM3cnN0Q2d0RTczRkFickw4cXhXQnNBYXpsbk4zR0NMaHNkbzRVMUhZQVhHclQ2cU1vdF9zX0RqRVotQkxqMkdyaldsVElzdXYxYndmWmgzLXBnbUtJVVhZYy00bFpWRXFLWG9jaUYydHZ2TkMtTHpDUENmR1VRSUZwZUdOSDhDNzk5Y0RyUlB1SFVqd1FFWGZKT282?oc=5",
-    "outlet": "BASENOR",
-    "topic": "Regulatory",
-    "summary": "Neuralink Wins FDA Approval for LINK, Its First Pivotal BCI Trial BASENOR",
-    "date": "2026-11-25",
-    "score": 18,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "bci"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-14",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "news-1wpulch",
-    "kind": "news",
-    "title": "Elon Musk's Neuralink Gets FDA Green Light for First-Ever Pivotal Brain Implant Trial",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjRZTVVGNlJKXzRwSjVKaEt1cjF4emlFOXhHMjV4RDVqNkZhR2l4M0NGV3poc01IcHJmX0tzWE9tLWpRVTZZckJpUU1NQjdtQmltblhtNVJzYnZDYVBlTmpSV3RJWVd0MVVqSzk1bTZYUElFTzRxT0Y1d1NFVVJ5aXNnU3Y0Q0J1RHpQUjBLcVBLUTZlVG5rc09HWld4ejZNZGNWa0NNd1hZaFV5a1RKc0pBQnduaFdvRW5Zbk1rVGo0RVhvNk5OQXVMZzdDQTNv?oc=5",
-    "outlet": "Medical Device and Diagnostic industry",
-    "topic": "Regulatory",
-    "summary": "Elon Musk's Neuralink Gets FDA Green Light for First-Ever Pivotal Brain Implant Trial Medical Device and Diagnostic industry",
-    "date": "2026-12-08",
-    "score": 18,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-10",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15918,13 +15881,7 @@
     "title": "Institut Guttmann",
     "summary": "Europe's reference hospital for spinal cord injury, with its own neurorehabilitation research institute.",
     "linkStatus": "ok",
-    "recentNews": [
-     {
-      "title": "Pedri and Raphinha reflect on visiting sick kids for Christmas at charity gala - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmhwVThtU3BERkI3WkhkbUQ5ZFd3R3ZiU3NLZjVaRTdsUmg0WUF5ZTBTU2lvOXZUeFhubW1tazBzV0Z6cHI1S1pwQnBjNE95Z3dwS3QwZnE5M2hvVU5fR0JzanRjN0lwaHlyUnI3YUhxU0Z5N2VBcTc1MXJnUWdvWndmU3JMX0VySW9UdXVINlVUUGQ0NnpfYw?oc=5",
-      "date": "2026-12-09"
-     }
-    ],
+    "recentNews": [],
     "date": null,
     "score": 0,
     "isNew": false,
