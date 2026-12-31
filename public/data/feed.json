@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30T17:27:41.949Z",
- "date": "2026-12-30",
+ "generatedAt": "2026-12-31T17:42:55.527Z",
+ "date": "2026-12-31",
  "profile": {
   "displayName": "",
   "siteTitle": "SCI Research Desk",
@@ -19,9 +19,7 @@
   },
   "lines": [
    "No new open studies since yesterday.",
-   "2 new papers.",
-   "2 new technology items.",
-   "1 regulatory item (approvals or clearances) worth a look."
+   "1 new paper."
   ],
   "closingSoon": [
    {
@@ -45,9 +43,9 @@
    "newOpenTrials": 0,
    "ageBlocked": 45,
    "papers": 60,
-   "newPapers": 2,
+   "newPapers": 1,
    "news": 45,
-   "newNews": 2,
+   "newNews": 0,
    "centers": 12,
    "archived": 0
   }
@@ -2012,80 +2010,6 @@
     "exploredNote": null
    },
    {
-    "id": "NCT05756894",
-    "kind": "trial",
-    "title": "Neurostimulation for Respiratory Function After Spinal Cord Injury",
-    "officialTitle": "Pilot Study: Spike-timing-dependent Plasticity for Respiratory Function After Spinal Cord Injury",
-    "url": "https://clinicaltrials.gov/study/NCT05756894",
-    "summary": "The purpose of this research study is to learn more about the connections between the brain, nerves, and diaphragm after experiencing a cervical spinal cord injury (SCI).The main question it aims to answer is: Changes in respiratory function and recovery using stimulation and respiratory exercise training in spinal cord-injured individuals. Participants will complete a maximum of 55 study visits. They will be asked to complete about 40 treatment sessions which include multiple stimulation sessions over the scalp and neck, followed by about 60 minutes of respiratory training. Assessment sessions will be completed prior at baseline, after 20 sessions and after 40 sessions of study treatment.",
-    "conditions": [
-     "Spinal Cord Injuries",
-     "Cervical Spinal Cord Injury",
-     "Respiratory Function Impaired"
-    ],
-    "interventions": [
-     "DEVICE: Neurostimulation",
-     "OTHER: Repiratory training"
-    ],
-    "sponsor": "Shirley Ryan AbilityLab",
-    "status": "RECRUITING",
-    "phase": "NA",
-    "studyType": "INTERVENTIONAL",
-    "enrollment": 10,
-    "minAge": 18,
-    "maxAge": 85,
-    "stdAges": [
-     "ADULT",
-     "OLDER_ADULT"
-    ],
-    "sex": "ALL",
-    "date": "2026-12-17",
-    "startDate": "2023-02-28",
-    "completionDate": "2027-12-31",
-    "locations": [
-     {
-      "facility": "Shirley Ryan Ability Lab",
-      "city": "Chicago",
-      "state": "Illinois",
-      "country": "United States",
-      "status": "RECRUITING"
-     }
-    ],
-    "countries": [
-     "United States"
-    ],
-    "contact": {
-     "name": "Monica A Perez, PT, PhD",
-     "email": "mperez04@sralab.org",
-     "phone": "3122382886"
-    },
-    "eligibilityText": "Inclusion Criteria: 1. Male and females between ages 18-85 years 2. SCI at least 6 months post-injury 3. Spinal Cord injury at C1-C5 4. Demonstrate respiratory deficit following spinal cord injury as following: (1) Individuals using mechanical ventilation, and (2) individuals with pulmonary function testing (PFT) deficits corresponding to having a vital capacity (VC) \\< 80% (predicted) 5. Must have a family member or caregiver who is trained and willing to operate the mechanical ventilator during study visits. Exclusion Criteria: 1. Any illness or condition that based on the research team's assessment, will compromise with the participant's ability to comply with the protocol, patient safety, or the validity of the data collected during this study. 2. Any debilitating disease prior to the SCI that caused exercise intolerance. 3. Individuals entirely dependent on the support of a diaphragmatic pacer (24 hours per day). 4. Premorbid, ongoing major depression or psychosis, altered cognitive status. 5. History of head injury or stroke 6. Vascular, traumatic, tumoral, infectious, or metabolic lesion of the brain, even without a history of seizure, and without anticonvulsant medication 7. History of seizures or epilepsy 8. Receiving drugs acting primarily on the central nervous system, which lower the seizure threshold 9. Pregnant females 10. If a woman of childbearing age is unsure of the pregnancy, and does not want to take the pregnancy test 11. Ongoing cord compression or a syrinx in the spinal cord or who suffer from a spinal cord disease such as spinal stenosis, spina bifida, MS, or herniated disk 12. Metal plate in skull 13. Individuals with scalp shrapnel, cochlear implants, or aneurysm clips 14. Individuals taking Bupropion, Dolutegravir, Lacosamide, Trilaciclib, or PR Interval prolonging drugs",
-    "score": 54,
-    "tags": [
-     "Breathing & diaphragm",
-     "Cervical / tetraplegia",
-     "C4–C5 named",
-     "Chronic injury",
-     "Age OK (cap 85)"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "resp",
-      "label": "Breathing & diaphragm",
-      "matched": [
-       "respiratory function"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for breathing & diaphragm, cervical-level, chronic.",
-    "firstSeen": "2026-07-28",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "NCT05157282",
     "kind": "trial",
     "title": "Spinal Cord Stimulation for Functional Recovery in Humans With Tetraplegia",
@@ -3631,6 +3555,80 @@
     "exploredNote": null
    },
    {
+    "id": "NCT05756894",
+    "kind": "trial",
+    "title": "Neurostimulation for Respiratory Function After Spinal Cord Injury",
+    "officialTitle": "Pilot Study: Spike-timing-dependent Plasticity for Respiratory Function After Spinal Cord Injury",
+    "url": "https://clinicaltrials.gov/study/NCT05756894",
+    "summary": "The purpose of this research study is to learn more about the connections between the brain, nerves, and diaphragm after experiencing a cervical spinal cord injury (SCI).The main question it aims to answer is: Changes in respiratory function and recovery using stimulation and respiratory exercise training in spinal cord-injured individuals. Participants will complete a maximum of 55 study visits. They will be asked to complete about 40 treatment sessions which include multiple stimulation sessions over the scalp and neck, followed by about 60 minutes of respiratory training. Assessment sessions will be completed prior at baseline, after 20 sessions and after 40 sessions of study treatment.",
+    "conditions": [
+     "Spinal Cord Injuries",
+     "Cervical Spinal Cord Injury",
+     "Respiratory Function Impaired"
+    ],
+    "interventions": [
+     "DEVICE: Neurostimulation",
+     "OTHER: Repiratory training"
+    ],
+    "sponsor": "Shirley Ryan AbilityLab",
+    "status": "RECRUITING",
+    "phase": "NA",
+    "studyType": "INTERVENTIONAL",
+    "enrollment": 10,
+    "minAge": 18,
+    "maxAge": 85,
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "sex": "ALL",
+    "date": "2026-12-17",
+    "startDate": "2023-02-28",
+    "completionDate": "2027-12-31",
+    "locations": [
+     {
+      "facility": "Shirley Ryan Ability Lab",
+      "city": "Chicago",
+      "state": "Illinois",
+      "country": "United States",
+      "status": "RECRUITING"
+     }
+    ],
+    "countries": [
+     "United States"
+    ],
+    "contact": {
+     "name": "Monica A Perez, PT, PhD",
+     "email": "mperez04@sralab.org",
+     "phone": "3122382886"
+    },
+    "eligibilityText": "Inclusion Criteria: 1. Male and females between ages 18-85 years 2. SCI at least 6 months post-injury 3. Spinal Cord injury at C1-C5 4. Demonstrate respiratory deficit following spinal cord injury as following: (1) Individuals using mechanical ventilation, and (2) individuals with pulmonary function testing (PFT) deficits corresponding to having a vital capacity (VC) \\< 80% (predicted) 5. Must have a family member or caregiver who is trained and willing to operate the mechanical ventilator during study visits. Exclusion Criteria: 1. Any illness or condition that based on the research team's assessment, will compromise with the participant's ability to comply with the protocol, patient safety, or the validity of the data collected during this study. 2. Any debilitating disease prior to the SCI that caused exercise intolerance. 3. Individuals entirely dependent on the support of a diaphragmatic pacer (24 hours per day). 4. Premorbid, ongoing major depression or psychosis, altered cognitive status. 5. History of head injury or stroke 6. Vascular, traumatic, tumoral, infectious, or metabolic lesion of the brain, even without a history of seizure, and without anticonvulsant medication 7. History of seizures or epilepsy 8. Receiving drugs acting primarily on the central nervous system, which lower the seizure threshold 9. Pregnant females 10. If a woman of childbearing age is unsure of the pregnancy, and does not want to take the pregnancy test 11. Ongoing cord compression or a syrinx in the spinal cord or who suffer from a spinal cord disease such as spinal stenosis, spina bifida, MS, or herniated disk 12. Metal plate in skull 13. Individuals with scalp shrapnel, cochlear implants, or aneurysm clips 14. Individuals taking Bupropion, Dolutegravir, Lacosamide, Trilaciclib, or PR Interval prolonging drugs",
+    "score": 50,
+    "tags": [
+     "Breathing & diaphragm",
+     "Cervical / tetraplegia",
+     "C4–C5 named",
+     "Chronic injury",
+     "Age OK (cap 85)"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "resp",
+      "label": "Breathing & diaphragm",
+      "matched": [
+       "respiratory function"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for breathing & diaphragm, cervical-level, chronic.",
+    "firstSeen": "2026-07-28",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "NCT07934914",
     "kind": "trial",
     "title": "Endovascular Brain-Computer Interface for Upper-Limb Paralysis",
@@ -4814,100 +4812,6 @@
     "exploredNote": null
    },
    {
-    "id": "NCT08000902",
-    "kind": "trial",
-    "title": "Upper-body Rowing and Health-related Quality of Life in Manual Wheelchair Users",
-    "officialTitle": "Effects of 12 Weeks of Supervised Upper-body Rowing on Physical and Mental Health in Manual Wheelchair Users: A Multicentre Randomized Controlled Trial",
-    "url": "https://clinicaltrials.gov/study/NCT08000902",
-    "summary": "The goal of this randomized controlled trial is to learn whether 12 weeks of supervised upper-body rowing on a wheelchair-adapted rowing machine improves health-related quality of life in adults who use a manual wheelchair due to spinal cord injury, lower-limb amputation, or multiple trauma. The main question it aims to answer is: Does upper-body rowing improve mental health-related quality of life more than continuing a usual lifestyle? Researchers will also assess the effects of the intervention on blood pressure, body weight and waist circumference, rowing performance, respiratory muscle function, grip strength, pain, sleep, physical activity, functioning, and perceived stress. In addition, they will assess whether the training is feasible and acceptable as part of clinical rehabilitation. Participants will be randomly assigned to a rowing group or a control group. Those assigned to…",
-    "conditions": [
-     "Spinal Cord Injuries",
-     "Lower Limb Amputees",
-     "Multiple Trauma/Injuries"
-    ],
-    "interventions": [
-     "BEHAVIORAL: Wheelchair-adapted upper-body rowing"
-    ],
-    "sponsor": "Aalborg University",
-    "status": "NOT_YET_RECRUITING",
-    "phase": "NA",
-    "studyType": "INTERVENTIONAL",
-    "enrollment": 40,
-    "minAge": 18,
-    "maxAge": null,
-    "stdAges": [
-     "ADULT",
-     "OLDER_ADULT"
-    ],
-    "sex": "ALL",
-    "date": "2026-12-17",
-    "startDate": "2027-01",
-    "completionDate": "2028-01",
-    "locations": [
-     {
-      "facility": "Specialized Hospital for Polio and Accident Victims",
-      "city": "Aarhus C",
-      "state": "",
-      "country": "Denmark",
-      "status": ""
-     },
-     {
-      "facility": "Specialized Hospital for Polio and Accident Victims",
-      "city": "Rødovre Municipality",
-      "state": "",
-      "country": "Denmark",
-      "status": ""
-     }
-    ],
-    "countries": [
-     "Denmark"
-    ],
-    "contact": {
-     "name": "Nicolai T Pedersen, MSc",
-     "email": "ntp@hst.aau.dk",
-     "phone": "+45 42 67 48 08"
-    },
-    "eligibilityText": "Inclusion Criteria: * Age 18 years or older * Uses a manual wheelchair for mobility * Lower-limb amputation, spinal cord injury or multiple trauma for at least 1 year * Sufficient sparing of arm-flexor function to perform upper-body exercise on a wheelchair-adapted rowing ergometer Exclusion Criteria: * Motor-complete spinal cord injury at or above T1 * Shoulder surgery within the previous year * Known medical issues such as urinary tract infection, pressure sores or cardiovascular contraindications to exercise testing * Diabetes or significant endocrine, heart, kidney or liver disease (e.g. thyroid disorders, ischemic heart disease, heart failure, chronic kidney disease, liver cirrhosis) * Comorbidities or medications that may affect the outcomes or safe participation (e.g. beta-blockers, corticosteroids, antispasmodic drugs, severe osteoporosis, autonomic dysreflexia) * Judged unable to cooperate as required by the study",
-    "score": 47,
-    "tags": [
-     "Breathing & diaphragm",
-     "Autonomic / blood pressure / bladder / bowel",
-     "Activity-based rehab & exoskeleton",
-     "Chronic injury",
-     "Age OK (no upper limit)"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "resp",
-      "label": "Breathing & diaphragm",
-      "matched": [
-       "respiratory muscle"
-      ]
-     },
-     {
-      "key": "auto",
-      "label": "Autonomic / blood pressure / bladder / bowel",
-      "matched": [
-       "blood pressure"
-      ]
-     },
-     {
-      "key": "rehab",
-      "label": "Activity-based rehab & exoskeleton",
-      "matched": [
-       "fes"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for breathing & diaphragm and autonomic / blood pressure / bladder / bowel, chronic.",
-    "firstSeen": "2026-12-17",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "NCT07648173",
     "kind": "trial",
     "title": "Hybrid HIIT-FES Cycling Program on Individuals With Spinal Cord Injury to Improve Health",
@@ -6009,6 +5913,100 @@
     "eligible": true,
     "why": "Surfaced for spinal cord stimulation and autonomic / blood pressure / bladder / bowel, cervical-level.",
     "firstSeen": "2026-07-30",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "NCT08000902",
+    "kind": "trial",
+    "title": "Upper-body Rowing and Health-related Quality of Life in Manual Wheelchair Users",
+    "officialTitle": "Effects of 12 Weeks of Supervised Upper-body Rowing on Physical and Mental Health in Manual Wheelchair Users: A Multicentre Randomized Controlled Trial",
+    "url": "https://clinicaltrials.gov/study/NCT08000902",
+    "summary": "The goal of this randomized controlled trial is to learn whether 12 weeks of supervised upper-body rowing on a wheelchair-adapted rowing machine improves health-related quality of life in adults who use a manual wheelchair due to spinal cord injury, lower-limb amputation, or multiple trauma. The main question it aims to answer is: Does upper-body rowing improve mental health-related quality of life more than continuing a usual lifestyle? Researchers will also assess the effects of the intervention on blood pressure, body weight and waist circumference, rowing performance, respiratory muscle function, grip strength, pain, sleep, physical activity, functioning, and perceived stress. In addition, they will assess whether the training is feasible and acceptable as part of clinical rehabilitation. Participants will be randomly assigned to a rowing group or a control group. Those assigned to…",
+    "conditions": [
+     "Spinal Cord Injuries",
+     "Lower Limb Amputees",
+     "Multiple Trauma/Injuries"
+    ],
+    "interventions": [
+     "BEHAVIORAL: Wheelchair-adapted upper-body rowing"
+    ],
+    "sponsor": "Aalborg University",
+    "status": "NOT_YET_RECRUITING",
+    "phase": "NA",
+    "studyType": "INTERVENTIONAL",
+    "enrollment": 40,
+    "minAge": 18,
+    "maxAge": null,
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "sex": "ALL",
+    "date": "2026-12-17",
+    "startDate": "2027-01",
+    "completionDate": "2028-01",
+    "locations": [
+     {
+      "facility": "Specialized Hospital for Polio and Accident Victims",
+      "city": "Aarhus C",
+      "state": "",
+      "country": "Denmark",
+      "status": ""
+     },
+     {
+      "facility": "Specialized Hospital for Polio and Accident Victims",
+      "city": "Rødovre Municipality",
+      "state": "",
+      "country": "Denmark",
+      "status": ""
+     }
+    ],
+    "countries": [
+     "Denmark"
+    ],
+    "contact": {
+     "name": "Nicolai T Pedersen, MSc",
+     "email": "ntp@hst.aau.dk",
+     "phone": "+45 42 67 48 08"
+    },
+    "eligibilityText": "Inclusion Criteria: * Age 18 years or older * Uses a manual wheelchair for mobility * Lower-limb amputation, spinal cord injury or multiple trauma for at least 1 year * Sufficient sparing of arm-flexor function to perform upper-body exercise on a wheelchair-adapted rowing ergometer Exclusion Criteria: * Motor-complete spinal cord injury at or above T1 * Shoulder surgery within the previous year * Known medical issues such as urinary tract infection, pressure sores or cardiovascular contraindications to exercise testing * Diabetes or significant endocrine, heart, kidney or liver disease (e.g. thyroid disorders, ischemic heart disease, heart failure, chronic kidney disease, liver cirrhosis) * Comorbidities or medications that may affect the outcomes or safe participation (e.g. beta-blockers, corticosteroids, antispasmodic drugs, severe osteoporosis, autonomic dysreflexia) * Judged unable to cooperate as required by the study",
+    "score": 43,
+    "tags": [
+     "Breathing & diaphragm",
+     "Autonomic / blood pressure / bladder / bowel",
+     "Activity-based rehab & exoskeleton",
+     "Chronic injury",
+     "Age OK (no upper limit)"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "resp",
+      "label": "Breathing & diaphragm",
+      "matched": [
+       "respiratory muscle"
+      ]
+     },
+     {
+      "key": "auto",
+      "label": "Autonomic / blood pressure / bladder / bowel",
+      "matched": [
+       "blood pressure"
+      ]
+     },
+     {
+      "key": "rehab",
+      "label": "Activity-based rehab & exoskeleton",
+      "matched": [
+       "fes"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for breathing & diaphragm and autonomic / blood pressure / bladder / bowel, chronic.",
+    "firstSeen": "2026-12-17",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -8331,98 +8329,6 @@
     "exploredNote": null
    },
    {
-    "id": "NCT07937917",
-    "kind": "trial",
-    "title": "Transcutaneous Spinal Cord Stimulation for Motor Recovery After Spinal Cord Injury",
-    "officialTitle": "Restoring Upper and Lower Extremity Functions in Persons With Spinal Cord Injury by Transcutaneous Spinal Cord Stimulation",
-    "url": "https://clinicaltrials.gov/study/NCT07937917",
-    "summary": "This study will examine the safety, feasibility, and potential benefits of transcutaneous spinal cord stimulation (scTS) combined with activity-based training in people with spinal cord injury. The study will include 10 adults with chronic, incomplete spinal cord injury. Electrical stimulation will be delivered through electrodes placed on the skin over different regions of the spinal cord, while participants perform exercises involving the arms, hands, trunk, and legs. Participants will undergo initial assessments, individualized stimulation mapping, and 80 training sessions, followed by final assessments. Researchers will evaluate changes in motor function, muscle activity, psychological well-being, autonomic function, and quality of life. Safety and tolerability will also be monitored throughout the study.",
-    "conditions": [
-     "Spinal Cord Injuries (Complete and Incomplete)"
-    ],
-    "interventions": [
-     "DEVICE: Multisegment Transcutaneous Spinal Cord Stimulation (scTS)",
-     "OTHER: Activity-Based Training (ABT)"
-    ],
-    "sponsor": "Dr. Gabriel Zeilig",
-    "status": "NOT_YET_RECRUITING",
-    "phase": "NA",
-    "studyType": "INTERVENTIONAL",
-    "enrollment": 10,
-    "minAge": 18,
-    "maxAge": 65,
-    "stdAges": [
-     "ADULT",
-     "OLDER_ADULT"
-    ],
-    "sex": "ALL",
-    "date": "2026-11-16",
-    "startDate": "2027-01-01",
-    "completionDate": "2030-01-01",
-    "locations": [
-     {
-      "facility": "Sheba Medical Center",
-      "city": "Ramat Gan",
-      "state": "",
-      "country": "Israel",
-      "status": ""
-     }
-    ],
-    "countries": [
-     "Israel"
-    ],
-    "contact": {
-     "name": "Amihai Gottlieb, Ph.D",
-     "email": "amihai.gottlieb@gmail.com",
-     "phone": "+972543323180"
-    },
-    "eligibilityText": "Inclusion Criteria: 1. At least 18 years of age. 2. Non-progressive cervical or thoracic (\\>T10) spinal cord injury (SCI), with the ability to voluntarily move at least three joints below the injury level. 3. At least 6 months post spinal cord injury. 4. Stable medical condition. 5. Neuromuscular Recovery Scale (NRS) score \\<4C on any upper extremity, trunk, or standing/stepping item. Exclusion Criteria: 1. Ventilator dependence. 2. Untreated or unstable fracture or pressure ulcer. 3. Untreated psychiatric disorder or ongoing drug abuse. 4. Cardiac, respiratory, bladder, renal, or other medical disorder that may interfere with the study. 5. Skeletal muscle Botox injections within the previous 6 months. 6. Previous nerve or tendon transfer of the arms or legs. 7. Any implanted pump (e.g., baclofen pump or pain pump). 8. Unable or unwilling to discontinue anti-spasticity medications.",
-    "score": 48,
-    "tags": [
-     "Spinal cord stimulation",
-     "Activity-based rehab & exoskeleton",
-     "Drug / pharmacological recovery",
-     "Cervical / tetraplegia",
-     "Chronic injury"
-    ],
-    "flags": [
-     {
-      "level": "block",
-      "text": "Age cap is 65. At 66 he is over the limit — this is a hard exclusion unless the site grants an exception."
-     }
-    ],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "transcutaneous spinal",
-       "spinal cord stimulation"
-      ]
-     },
-     {
-      "key": "rehab",
-      "label": "Activity-based rehab & exoskeleton",
-      "matched": [
-       "activity-based"
-      ]
-     },
-     {
-      "key": "drug",
-      "label": "Drug / pharmacological recovery",
-      "matched": [
-       "motor recovery"
-      ]
-     }
-    ],
-    "eligible": false,
-    "why": "Age cap is 65. At 66 he is over the limit — this is a hard exclusion unless the site grants an exception.",
-    "firstSeen": "2026-11-16",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "NCT03096197",
     "kind": "trial",
     "title": "Exoskeleton and Spinal Cord Stimulation for SCI",
@@ -8684,6 +8590,98 @@
     "eligible": false,
     "why": "Age cap is 65. At 66 he is over the limit — this is a hard exclusion unless the site grants an exception.",
     "firstSeen": "2026-11-19",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "NCT07937917",
+    "kind": "trial",
+    "title": "Transcutaneous Spinal Cord Stimulation for Motor Recovery After Spinal Cord Injury",
+    "officialTitle": "Restoring Upper and Lower Extremity Functions in Persons With Spinal Cord Injury by Transcutaneous Spinal Cord Stimulation",
+    "url": "https://clinicaltrials.gov/study/NCT07937917",
+    "summary": "This study will examine the safety, feasibility, and potential benefits of transcutaneous spinal cord stimulation (scTS) combined with activity-based training in people with spinal cord injury. The study will include 10 adults with chronic, incomplete spinal cord injury. Electrical stimulation will be delivered through electrodes placed on the skin over different regions of the spinal cord, while participants perform exercises involving the arms, hands, trunk, and legs. Participants will undergo initial assessments, individualized stimulation mapping, and 80 training sessions, followed by final assessments. Researchers will evaluate changes in motor function, muscle activity, psychological well-being, autonomic function, and quality of life. Safety and tolerability will also be monitored throughout the study.",
+    "conditions": [
+     "Spinal Cord Injuries (Complete and Incomplete)"
+    ],
+    "interventions": [
+     "DEVICE: Multisegment Transcutaneous Spinal Cord Stimulation (scTS)",
+     "OTHER: Activity-Based Training (ABT)"
+    ],
+    "sponsor": "Dr. Gabriel Zeilig",
+    "status": "NOT_YET_RECRUITING",
+    "phase": "NA",
+    "studyType": "INTERVENTIONAL",
+    "enrollment": 10,
+    "minAge": 18,
+    "maxAge": 65,
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "sex": "ALL",
+    "date": "2026-11-16",
+    "startDate": "2027-01-01",
+    "completionDate": "2030-01-01",
+    "locations": [
+     {
+      "facility": "Sheba Medical Center",
+      "city": "Ramat Gan",
+      "state": "",
+      "country": "Israel",
+      "status": ""
+     }
+    ],
+    "countries": [
+     "Israel"
+    ],
+    "contact": {
+     "name": "Amihai Gottlieb, Ph.D",
+     "email": "amihai.gottlieb@gmail.com",
+     "phone": "+972543323180"
+    },
+    "eligibilityText": "Inclusion Criteria: 1. At least 18 years of age. 2. Non-progressive cervical or thoracic (\\>T10) spinal cord injury (SCI), with the ability to voluntarily move at least three joints below the injury level. 3. At least 6 months post spinal cord injury. 4. Stable medical condition. 5. Neuromuscular Recovery Scale (NRS) score \\<4C on any upper extremity, trunk, or standing/stepping item. Exclusion Criteria: 1. Ventilator dependence. 2. Untreated or unstable fracture or pressure ulcer. 3. Untreated psychiatric disorder or ongoing drug abuse. 4. Cardiac, respiratory, bladder, renal, or other medical disorder that may interfere with the study. 5. Skeletal muscle Botox injections within the previous 6 months. 6. Previous nerve or tendon transfer of the arms or legs. 7. Any implanted pump (e.g., baclofen pump or pain pump). 8. Unable or unwilling to discontinue anti-spasticity medications.",
+    "score": 44,
+    "tags": [
+     "Spinal cord stimulation",
+     "Activity-based rehab & exoskeleton",
+     "Drug / pharmacological recovery",
+     "Cervical / tetraplegia",
+     "Chronic injury"
+    ],
+    "flags": [
+     {
+      "level": "block",
+      "text": "Age cap is 65. At 66 he is over the limit — this is a hard exclusion unless the site grants an exception."
+     }
+    ],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "transcutaneous spinal",
+       "spinal cord stimulation"
+      ]
+     },
+     {
+      "key": "rehab",
+      "label": "Activity-based rehab & exoskeleton",
+      "matched": [
+       "activity-based"
+      ]
+     },
+     {
+      "key": "drug",
+      "label": "Drug / pharmacological recovery",
+      "matched": [
+       "motor recovery"
+      ]
+     }
+    ],
+    "eligible": false,
+    "why": "Age cap is 65. At 66 he is over the limit — this is a hard exclusion unless the site grants an exception.",
+    "firstSeen": "2026-11-16",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -11719,63 +11717,6 @@
     "exploredNote": null
    },
    {
-    "id": "PMID42965559",
-    "kind": "paper",
-    "title": "Cervical Transcutaneous Spinal Cord Stimulation for Upper Limb Motor Function in Participants With and Without Neurologic Disorders: A Systematic Review of Parameters, Methods, and Safety.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42965559/",
-    "doi": "10.1016/j.neurom.2026.09.009",
-    "journal": "Neuromodulation : journal of the International Neuromodulation Society",
-    "authors": [
-     "Guiu-Tula FX",
-     "Megía-García Á",
-     "Serrano-Muñoz D",
-     "Avendaño-Coy J"
-    ],
-    "authorLine": "Guiu-Tula FX, Megía-García Á, Serrano-Muñoz D et al.",
-    "pubType": "Journal Article, Review",
-    "date": "2026-09-25",
-    "summary": "Transcutaneous spinal cord stimulation (tSCS) is a noninvasive intervention aimed at enhancing motor recovery in neurologic populations; however, its efficacy for upper limb function remains unclear, with substantial variability in stimulation protocols. To identify commonly used stimulation parameters for cervical tSCS targeting upper limb function in healthy and neurologic populations and to evaluate its effectiveness and safety. A systematic review was conducted according to a protocol previously registered in International Prospective Register of Systematic Reviews (registration number: CRD42025633565) by searching Cochrane Central Register of Controlled Trials, MEDLINE, Physiotherapy Evidence Database, Cumulative Index to Nursing and Allied Health Literature, and Web of Science. Included studies involved adults, either healthy or neurologically impaired, who received tonic cervical…",
-    "score": 42,
-    "tags": [
-     "Hand & arm function",
-     "Spinal cord stimulation",
-     "Drug / pharmacological recovery",
-     "Cervical / tetraplegia"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "hand",
-      "label": "Hand & arm function",
-      "matched": [
-       "upper limb"
-      ]
-     },
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "transcutaneous spinal",
-       "spinal cord stimulation",
-       "scs"
-      ]
-     },
-     {
-      "key": "drug",
-      "label": "Drug / pharmacological recovery",
-      "matched": [
-       "motor recovery"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for hand & arm function and spinal cord stimulation, cervical-level.",
-    "firstSeen": "2026-11-01",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "PMID43047587",
     "kind": "paper",
     "title": "Comparing optogenetic and electrical spinal cord stimulation for forelimb recovery after cervical spinal cord injury in rats.",
@@ -11977,55 +11918,6 @@
     "exploredNote": null
    },
    {
-    "id": "PMID43255826",
-    "kind": "paper",
-    "title": "Short-term effects of transcutaneous spinal cord stimulation on seated resting blood pressure in people with hypotension after spinal cord injury.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43255826/",
-    "doi": "10.1177/2689288X261508970",
-    "journal": "Neurotrauma reports",
-    "authors": [
-     "Sutor TW",
-     "Goldsmith JA",
-     "Weir JP",
-     "Harel NY"
-    ],
-    "authorLine": "Sutor TW, Goldsmith JA, Weir JP et al.",
-    "pubType": "Journal Article",
-    "date": "2026-12-17",
-    "summary": "Transcutaneous spinal cord stimulation (TSCS) demonstrates potential to normalize systolic blood pressure (SBP) in people with hypotension after spinal cord injury (SCI) above the T4 level in a limited number of studies. However, most studies have not compared multiple cathode electrode sites to determine optimal sites for normalizing hypotension without unwanted side effects. We assessed beat-by-beat SBP in participants with SCI and resting hypotension at baseline (BL) without TSCS, and continuously while TSCS amplitude was increased incrementally at different cathode sites spanning from T6 to L2. Eight participants with chronic (>1 year) SCI and resting hypotension completed 61 total sessions. A linear mixed model showed that across all cathode sites, SBP increased significantly from BL (91 &#xb1; 4 mmHg to 102 &#xb1; 4 mmHg, F = 11.1, p < 0.001). The TSCS amplitude which yielded the…",
-    "score": 37,
-    "tags": [
-     "Spinal cord stimulation",
-     "Autonomic / blood pressure / bladder / bowel",
-     "Chronic injury"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "transcutaneous spinal",
-       "spinal cord stimulation",
-       "scs"
-      ]
-     },
-     {
-      "key": "auto",
-      "label": "Autonomic / blood pressure / bladder / bowel",
-      "matched": [
-       "blood pressure"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation and autonomic / blood pressure / bladder / bowel, chronic.",
-    "firstSeen": "2026-12-30",
-    "isNew": true,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "PMID43232411",
     "kind": "paper",
     "title": "Transcutaneous Spinal Cord Stimulation Combined with Electrical Stimulation-Assisted Arm and Leg Cycling After Spinal Cord Injury.",
@@ -12039,7 +11931,7 @@
      "Allahgholiloo S"
     ],
     "authorLine": "Yuan M, Porter J, Karamzadeh Z et al.",
-    "pubType": "Journal Article",
+    "pubType": "Journal Article, Research Support, Non-U.S. Gov't",
     "date": "2026-07-01",
     "summary": "To improve functional recovery after spinal cord injury (SCI), interventions involving locomotor training and electrical stimulation have been explored. However, current interventions may not be optimal. This study combined transcutaneous spinal cord stimulation (tSCS) with functional electrical stimulation (FES)-assisted arm-and-leg (A&L) cycling to assess changes in motor function after incomplete and motor-complete SCI. Four participants, two with incomplete SCI (Participants 1 and 2) and two with complete SCI (Participants 3 and 4), were enrolled. Participants underwent simultaneous tSCS over the cervical and lumbar enlargements and FES-assisted A&L cycling for 1 hour/day, 5 days/week for 60 sessions (motor-incomplete) or 240 sessions (motor-complete). Sensorimotor changes were assessed using cycling outputs, International Standards for Neurological Classification of Spinal Cord…",
     "score": 36,
@@ -12213,6 +12105,55 @@
     "eligible": true,
     "why": "Surfaced for hand & arm function and brain-computer interface, cervical-level.",
     "firstSeen": "2026-12-04",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "PMID43255826",
+    "kind": "paper",
+    "title": "Short-term effects of transcutaneous spinal cord stimulation on seated resting blood pressure in people with hypotension after spinal cord injury.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255826/",
+    "doi": "10.1177/2689288X261508970",
+    "journal": "Neurotrauma reports",
+    "authors": [
+     "Sutor TW",
+     "Goldsmith JA",
+     "Weir JP",
+     "Harel NY"
+    ],
+    "authorLine": "Sutor TW, Goldsmith JA, Weir JP et al.",
+    "pubType": "Journal Article",
+    "date": "2026-12-17",
+    "summary": "Transcutaneous spinal cord stimulation (TSCS) demonstrates potential to normalize systolic blood pressure (SBP) in people with hypotension after spinal cord injury (SCI) above the T4 level in a limited number of studies. However, most studies have not compared multiple cathode electrode sites to determine optimal sites for normalizing hypotension without unwanted side effects. We assessed beat-by-beat SBP in participants with SCI and resting hypotension at baseline (BL) without TSCS, and continuously while TSCS amplitude was increased incrementally at different cathode sites spanning from T6 to L2. Eight participants with chronic (>1 year) SCI and resting hypotension completed 61 total sessions. A linear mixed model showed that across all cathode sites, SBP increased significantly from BL (91 &#xb1; 4 mmHg to 102 &#xb1; 4 mmHg, F = 11.1, p < 0.001). The TSCS amplitude which yielded the…",
+    "score": 33,
+    "tags": [
+     "Spinal cord stimulation",
+     "Autonomic / blood pressure / bladder / bowel",
+     "Chronic injury"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "transcutaneous spinal",
+       "spinal cord stimulation",
+       "scs"
+      ]
+     },
+     {
+      "key": "auto",
+      "label": "Autonomic / blood pressure / bladder / bowel",
+      "matched": [
+       "blood pressure"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation and autonomic / blood pressure / bladder / bowel, chronic.",
+    "firstSeen": "2026-12-30",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -12933,6 +12874,53 @@
     "exploredNote": null
    },
    {
+    "id": "PMID43258006",
+    "kind": "paper",
+    "title": "Limb state accounts for differences between motor imagery and action in the motor cortex.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258006/",
+    "doi": "10.1073/pnas.2613739124",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "authors": [
+     "Johnson SN",
+     "Rybář M",
+     "Greenspon CM",
+     "Moore DD"
+    ],
+    "authorLine": "Johnson SN, Rybář M, Greenspon CM et al.",
+    "pubType": "Journal Article",
+    "date": "2027-01-05",
+    "summary": "The motor cortex is involved not only in movement execution but also in motor imagery, a process leveraged by decoding algorithms for brain-computer interface (BCI) applications in individuals with severe motor impairments. Previous work has shown that population activity during execution and imagery occupies partially overlapping regions of neural state space while also engaging distinct subspaces unique to each motor state, suggesting that decoders trained in one condition may not generalize to the other. In this study, we directly test whether limb state can account for representational differences between action and motor imagery. We studied two individuals with incomplete spinal-cord injuries and partial residual proximal arm function performing a center-out reaching task in three conditions: motor imagery, active execution, and passive movement. We found that decoders trained on…",
+    "score": 28,
+    "tags": [
+     "Hand & arm function",
+     "Brain-computer interface"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "hand",
+      "label": "Hand & arm function",
+      "matched": [
+       "arm function"
+      ]
+     },
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain-computer interface",
+       "bci"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for hand & arm function and brain-computer interface.",
+    "firstSeen": "2026-12-31",
+    "isNew": true,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "PMID43067478",
     "kind": "paper",
     "title": "Intrasegmental and propriospinal phrenic circuit interneurons in intact CNS and following cervical spinal cord injury.",
@@ -12959,7 +12947,7 @@
     "eligible": true,
     "why": "Surfaced for cervical-level.",
     "firstSeen": "2026-12-30",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -13392,45 +13380,6 @@
     "eligible": true,
     "why": "Surfaced for cervical-level.",
     "firstSeen": "2026-12-02",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "PMID43043802",
-    "kind": "paper",
-    "title": "Chicken Bone-induced Esophageal Perforation in a Child Presenting with Extensive Cervico-Thoracic Prevertebral Abscess and Sepsis: A Rare Case Report.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43043802/",
-    "doi": "10.4103/aam.aam_721_26",
-    "journal": "Annals of African medicine",
-    "authors": [
-     "Patil R",
-     "Singh V",
-     "Jadhav P",
-     "Vaje D"
-    ],
-    "authorLine": "Patil R, Singh V, Jadhav P et al.",
-    "pubType": "Journal Article",
-    "date": "2026-11-16",
-    "summary": "Esophageal perforation following foreign body ingestion is an uncommon but potentially life-threatening condition in children, particularly when diagnosis is delayed. Sharp foreign bodies such as chicken bones may result in deep tissue injury, abscess formation, mediastinitis, and sepsis. We report the case of an 8-year-old boy who presented with throat pain, cough, vomiting, and epigastric pain following accidental ingestion of a chicken bone. Contrast-enhanced computed tomography and magnetic resonance imaging revealed an extensive cervico-thoracic prevertebral abscess extending from C2 to T6 with multiple air pockets and a retained foreign body at the T5-T6 level, suggestive of esophageal perforation. The patient underwent emergency right posterolateral thoracotomy with drainage of the abscess and removal of the impacted chicken bone. Intraoperative flexible esophagoscopy demonstrated…",
-    "score": 24,
-    "tags": [
-     "Breathing & diaphragm",
-     "Cervical / tetraplegia"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "resp",
-      "label": "Breathing & diaphragm",
-      "matched": [
-       "cough"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for breathing & diaphragm, cervical-level.",
-    "firstSeen": "2026-11-18",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -13993,6 +13942,45 @@
     "exploredNote": null
    },
    {
+    "id": "PMID43043802",
+    "kind": "paper",
+    "title": "Chicken Bone-induced Esophageal Perforation in a Child Presenting with Extensive Cervico-Thoracic Prevertebral Abscess and Sepsis: A Rare Case Report.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43043802/",
+    "doi": "10.4103/aam.aam_721_26",
+    "journal": "Annals of African medicine",
+    "authors": [
+     "Patil R",
+     "Singh V",
+     "Jadhav P",
+     "Vaje D"
+    ],
+    "authorLine": "Patil R, Singh V, Jadhav P et al.",
+    "pubType": "Journal Article",
+    "date": "2026-11-16",
+    "summary": "Esophageal perforation following foreign body ingestion is an uncommon but potentially life-threatening condition in children, particularly when diagnosis is delayed. Sharp foreign bodies such as chicken bones may result in deep tissue injury, abscess formation, mediastinitis, and sepsis. We report the case of an 8-year-old boy who presented with throat pain, cough, vomiting, and epigastric pain following accidental ingestion of a chicken bone. Contrast-enhanced computed tomography and magnetic resonance imaging revealed an extensive cervico-thoracic prevertebral abscess extending from C2 to T6 with multiple air pockets and a retained foreign body at the T5-T6 level, suggestive of esophageal perforation. The patient underwent emergency right posterolateral thoracotomy with drainage of the abscess and removal of the impacted chicken bone. Intraoperative flexible esophagoscopy demonstrated…",
+    "score": 20,
+    "tags": [
+     "Breathing & diaphragm",
+     "Cervical / tetraplegia"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "resp",
+      "label": "Breathing & diaphragm",
+      "matched": [
+       "cough"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for breathing & diaphragm, cervical-level.",
+    "firstSeen": "2026-11-18",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "PMID43076628",
     "kind": "paper",
     "title": "Treatment of the Ambulatory Child With Cerebral Palsy: Identifying, Understanding, and Managing Lower Extremity Deformities.",
@@ -14407,7 +14395,7 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-12-30",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -14729,37 +14717,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-w92ekz",
-    "kind": "news",
-    "title": "Neuralink Participant Plays GTA VI With Brain Implant Alone",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYzI5WUpWRENWUjBqczZPMjZNc0dGUHUxRzBWMnc1em9qZVJPRHlwSEFPczRyVkpSVlBuQnc3Mm9WWmI2NmFrRm9DT3NhU292UFdfNjJIMkFFSUJKbkxER1hGQl9HakttbFlnM0swU2h6YU50X2tiV1lnMVYtamdjdnM5SGpocFJCOVhhNjdMcEx6QVJDcS1ORDNn?oc=5",
-    "outlet": "BASENOR",
-    "topic": "Company watch",
-    "summary": "Neuralink Participant Plays GTA VI With Brain Implant Alone BASENOR",
-    "date": "2026-11-20",
-    "score": 18,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-13",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-a0l57e",
     "kind": "news",
     "title": "Neuralink Trial Participant Plays GTA 6 Through His Brain Implant",
@@ -14879,6 +14836,37 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-11-26",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-w92ekz",
+    "kind": "news",
+    "title": "Neuralink Participant Plays GTA VI With Brain Implant Alone",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYzI5WUpWRENWUjBqczZPMjZNc0dGUHUxRzBWMnc1em9qZVJPRHlwSEFPczRyVkpSVlBuQnc3Mm9WWmI2NmFrRm9DT3NhU292UFdfNjJIMkFFSUJKbkxER1hGQl9HakttbFlnM0swU2h6YU50X2tiV1lnMVYtamdjdnM5SGpocFJCOVhhNjdMcEx6QVJDcS1ORDNn?oc=5",
+    "outlet": "BASENOR",
+    "topic": "Company watch",
+    "summary": "Neuralink Participant Plays GTA VI With Brain Implant Alone BASENOR",
+    "date": "2026-11-20",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-12-13",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15096,6 +15084,37 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-12-19",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-dqusqn",
+    "kind": "news",
+    "title": "Neuralink Wins FDA Approval for LINK, Its First Pivotal BCI Trial",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODZMNEM3cnN0Q2d0RTczRkFickw4cXhXQnNBYXpsbk4zR0NMaHNkbzRVMUhZQVhHclQ2cU1vdF9zX0RqRVotQkxqMkdyaldsVElzdXYxYndmWmgzLXBnbUtJVVhZYy00bFpWRXFLWG9jaUYydHZ2TkMtTHpDUENmR1VRSUZwZUdOSDhDNzk5Y0RyUlB1SFVqd1FFWGZKT282?oc=5",
+    "outlet": "BASENOR",
+    "topic": "Company watch",
+    "summary": "Neuralink Wins FDA Approval for LINK, Its First Pivotal BCI Trial BASENOR",
+    "date": "2026-11-25",
+    "score": 18,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "bci"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-12-14",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15504,36 +15523,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-15eni5j",
-    "kind": "news",
-    "title": "FDA Approves BIOTRONIK Neuro's Prospera® RM+, a Spinal Cord Stimulator (SCS) with Automatic Daily Activity Monitoring",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR0hJZC1jbjFSV25kUXppQnYxaEluWEtuUVZIR0tMRDJfSUI1X3lESFZSWDlsX1NCSjV2SFd3ZTRUYjNZQWdXUjZrUUxxcWUtMlRVREVaS0RYd0l0bC1NRE8xRTg2aWhNMTJkemc5Q2tHNTRfNTlEV09RVmd2OEY1TGtya2FGeFRLWGVDeV83THpPVFZvNG0wWUVaUzMwbGxIbDFoRW1tXzRub0xkc3hrd0F6T0s0T2J3b3ZOWFlWQW9QTS1SMGtHdFpTd1Q5UndIUml6bTNTTQ?oc=5",
-    "outlet": "Orthopedics This Week",
-    "topic": "Regulatory",
-    "summary": "FDA Approves BIOTRONIK Neuro's Prospera® RM+, a Spinal Cord Stimulator (SCS) with Automatic Daily Activity Monitoring Orthopedics This Week",
-    "date": "2026-12-29",
-    "score": 18,
-    "tags": [
-     "Spinal cord stimulation"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "scs"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation.",
-    "firstSeen": "2026-12-30",
-    "isNew": true,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-23ank8",
     "kind": "news",
     "title": "Neuralink Wins FDA Clearance for Pivotal Trial, Implantable Brain-Computer Interface Nears Market Filing",
@@ -15596,14 +15585,14 @@
     "exploredNote": null
    },
    {
-    "id": "news-dqusqn",
+    "id": "news-1vmb8bg",
     "kind": "news",
-    "title": "Neuralink Wins FDA Approval for LINK, Its First Pivotal BCI Trial",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODZMNEM3cnN0Q2d0RTczRkFickw4cXhXQnNBYXpsbk4zR0NMaHNkbzRVMUhZQVhHclQ2cU1vdF9zX0RqRVotQkxqMkdyaldsVElzdXYxYndmWmgzLXBnbUtJVVhZYy00bFpWRXFLWG9jaUYydHZ2TkMtTHpDUENmR1VRSUZwZUdOSDhDNzk5Y0RyUlB1SFVqd1FFWGZKT282?oc=5",
-    "outlet": "BASENOR",
+    "title": "Neuralink Wins FDA Nod for First U.S. Pivotal Brain Implant Trial, but China's NEO Is Already Selling",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fVm42RXJoOVhjUmN6anFhM2tHU081cVl3MnE0bF9aVGR5NW1MclRNNlZPaG1KRVIzS3ZhbF81YmZoWGt1alRkYVd0Nnl1S0lpQk96YllhbW45NDdoODBLVjVvRmhheVVfUTQ0elZZZlMyVUE0a3c?oc=5",
+    "outlet": "BigGo Finance",
     "topic": "Regulatory",
-    "summary": "Neuralink Wins FDA Approval for LINK, Its First Pivotal BCI Trial BASENOR",
-    "date": "2026-11-25",
+    "summary": "Neuralink Wins FDA Nod for First U.S. Pivotal Brain Implant Trial, but China's NEO Is Already Selling BigGo Finance",
+    "date": "2026-11-26",
     "score": 18,
     "tags": [
      "Brain-computer interface",
@@ -15615,13 +15604,13 @@
       "key": "bci",
       "label": "Brain-computer interface",
       "matched": [
-       "bci"
+       "brain implant"
       ]
      }
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-14",
+    "firstSeen": "2026-11-26",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15724,9 +15713,9 @@
       "date": "2026-12-03"
      },
      {
-      "title": "Community rallies around Gilbert crash victim - Lexington County Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc05qeTVqR1RRbzcteGJzQUQweE9zeHFUeERUd0dWUjQ1cEtKdjd4NFJSSUtIdDg2X01OcDRKWG9YU1hKd0RoV3Vyd3dtTUVDbzVEUVAwZEVvdzFObzFhUWFqSUVQV2laVndQVDJMYVFNV1A5YXVwVURXTkRKaGNKOXJmcVpNenQ1dWRyV0FDTE5RUVVUekUyRDR5MA?oc=5",
-      "date": "2026-12-28"
+      "title": "Free Atlanta rehabilitation clinic gives uninsured Georgians a chance to recover after devastating injuries - 11Alive.com",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNeTB3LUdmNXpOM3p6dFg4Zk9pUG1FS1NRTXQtZTgzaFJja19tX1ZCVDlGNTdUWGJxZlQxaW9iRnkzQjU5R05IQ2JwZDFqSjYyUkIxaGgtV205SU5ETWNLNjdmMDZheHRUbS1VV0hGN0Q1ME5GWVl1NlJRRmxKUDIyc05fVlRiZXRZZ0E2LTgyRm00THF2ek44dExvSUExSlVSNmtYeGk0dWxyMzF1MHExYjlGczZiZ1VIREZRTjN5TnJ3NDdpZU5aSEZFQldEWTBvRVFLVFVuRzlxMU1zWlNuTkROSElxRkREaEpXQ05XWmx0LXh5R3Y1Wm8xdG5DVTNsQ1BlYjkwTXRDVUh0ZUtXUTVVdmJmVktsNG1z?oc=5",
+      "date": "2026-11-20"
      }
     ],
     "date": null,
@@ -15874,14 +15863,14 @@
       "date": "2026-10-06"
      },
      {
-      "title": "Sofia Bacolas ’28: Undergraduate Research Assistant - Bowdoin College",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOXo5akJLVW9hZnZkbldqVmJEeUdVT1pXbXVCQ2lxYVFfSXNGMEE4U2VCclAwdEk2WmdEVUFzeTg0X3F3MGoybWxnQ3JWM2Jid1Q0ZUNKY3pyVTBMNTVwTHRKNkZLZmlKb01xZTRNMjV2N25pUmhUMGZkUlNYSVd1U0lIOWZQWWJUU245Ri1IbVlmemEtYzJEbi1n?oc=5",
-      "date": "2026-10-02"
-     },
-     {
       "title": "From Thought to Movement: Ph.D. Student Advances Technology for Spinal Cord Injury - University of Miami",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTFVOOXM1TXM4SHB3TGNSUzdwTVNCU3FCQ3RDLWNacWUwZ21YUEw4NmxUNFdNN0U2eXlsenJxUURkUllSX0RKY05FT2FGTUJWUmlnOHoxRWNnQzZ6UjFUeUlPbHhEd3lvTUp1N2FYdC1kdlRvczRrYktYLXJPc3REZWFBRQ?oc=5",
       "date": "2026-11-02"
+     },
+     {
+      "title": "Laila Ali makes history with Greatest Sports Legends Dinner honor 40 years after iconic father - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOVM5Nmo5ZXJ3MEFMRVRiMjZ3cFpPSjRPaFFjZ29YWVlFNnRIaG9odk0wdUJhOGVJbUFLRFZrc3ZrQ0JkNVM1dDl4XzN4Qjc2U0s5blhSSEtaaFVoaEJvVWhGQllWeW16UV9MZFlBbjBWYURfblRvZXpwNVRYMWlwdUE5R1lwUE02X0tHTjJ3V2t3VDBQNW5oN0pSVExJS1hLdmNCNlZQNEhtWU1ITFFiYVRYSWI3M1kycndvNi1Fc0lYNTBGRVRCLTVuem4?oc=5",
+      "date": "2026-10-03"
      }
     ],
     "date": null,
