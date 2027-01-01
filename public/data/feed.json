@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T17:42:55.527Z",
- "date": "2026-12-31",
+ "generatedAt": "2027-01-01T17:56:53.010Z",
+ "date": "2027-01-01",
  "profile": {
   "displayName": "",
   "siteTitle": "SCI Research Desk",
@@ -18,8 +18,7 @@
    "score": 68
   },
   "lines": [
-   "No new open studies since yesterday.",
-   "1 new paper."
+   "No new open studies since yesterday."
   ],
   "closingSoon": [
    {
@@ -33,9 +32,9 @@
     "completionDate": "2026-03"
    },
    {
-    "id": "NCT05157282",
-    "title": "Spinal Cord Stimulation for Functional Recovery in Humans With Tetraplegia",
-    "completionDate": "2027-02-01"
+    "id": "NCT05191121",
+    "title": "Improving Upper Extremity Function and Trunk Stability After Cervical Spinal Cord Injury (SCI)",
+    "completionDate": "2027-06"
    }
   ],
   "counts": {
@@ -43,7 +42,7 @@
    "newOpenTrials": 0,
    "ageBlocked": 45,
    "papers": 60,
-   "newPapers": 1,
+   "newPapers": 0,
    "news": 45,
    "newNews": 0,
    "centers": 12,
@@ -2010,94 +2009,6 @@
     "exploredNote": null
    },
    {
-    "id": "NCT05157282",
-    "kind": "trial",
-    "title": "Spinal Cord Stimulation for Functional Recovery in Humans With Tetraplegia",
-    "officialTitle": "Spinal Cord Stimulation for Functional Recovery in Humans With Tetraplegia",
-    "url": "https://clinicaltrials.gov/study/NCT05157282",
-    "summary": "In support of the long-term goal of developing new strategies to increase limb function after SCI, the objectives of this proposal are to: 1) Examine the behavioral and physiological effects of TESS on upper-limb muscles after cervical SCI; and 2) Maximize the recovery of reaching and grasping potential by using tailored TESS in a task-specific manner with motor training. Veterans with cervical spinal injuries and healthy volunteers will be recruited for this study.",
-    "conditions": [
-     "Spinal Cord Injury"
-    ],
-    "interventions": [
-     "DEVICE: TESS",
-     "OTHER: Training",
-     "OTHER: Motor Task",
-     "DEVICE: sham-TESS"
-    ],
-    "sponsor": "VA Office of Research and Development",
-    "status": "RECRUITING",
-    "phase": "NA",
-    "studyType": "INTERVENTIONAL",
-    "enrollment": 86,
-    "minAge": 18,
-    "maxAge": 70,
-    "stdAges": [
-     "ADULT",
-     "OLDER_ADULT"
-    ],
-    "sex": "ALL",
-    "date": "2026-11-17",
-    "startDate": "2023-01-25",
-    "completionDate": "2027-02-01",
-    "locations": [
-     {
-      "facility": "Shirley Ryan AbilityLab",
-      "city": "Chicago",
-      "state": "Illinois",
-      "country": "United States",
-      "status": "RECRUITING"
-     },
-     {
-      "facility": "Edward Hines Jr. VA Hospital, Hines, IL",
-      "city": "Hines",
-      "state": "Illinois",
-      "country": "United States",
-      "status": "RECRUITING"
-     }
-    ],
-    "countries": [
-     "United States"
-    ],
-    "contact": {
-     "name": "Monica A Perez, PhD",
-     "email": "mperez04@sralab.org",
-     "phone": "(312) 238-2886"
-    },
-    "eligibilityText": "Inclusion Criteria: Inclusion criteria for SCI: * Male and female Veterans between 18-70 years * Chronic SCI (1 year of injury) * Cervical injury at C8 or above - damage between cervical spinal segments will be confirmed using MRI \\[preliminary data (Benavides et al., 2020) and analysis of MRIs in \\~100 participants with cervical SCI confirm that the investigators can meet our recruitment goals. Note that most SCI in humans damage several spinal cord segments * Verification of damage to cervical spinal segments will ensure that TESS electrodes will target the injured spinal cord (Benavides et al., 2020) * Intact or impaired, but not absent, innervations in dermatomes C6, C7 and C8 during light touch and pin prick stimulus using the International Standards for Neurological Classification of Spinal Cord Injury (ISNCSCI) sensory scores as tested before in our studies (Bunday and Perez, 2012; Bunday et al., 2018; Benavides et al., 2020; Jo and Perez, 2020) * Able to produce a visible power grip with one hand * Can score a minimum of two (2) in the cylindrical grasp the \"Prehension Ability\" GRASSP * This criterion was selected to ensure that hand impairment will not interfere with the ability to perform training and the proposed tests Inclusion criteria for controls: * Males and females (18-70 years) * Right-handed * Able to complete grasping Exclusion Criteria: Exclusion criteria for SCI and control subjects: * Uncontrolled medical problems including pulmonary, cardiovascular or orthopedic disease * Any debilitating disease prior to the SCI that caused exercise intolerance * Premorbid, ongoing major depression or psychosis, altered cognitive status * History of head injury or concussion, skull fractures (or any skull deficit), unexplained headaches in the last 6 months, or stroke * Pacemaker * Metal plate in skull * History of seizures * Receiving drugs acting primarily on the central nervous system, which lower the seizure threshold, such as antipsychotic drugs (chlorp",
-    "score": 54,
-    "tags": [
-     "Hand & arm function",
-     "Spinal cord stimulation",
-     "Cervical / tetraplegia",
-     "Chronic injury",
-     "Age OK (cap 70)"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "hand",
-      "label": "Hand & arm function",
-      "matched": [
-       "grasp"
-      ]
-     },
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "spinal cord stimulation"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for hand & arm function and spinal cord stimulation, cervical-level, chronic.",
-    "firstSeen": "2026-07-28",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "NCT07640711",
     "kind": "trial",
     "title": "Innovative Brain-Computer Interface for People With Spinal Cord Injury",
@@ -3623,6 +3534,94 @@
     ],
     "eligible": true,
     "why": "Surfaced for breathing & diaphragm, cervical-level, chronic.",
+    "firstSeen": "2026-07-28",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "NCT05157282",
+    "kind": "trial",
+    "title": "Spinal Cord Stimulation for Functional Recovery in Humans With Tetraplegia",
+    "officialTitle": "Spinal Cord Stimulation for Functional Recovery in Humans With Tetraplegia",
+    "url": "https://clinicaltrials.gov/study/NCT05157282",
+    "summary": "In support of the long-term goal of developing new strategies to increase limb function after SCI, the objectives of this proposal are to: 1) Examine the behavioral and physiological effects of TESS on upper-limb muscles after cervical SCI; and 2) Maximize the recovery of reaching and grasping potential by using tailored TESS in a task-specific manner with motor training. Veterans with cervical spinal injuries and healthy volunteers will be recruited for this study.",
+    "conditions": [
+     "Spinal Cord Injury"
+    ],
+    "interventions": [
+     "DEVICE: TESS",
+     "OTHER: Training",
+     "OTHER: Motor Task",
+     "DEVICE: sham-TESS"
+    ],
+    "sponsor": "VA Office of Research and Development",
+    "status": "RECRUITING",
+    "phase": "NA",
+    "studyType": "INTERVENTIONAL",
+    "enrollment": 86,
+    "minAge": 18,
+    "maxAge": 70,
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "sex": "ALL",
+    "date": "2026-11-17",
+    "startDate": "2023-01-25",
+    "completionDate": "2027-02-01",
+    "locations": [
+     {
+      "facility": "Shirley Ryan AbilityLab",
+      "city": "Chicago",
+      "state": "Illinois",
+      "country": "United States",
+      "status": "RECRUITING"
+     },
+     {
+      "facility": "Edward Hines Jr. VA Hospital, Hines, IL",
+      "city": "Hines",
+      "state": "Illinois",
+      "country": "United States",
+      "status": "RECRUITING"
+     }
+    ],
+    "countries": [
+     "United States"
+    ],
+    "contact": {
+     "name": "Monica A Perez, PhD",
+     "email": "mperez04@sralab.org",
+     "phone": "(312) 238-2886"
+    },
+    "eligibilityText": "Inclusion Criteria: Inclusion criteria for SCI: * Male and female Veterans between 18-70 years * Chronic SCI (1 year of injury) * Cervical injury at C8 or above - damage between cervical spinal segments will be confirmed using MRI \\[preliminary data (Benavides et al., 2020) and analysis of MRIs in \\~100 participants with cervical SCI confirm that the investigators can meet our recruitment goals. Note that most SCI in humans damage several spinal cord segments * Verification of damage to cervical spinal segments will ensure that TESS electrodes will target the injured spinal cord (Benavides et al., 2020) * Intact or impaired, but not absent, innervations in dermatomes C6, C7 and C8 during light touch and pin prick stimulus using the International Standards for Neurological Classification of Spinal Cord Injury (ISNCSCI) sensory scores as tested before in our studies (Bunday and Perez, 2012; Bunday et al., 2018; Benavides et al., 2020; Jo and Perez, 2020) * Able to produce a visible power grip with one hand * Can score a minimum of two (2) in the cylindrical grasp the \"Prehension Ability\" GRASSP * This criterion was selected to ensure that hand impairment will not interfere with the ability to perform training and the proposed tests Inclusion criteria for controls: * Males and females (18-70 years) * Right-handed * Able to complete grasping Exclusion Criteria: Exclusion criteria for SCI and control subjects: * Uncontrolled medical problems including pulmonary, cardiovascular or orthopedic disease * Any debilitating disease prior to the SCI that caused exercise intolerance * Premorbid, ongoing major depression or psychosis, altered cognitive status * History of head injury or concussion, skull fractures (or any skull deficit), unexplained headaches in the last 6 months, or stroke * Pacemaker * Metal plate in skull * History of seizures * Receiving drugs acting primarily on the central nervous system, which lower the seizure threshold, such as antipsychotic drugs (chlorp",
+    "score": 50,
+    "tags": [
+     "Hand & arm function",
+     "Spinal cord stimulation",
+     "Cervical / tetraplegia",
+     "Chronic injury",
+     "Age OK (cap 70)"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "hand",
+      "label": "Hand & arm function",
+      "matched": [
+       "grasp"
+      ]
+     },
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "spinal cord stimulation"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for hand & arm function and spinal cord stimulation, cervical-level, chronic.",
     "firstSeen": "2026-07-28",
     "isNew": false,
     "explored": false,
@@ -11683,7 +11682,7 @@
     "pubType": "Journal Article",
     "date": "2026-12-18",
     "summary": "Objective. Brain computer interface (BCI)-triggered transcutaneous electrical spinal cord stimulation (TESCS) may enable individuals with spinal cord injury (SCI) who cannot perform volitional movements to gain similar neurological benefits as those who can. This study explored the feasibility of a motor imagery (MI)-based BCI to control TESCS and examined its neurophysiological effects on the corticospinal pathway in people without neurological impairment. Approach. Thirty-three participants completed sessions involving BCI-controlled TESCS (BCI-TESCS), TESCS alone (TESCS), and a no-stimulation control (noTESCS). A subset (= 15) also completed BCI without stimulation (BCI-noTESCS). TESCS was triggered in real time using event-related desynchronisation over the contralateral motor cortex (C3). Participants received a total of 2 min 30 s of stimulation in the TESCS condition, while…",
-    "score": 48,
+    "score": 44,
     "tags": [
      "Spinal cord stimulation",
      "Brain-computer interface",
@@ -12318,6 +12317,47 @@
     "exploredNote": null
    },
    {
+    "id": "PMID43179264",
+    "kind": "paper",
+    "title": "Evidence-Based Clinical Practice Guidelines on Epidural Stimulation for Chronic Pain: A Consensus Report From a Multispecialty Working Group From the North American Neuromodulation Society.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179264/",
+    "doi": "10.1016/j.neurom.2026.08.009",
+    "journal": "Neuromodulation : journal of the International Neuromodulation Society",
+    "authors": [
+     "Hunt C",
+     "Elmofty DH",
+     "Ali RP",
+     "Anitescu M"
+    ],
+    "authorLine": "Hunt C, Elmofty DH, Ali RP et al.",
+    "pubType": "Journal Article, Consensus Statement, Practice Guideline, Review",
+    "date": "2027-01-01",
+    "summary": "Epidural neuromodulation platforms include spinal cord stimulation (SCS) and dorsal root ganglion (DRG) stimulation. Condition-specific approvals exist for adult patients across both platforms, with expanding indications that lack a comprehensive analysis of the clinical data. We conducted a comprehensive evidence appraisal of SCS and DRG stimulation for indication-specific chronic pain conditions and generated stratified recommendations informed by the quality, strength, and certainty of the evidence. The North American Neuromodulation Society convened an Epidural Stimulation Guideline Development Group consisting of a multidisciplinary expert panel from its membership, with conflict-of-interest governance and oversight from the Guidelines Oversight Committee. A systematic literature search of Ovid MEDLINE, Embase, Cochrane CENTRAL, and Scopus was conducted through July 1, 2025.…",
+    "score": 32,
+    "tags": [
+     "Spinal cord stimulation",
+     "Chronic injury"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "epidural stimulation",
+       "spinal cord stimulation",
+       "neuromodulation"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation, chronic.",
+    "firstSeen": "2026-12-14",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "PMID43231944",
     "kind": "paper",
     "title": "The Effects of Transcutaneous Spinal Cord Stimulation on Proprioception in Neurologically Intact Individuals.",
@@ -12559,102 +12599,6 @@
     "eligible": true,
     "why": "Surfaced for drug / pharmacological recovery, cervical-level.",
     "firstSeen": "2026-12-08",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "PMID43045654",
-    "kind": "paper",
-    "title": "Linalool suppresses endoplasmic reticulum stress to prevent A1-like astrocyte polarization in degenerative cervical myelopathy.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43045654/",
-    "doi": "10.4103/NRR.NRRONLINE-D-26-00771",
-    "journal": "Neural regeneration research",
-    "authors": [
-     "Xiao Y",
-     "Wang Y",
-     "Liu M",
-     "Huang Z"
-    ],
-    "authorLine": "Xiao Y, Wang Y, Liu M et al.",
-    "pubType": "Journal Article",
-    "date": "2026-11-17",
-    "summary": "Chronic neuroinflammation driven by astrocytic reactivity contributes to the progression of degenerative cervical myelopathy, yet effective pharmacological strategies targeting astrocyte-mediated injury remain limited. This study explored the therapeutic potential of the natural monoterpene linalool in degenerative cervical myelopathy and investigated its underlying mechanisms. Linalool markedly suppressed inflammatory activation of astrocytes, reduced the expression of A1-associated markers, and attenuated astrocyte-mediated neuronal apoptosis. Transcriptomic and molecular analyses revealed that differentially expressed genes between ACM-stimulated and linalool-treated astrocytes were enriched in inflammatory pathways, particularly the NOD-like receptor signaling pathway. Subsequent validation demonstrated that linalool inhibited NLR family pyrin domain containing 3 inflammasome…",
-    "score": 30,
-    "tags": [
-     "Drug / pharmacological recovery",
-     "Cervical / tetraplegia",
-     "Chronic injury"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "drug",
-      "label": "Drug / pharmacological recovery",
-      "matched": [
-       "pharmacological"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for drug / pharmacological recovery, cervical-level, chronic.",
-    "firstSeen": "2026-11-18",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "PMID43096114",
-    "kind": "paper",
-    "title": "Maladaptive Proprioceptive Plasticity After Spinal Cord Injury: Mechanisms, Functional Consequences, and Therapeutic Targets.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43096114/",
-    "doi": "10.31083/JIN55991",
-    "journal": "Journal of integrative neuroscience",
-    "authors": [
-     "Pal A",
-     "Rajavong J",
-     "Ross JD",
-     "Koma GT"
-    ],
-    "authorLine": "Pal A, Rajavong J, Ross JD et al.",
-    "pubType": "Journal Article, Review",
-    "date": "2026-11-17",
-    "summary": "Spinal cord injury (SCI) produces immediate motor and sensory deficits and chronic secondary complications that diminish quality of life. Spasticity, characterized by altered sensorimotor control and manifesting as velocity-dependent hypertonia, clonus, and involuntary muscle spasms, affects 70-80% of individuals with SCI. Although classically attributed to lost supraspinal control, current evidence indicates that maladaptive plasticity within the proprioceptive sensory system is a major contributor to post-SCI spasticity and impaired motor recovery, acting through interacting structural, synaptic, ionic, and circuit-level mechanisms below the lesion. In this review we detail how group Ia and Ib afferents undergo pathological transformation after SCI: aberrant sprouting into denervated regions, synaptic hyperexcitability via calcium-permeable AMPA receptors (CP-AMPARs) and persistent…",
-    "score": 30,
-    "tags": [
-     "Activity-based rehab & exoskeleton",
-     "Drug / pharmacological recovery",
-     "Neuropathic pain & spasticity",
-     "Chronic injury"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "rehab",
-      "label": "Activity-based rehab & exoskeleton",
-      "matched": [
-       "fes"
-      ]
-     },
-     {
-      "key": "drug",
-      "label": "Drug / pharmacological recovery",
-      "matched": [
-       "motor recovery"
-      ]
-     },
-     {
-      "key": "pain",
-      "label": "Neuropathic pain & spasticity",
-      "matched": [
-       "spasticity",
-       "spasm"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for activity-based rehab & exoskeleton and drug / pharmacological recovery, chronic.",
-    "firstSeen": "2026-11-26",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -12916,7 +12860,7 @@
     "eligible": true,
     "why": "Surfaced for hand & arm function and brain-computer interface.",
     "firstSeen": "2026-12-31",
-    "isNew": true,
+    "isNew": false,
     "explored": false,
     "exploredNote": null
    },
@@ -13084,6 +13028,46 @@
     "eligible": true,
     "why": "Surfaced for hand & arm function, cervical-level.",
     "firstSeen": "2026-11-26",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "PMID43045654",
+    "kind": "paper",
+    "title": "Linalool suppresses endoplasmic reticulum stress to prevent A1-like astrocyte polarization in degenerative cervical myelopathy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43045654/",
+    "doi": "10.4103/NRR.NRRONLINE-D-26-00771",
+    "journal": "Neural regeneration research",
+    "authors": [
+     "Xiao Y",
+     "Wang Y",
+     "Liu M",
+     "Huang Z"
+    ],
+    "authorLine": "Xiao Y, Wang Y, Liu M et al.",
+    "pubType": "Journal Article",
+    "date": "2026-11-17",
+    "summary": "Chronic neuroinflammation driven by astrocytic reactivity contributes to the progression of degenerative cervical myelopathy, yet effective pharmacological strategies targeting astrocyte-mediated injury remain limited. This study explored the therapeutic potential of the natural monoterpene linalool in degenerative cervical myelopathy and investigated its underlying mechanisms. Linalool markedly suppressed inflammatory activation of astrocytes, reduced the expression of A1-associated markers, and attenuated astrocyte-mediated neuronal apoptosis. Transcriptomic and molecular analyses revealed that differentially expressed genes between ACM-stimulated and linalool-treated astrocytes were enriched in inflammatory pathways, particularly the NOD-like receptor signaling pathway. Subsequent validation demonstrated that linalool inhibited NLR family pyrin domain containing 3 inflammasome…",
+    "score": 26,
+    "tags": [
+     "Drug / pharmacological recovery",
+     "Cervical / tetraplegia",
+     "Chronic injury"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "drug",
+      "label": "Drug / pharmacological recovery",
+      "matched": [
+       "pharmacological"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for drug / pharmacological recovery, cervical-level, chronic.",
+    "firstSeen": "2026-11-18",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -13264,6 +13248,62 @@
     "eligible": true,
     "why": "Surfaced for spinal cord stimulation, cervical-level.",
     "firstSeen": "2026-12-08",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "PMID43096114",
+    "kind": "paper",
+    "title": "Maladaptive Proprioceptive Plasticity After Spinal Cord Injury: Mechanisms, Functional Consequences, and Therapeutic Targets.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43096114/",
+    "doi": "10.31083/JIN55991",
+    "journal": "Journal of integrative neuroscience",
+    "authors": [
+     "Pal A",
+     "Rajavong J",
+     "Ross JD",
+     "Koma GT"
+    ],
+    "authorLine": "Pal A, Rajavong J, Ross JD et al.",
+    "pubType": "Journal Article, Review",
+    "date": "2026-11-17",
+    "summary": "Spinal cord injury (SCI) produces immediate motor and sensory deficits and chronic secondary complications that diminish quality of life. Spasticity, characterized by altered sensorimotor control and manifesting as velocity-dependent hypertonia, clonus, and involuntary muscle spasms, affects 70-80% of individuals with SCI. Although classically attributed to lost supraspinal control, current evidence indicates that maladaptive plasticity within the proprioceptive sensory system is a major contributor to post-SCI spasticity and impaired motor recovery, acting through interacting structural, synaptic, ionic, and circuit-level mechanisms below the lesion. In this review we detail how group Ia and Ib afferents undergo pathological transformation after SCI: aberrant sprouting into denervated regions, synaptic hyperexcitability via calcium-permeable AMPA receptors (CP-AMPARs) and persistent…",
+    "score": 26,
+    "tags": [
+     "Activity-based rehab & exoskeleton",
+     "Drug / pharmacological recovery",
+     "Neuropathic pain & spasticity",
+     "Chronic injury"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "rehab",
+      "label": "Activity-based rehab & exoskeleton",
+      "matched": [
+       "fes"
+      ]
+     },
+     {
+      "key": "drug",
+      "label": "Drug / pharmacological recovery",
+      "matched": [
+       "motor recovery"
+      ]
+     },
+     {
+      "key": "pain",
+      "label": "Neuropathic pain & spasticity",
+      "matched": [
+       "spasticity",
+       "spasm"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for activity-based rehab & exoskeleton and drug / pharmacological recovery, chronic.",
+    "firstSeen": "2026-11-26",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -13473,47 +13513,6 @@
     "eligible": true,
     "why": "Surfaced for hand & arm function and spinal cord stimulation.",
     "firstSeen": "2026-12-24",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
-    "id": "PMID43179264",
-    "kind": "paper",
-    "title": "Evidence-Based Clinical Practice Guidelines on Epidural Stimulation for Chronic Pain: A Consensus Report From a Multispecialty Working Group From the North American Neuromodulation Society.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43179264/",
-    "doi": "10.1016/j.neurom.2026.08.009",
-    "journal": "Neuromodulation : journal of the International Neuromodulation Society",
-    "authors": [
-     "Hunt C",
-     "Elmofty DH",
-     "Ali RP",
-     "Anitescu M"
-    ],
-    "authorLine": "Hunt C, Elmofty DH, Ali RP et al.",
-    "pubType": "Journal Article, Review",
-    "date": "2026-09-05",
-    "summary": "Epidural neuromodulation platforms include spinal cord stimulation (SCS) and dorsal root ganglion (DRG) stimulation. Condition-specific approvals exist for adult patients across both platforms, with expanding indications that lack a comprehensive analysis of the clinical data. We conducted a comprehensive evidence appraisal of SCS and DRG stimulation for indication-specific chronic pain conditions and generated stratified recommendations informed by the quality, strength, and certainty of the evidence. The North American Neuromodulation Society convened an Epidural Stimulation Guideline Development Group consisting of a multidisciplinary expert panel from its membership, with conflict-of-interest governance and oversight from the Guidelines Oversight Committee. A systematic literature search of Ovid MEDLINE, Embase, Cochrane CENTRAL, and Scopus was conducted through July 1, 2025.…",
-    "score": 24,
-    "tags": [
-     "Spinal cord stimulation",
-     "Chronic injury"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "stim",
-      "label": "Spinal cord stimulation",
-      "matched": [
-       "epidural stimulation",
-       "spinal cord stimulation",
-       "neuromodulation"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for spinal cord stimulation, chronic.",
-    "firstSeen": "2026-12-14",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -14306,38 +14305,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-qrgyuo",
-    "kind": "news",
-    "title": "Neuralink Wins First FDA Pivotal Trial for an Intracortical Brain Implant, Says Chandan Lodha",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSR0RwVV9MY19lSVo0YUlpSVN2QmREb19veU4tYkZYZ3lURG9uV1FHbzZhcEE0YmdMUnNJWXp1ajRaa2hneVB0UUtrYXUydm15eUhvcWlJbElibk0?oc=5",
-    "outlet": "BigGo Finance",
-    "topic": "Company watch",
-    "summary": "Neuralink Wins First FDA Pivotal Trial for an Intracortical Brain Implant, Says Chandan Lodha BigGo Finance",
-    "date": "2026-12-18",
-    "score": 24,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant",
-       "intracortical"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-20",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-shyn9v",
     "kind": "news",
     "title": "Neuralink's First Patient Says Brain Implant Is 'Leaps and Bounds' Above Rival Assistive Tech",
@@ -14469,37 +14436,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-1t01uyy",
-    "kind": "news",
-    "title": "Neuralink implants first patient in pivotal ALS brain-computer interface trial",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcDNSVEFQN1NOdW5IUUxMQlVwZjNzVlJEUDM1N25PTHg2eTNrempBV0JCUmFYM2I2QTByLVdMd1kxV1JGZTdpQWF6ZFdlTko1VGxTM296MjVTZk1DR1AtZzYzeWJyRExOeXJOeUdYTFEtNDJSTXBPYTdBdnB3b0NHY3M3dnhEb0NsT2dsRUF2aGxORUZycEVIOHJGU3BPMGxmQzZF?oc=5",
-    "outlet": "CEO Economy",
-    "topic": "Company watch",
-    "summary": "Neuralink implants first patient in pivotal ALS brain-computer interface trial CEO Economy",
-    "date": "2026-12-25",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain-computer interface"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-25",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-q44n06",
     "kind": "news",
     "title": "Neuralink's First LINK Trial Participant Receives Brain Implant",
@@ -14562,18 +14498,49 @@
     "exploredNote": null
    },
    {
-    "id": "news-14rup90",
+    "id": "news-15q226n",
     "kind": "news",
-    "title": "Synchron's BCI Trial Pause and J&J's Monarch Launch Expose the Gap Between Technical Hype and Clinical Evidence",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsaXZtcnF3d0VlQm1JWHhYdUR6dnNpVk1iYV82TjdKeW9iUXRPNVBWOFFEQzNuQ0J1SWJndmNoX2tmdlJwN0ZQMGlNTWhZMFA2ZU1ORzQ2cGdQWVU?oc=5",
+    "title": "Onward Medical to Present Its Spinal Cord Stimulation Technologies at an Investor Conference",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNc0wyOTJzZXdYUElKeVU5RlJoX2N2Q3hXUGNqdmpEN2IzOXlPYjgyaUd1cjdfd2pzX1l1VGhNU0ZOeXdSWnhQcDlmdnF1blNyT0V1YVB6MHN1UDZZS2REeVlRMU01VnBEY2VVS3FUeEtmYlZ5UmtySndVOHNQeWJaOTFqZGVXQV9MdWY5XzFaN3drQnNWN3FyVFZjRHROYjZXaEEzVzBnT0ZJSUpkWXBkNWx2a0c3NTlVN0M1UUJfWVc4RmdHbmVRc3FiVDNtZXhmbVFBSEpjTER4aVRwSjd3eXZVcWI1Zw?oc=5",
+    "outlet": "Idéal Investisseur",
+    "topic": "Company watch",
+    "summary": "Onward Medical to Present Its Spinal Cord Stimulation Technologies at an Investor Conference Idéal Investisseur",
+    "date": "2026-11-26",
+    "score": 20,
+    "tags": [
+     "Spinal cord stimulation",
+     "Watchlist: Onward Medical"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "spinal cord stimulation"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation.",
+    "firstSeen": "2026-11-26",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-qrgyuo",
+    "kind": "news",
+    "title": "Neuralink Wins First FDA Pivotal Trial for an Intracortical Brain Implant, Says Chandan Lodha",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSR0RwVV9MY19lSVo0YUlpSVN2QmREb19veU4tYkZYZ3lURG9uV1FHbzZhcEE0YmdMUnNJWXp1ajRaa2hneVB0UUtrYXUydm15eUhvcWlJbElibk0?oc=5",
     "outlet": "BigGo Finance",
     "topic": "Company watch",
-    "summary": "Synchron's BCI Trial Pause and J&J's Monarch Launch Expose the Gap Between Technical Hype and Clinical Evidence BigGo Finance",
+    "summary": "Neuralink Wins First FDA Pivotal Trial for an Intracortical Brain Implant, Says Chandan Lodha BigGo Finance",
     "date": "2026-12-18",
-    "score": 22,
+    "score": 20,
     "tags": [
      "Brain-computer interface",
-     "Watchlist: Synchron"
+     "Watchlist: Neuralink"
     ],
     "flags": [],
     "matchedPriorities": [
@@ -14581,13 +14548,14 @@
       "key": "bci",
       "label": "Brain-computer interface",
       "matched": [
-       "bci"
+       "brain implant",
+       "intracortical"
       ]
      }
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-19",
+    "firstSeen": "2026-12-20",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15089,13 +15057,13 @@
     "exploredNote": null
    },
    {
-    "id": "news-dqusqn",
+    "id": "news-rjwh1t",
     "kind": "news",
-    "title": "Neuralink Wins FDA Approval for LINK, Its First Pivotal BCI Trial",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODZMNEM3cnN0Q2d0RTczRkFickw4cXhXQnNBYXpsbk4zR0NMaHNkbzRVMUhZQVhHclQ2cU1vdF9zX0RqRVotQkxqMkdyaldsVElzdXYxYndmWmgzLXBnbUtJVVhZYy00bFpWRXFLWG9jaUYydHZ2TkMtTHpDUENmR1VRSUZwZUdOSDhDNzk5Y0RyUlB1SFVqd1FFWGZKT282?oc=5",
-    "outlet": "BASENOR",
+    "title": "Neuralink Says FDA Cleared Its First Pivotal Brain Implant Trial",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXhBenQyQXg3NVo4RVFGdVdSSnhxSV83SnFSdWNZNENuV0M1UzVtUHJsaGJNc2xuRnBLZlVNcmpxTjF0MTFHam5qTzVFMEdTbXBnV3oxYUczYUNrcTZfVVZaU2ZONDZjcDZXb05rMGJtU1BEUnc1VmZKYmszZ01jSUthR0RfZ0NNN3lMUjlB?oc=5",
+    "outlet": "Tesla North",
     "topic": "Company watch",
-    "summary": "Neuralink Wins FDA Approval for LINK, Its First Pivotal BCI Trial BASENOR",
+    "summary": "Neuralink Says FDA Cleared Its First Pivotal Brain Implant Trial Tesla North",
     "date": "2026-11-25",
     "score": 18,
     "tags": [
@@ -15108,13 +15076,13 @@
       "key": "bci",
       "label": "Brain-computer interface",
       "matched": [
-       "bci"
+       "brain implant"
       ]
      }
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-14",
+    "firstSeen": "2026-11-26",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15399,14 +15367,14 @@
     "exploredNote": null
    },
    {
-    "id": "news-wvfumm",
+    "id": "news-14rup90",
     "kind": "news",
-    "title": "Synchron pauses trials of its wireless brain implant after the device underperformed in early participants",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMk9ZejVVNENURHVqX2ZKMGl6WmZRenB6aUdiaTMtYmRFTE9MclpkZHdOWVR3WjFwUEg0dGVSOEhqMGdTeTdSUWJYakR0Mk1VY1pqOGY2QVBVdTFBTTQ3VkY4S2lsMXNwVDNvSklXckFCbGlMdXlUT1Utd25kU1JnMU12Xy0yVTYz?oc=5",
-    "outlet": "Medical Daily",
+    "title": "Synchron's BCI Trial Pause and J&J's Monarch Launch Expose the Gap Between Technical Hype and Clinical Evidence",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsaXZtcnF3d0VlQm1JWHhYdUR6dnNpVk1iYV82TjdKeW9iUXRPNVBWOFFEQzNuQ0J1SWJndmNoX2tmdlJwN0ZQMGlNTWhZMFA2ZU1ORzQ2cGdQWVU?oc=5",
+    "outlet": "BigGo Finance",
     "topic": "Company watch",
-    "summary": "Synchron pauses trials of its wireless brain implant after the device underperformed in early participants Medical Daily",
-    "date": "2026-11-17",
+    "summary": "Synchron's BCI Trial Pause and J&J's Monarch Launch Expose the Gap Between Technical Hype and Clinical Evidence BigGo Finance",
+    "date": "2026-12-18",
     "score": 18,
     "tags": [
      "Brain-computer interface",
@@ -15418,13 +15386,13 @@
       "key": "bci",
       "label": "Brain-computer interface",
       "matched": [
-       "brain implant"
+       "bci"
       ]
      }
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-17",
+    "firstSeen": "2026-12-19",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15523,6 +15491,36 @@
     "exploredNote": null
    },
    {
+    "id": "news-15eni5j",
+    "kind": "news",
+    "title": "FDA Approves BIOTRONIK Neuro's Prospera® RM+, a Spinal Cord Stimulator (SCS) with Automatic Daily Activity Monitoring",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR0hJZC1jbjFSV25kUXppQnYxaEluWEtuUVZIR0tMRDJfSUI1X3lESFZSWDlsX1NCSjV2SFd3ZTRUYjNZQWdXUjZrUUxxcWUtMlRVREVaS0RYd0l0bC1NRE8xRTg2aWhNMTJkemc5Q2tHNTRfNTlEV09RVmd2OEY1TGtya2FGeFRLWGVDeV83THpPVFZvNG0wWUVaUzMwbGxIbDFoRW1tXzRub0xkc3hrd0F6T0s0T2J3b3ZOWFlWQW9QTS1SMGtHdFpTd1Q5UndIUml6bTNTTQ?oc=5",
+    "outlet": "Orthopedics This Week",
+    "topic": "Regulatory",
+    "summary": "FDA Approves BIOTRONIK Neuro's Prospera® RM+, a Spinal Cord Stimulator (SCS) with Automatic Daily Activity Monitoring Orthopedics This Week",
+    "date": "2026-12-29",
+    "score": 18,
+    "tags": [
+     "Spinal cord stimulation"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "scs"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation.",
+    "firstSeen": "2026-12-30",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "news-23ank8",
     "kind": "news",
     "title": "Neuralink Wins FDA Clearance for Pivotal Trial, Implantable Brain-Computer Interface Nears Market Filing",
@@ -15585,14 +15583,14 @@
     "exploredNote": null
    },
    {
-    "id": "news-1vmb8bg",
+    "id": "news-dqusqn",
     "kind": "news",
-    "title": "Neuralink Wins FDA Nod for First U.S. Pivotal Brain Implant Trial, but China's NEO Is Already Selling",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fVm42RXJoOVhjUmN6anFhM2tHU081cVl3MnE0bF9aVGR5NW1MclRNNlZPaG1KRVIzS3ZhbF81YmZoWGt1alRkYVd0Nnl1S0lpQk96YllhbW45NDdoODBLVjVvRmhheVVfUTQ0elZZZlMyVUE0a3c?oc=5",
-    "outlet": "BigGo Finance",
+    "title": "Neuralink Wins FDA Approval for LINK, Its First Pivotal BCI Trial",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODZMNEM3cnN0Q2d0RTczRkFickw4cXhXQnNBYXpsbk4zR0NMaHNkbzRVMUhZQVhHclQ2cU1vdF9zX0RqRVotQkxqMkdyaldsVElzdXYxYndmWmgzLXBnbUtJVVhZYy00bFpWRXFLWG9jaUYydHZ2TkMtTHpDUENmR1VRSUZwZUdOSDhDNzk5Y0RyUlB1SFVqd1FFWGZKT282?oc=5",
+    "outlet": "BASENOR",
     "topic": "Regulatory",
-    "summary": "Neuralink Wins FDA Nod for First U.S. Pivotal Brain Implant Trial, but China's NEO Is Already Selling BigGo Finance",
-    "date": "2026-11-26",
+    "summary": "Neuralink Wins FDA Approval for LINK, Its First Pivotal BCI Trial BASENOR",
+    "date": "2026-11-25",
     "score": 18,
     "tags": [
      "Brain-computer interface",
@@ -15604,13 +15602,13 @@
       "key": "bci",
       "label": "Brain-computer interface",
       "matched": [
-       "brain implant"
+       "bci"
       ]
      }
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
+    "firstSeen": "2026-12-14",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15647,13 +15645,13 @@
     "exploredNote": null
    },
    {
-    "id": "news-1uowt2t",
+    "id": "news-1vmb8bg",
     "kind": "news",
-    "title": "Neuralink's Brain-Computer Interface Implantation Approved for Clinical Trials",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxbzlVc3NncHR2OFQ5VERKT2hKOUFsU3pFREdJZGhWcU01MnVmelZBanZDak5hVzVleUpuT2tVdF9DTHNpQXY0Z2J6bWNPM2pzWGI3TmFYSEpBUkk1R1Z5UTFHVURURHAzUHdvZURn?oc=5",
-    "outlet": "news.sbs.co.kr",
+    "title": "Neuralink Wins FDA Nod for First U.S. Pivotal Brain Implant Trial, but China's NEO Is Already Selling",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fVm42RXJoOVhjUmN6anFhM2tHU081cVl3MnE0bF9aVGR5NW1MclRNNlZPaG1KRVIzS3ZhbF81YmZoWGt1alRkYVd0Nnl1S0lpQk96YllhbW45NDdoODBLVjVvRmhheVVfUTQ0elZZZlMyVUE0a3c?oc=5",
+    "outlet": "BigGo Finance",
     "topic": "Regulatory",
-    "summary": "Neuralink's Brain-Computer Interface Implantation Approved for Clinical Trials news.sbs.co.kr",
+    "summary": "Neuralink Wins FDA Nod for First U.S. Pivotal Brain Implant Trial, but China's NEO Is Already Selling BigGo Finance",
     "date": "2026-11-26",
     "score": 18,
     "tags": [
@@ -15666,13 +15664,13 @@
       "key": "bci",
       "label": "Brain-computer interface",
       "matched": [
-       "brain-computer interface"
+       "brain implant"
       ]
      }
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-16",
+    "firstSeen": "2026-11-26",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15746,7 +15744,7 @@
     "linkStatus": "ok",
     "recentNews": [
      {
-      "title": "CU Anschutz and Craig Hospital Researchers Explore Spinal Cord Stimulation to Restore Movement - CU Anschutz newsroom",
+      "title": "CU Anschutz and Craig Hospital Researchers Explore Spinal Cord Stimulation to Restore Movement - University of Colorado Anschutz",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVFhmUmM1dTBxcHVMMXR5VnRUa1ZZNXhoQTNiSzZFMW5ub0t4QkNCdEJld1VON3BRdm1WeF9kTmU3UUp5TUFQTkpqWlNTbjFTZXFOSzRZOFJ2LUlQU1VfcEUtZ1padk5PNXBrdk92Y2ZCODRjQlVSTjA2V3dKVkx0eGFpYU1ucm5qQm1IZ01WTzdvMHZGQWtZeU0wLVVzYzg2Y1ZWUE5mb1VDYmxVSmM3OG5OdHk2ZExjcWtXU3pPRDJBeWpoWGFkMUpzX2tsQmxK0gHgAUFVX3lxTE5JMzhWMVUtQU9jbGZwUnVaV2RXU01tcUw2UGdqSE5KbzVad2k2Si1UTnotUUVVWmE3NjBiYVRHVUtZeURHSlJveTRiX1R1MGFUWTUwbkU2VTRrM083Yml5ZndRLVU0UXhKdGFCYThVSGZQN0NQNnRxNTNHYUM0M25Md0hRUlZPcDVMbnhGekQ5SDNXaEJFVmc2OVZfZ0hrZmZMWlpESTNmM3ZPeDVSYVFwbEVteGdoUEphaTRfbVZFQThxUXMtTzZZcmMyR01lMHFZME9aZlhCVmZsUlVGWW9B?oc=5",
       "date": "2026-12-01"
      },
@@ -15793,14 +15791,14 @@
       "date": "2026-10-06"
      },
      {
-      "title": "2026 in Review: Johns Hopkins Medicine Neurology and Neurosurgery - Johns Hopkins Medicine",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ESXdQMkJDTktLMEJWbWRGeE5ZdmctRnhuLV9vZXhVbndPV1FTb2RhYlAwV0hwR2ZNNjBSTS1BeGVsdjVaeHMwSFlhREVjeEtTdUZmemlydnJDRmdHMG80ZGQteWVRU29zeHJuX28xOG1zMEJ6eGZZV21ObFBJV00?oc=5",
-      "date": "2026-12-25"
-     },
-     {
       "title": "Festival of Trees returns to Maryland State Fairgrounds with more than 900 holiday displays - WMAR 2 News Baltimore",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNFBNTWRBVnYyUVpBZ1JWVWdzbUY0WTFlR3NhRU5PQUtmakJjeC1XdFhFNnJyTktjTVhGXzlmcXZFajhnN1NRSTRsdGNIN3Jvd1NCbHpCVTFUeHV1ZkdzcjFsZjhIX0Jja04wMV9pV3BXaVl0bW9LZkZXQXVuSlEyeGgzV1BBckRCNkRPUHNaT1gtZzJyS19tYkpPbHhkNzIzUFkyWGlCWmhrbHc0Q3BkU1FPbVZfQ1VjNW12RGdnMHd4WFFtWUJUTE1OaUd3TXVrZUZ6ZFZURzUyemdibWJr?oc=5",
       "date": "2026-11-24"
+     },
+     {
+      "title": "Baltimore Scene: Kennedy Krieger Institute’s Tinsel on Tap at Festival of Trees - Baltimore Sun",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTFFkalBhZk80S3pFVVFlQ2Ezd0VEZlhKSnpOUm9WNXd2WjZYM2VYREtyQVhycG9EN3k0MFFFWXZPazBad3lhZzhDMnFVVHExc0ExMnJaUjNzcTZ6Rm1pX2VxMlNIMXVZbUs4VWI4N3h2cVdTeWJPQ0tFMzVDc2tYdjNIaEVvbjNjWko2aEhXNUZsZDVRTTVyWjUtZEdQcHdqN185ejR0MHNMNkFRUGZ0Y29ROURMSnA0NVE?oc=5",
+      "date": "2026-12-02"
      }
     ],
     "date": null,
@@ -15868,9 +15866,9 @@
       "date": "2026-11-02"
      },
      {
-      "title": "Laila Ali makes history with Greatest Sports Legends Dinner honor 40 years after iconic father - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOVM5Nmo5ZXJ3MEFMRVRiMjZ3cFpPSjRPaFFjZ29YWVlFNnRIaG9odk0wdUJhOGVJbUFLRFZrc3ZrQ0JkNVM1dDl4XzN4Qjc2U0s5blhSSEtaaFVoaEJvVWhGQllWeW16UV9MZFlBbjBWYURfblRvZXpwNVRYMWlwdUE5R1lwUE02X0tHTjJ3V2t3VDBQNW5oN0pSVExJS1hLdmNCNlZQNEhtWU1ITFFiYVRYSWI3M1kycndvNi1Fc0lYNTBGRVRCLTVuem4?oc=5",
-      "date": "2026-10-03"
+      "title": "First Surgery for Neuralink Pivotal Trial for ALS Patients Performed at The Miami Project to Cure Paralysis at University of Miami Miller School of Medicine - University of Miami",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzcE12VVk2dWRyVWRqSEN4VE9PRXVEU1lnbThCTEcxUHEyTDM3ai1jT3JDRlR6VmNqRXUyN18xSDF5SU5LYVNsai02TGNGT00tbDZ3YlNMMGZqeVlDaHFKTFJRZE1XeWlRaTdRd2I3SkVQZw?oc=5",
+      "date": "2026-12-28"
      }
     ],
     "date": null,
@@ -15975,6 +15973,11 @@
     "summary": "Europe's reference hospital for spinal cord injury, with its own neurorehabilitation research institute.",
     "linkStatus": "ok",
     "recentNews": [
+     {
+      "title": "Pedri and Raphinha reflect on visiting sick kids for Christmas at charity gala - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmhwVThtU3BERkI3WkhkbUQ5ZFd3R3ZiU3NLZjVaRTdsUmg0WUF5ZTBTU2lvOXZUeFhubW1tazBzV0Z6cHI1S1pwQnBjNE95Z3dwS3QwZnE5M2hvVU5fR0JzanRjN0lwaHlyUnI3YUhxU0Z5N2VBcTc1MXJnUWdvWndmU3JMX0VySW9UdXVINlVUUGQ0NnpfYw?oc=5",
+      "date": "2026-12-09"
+     },
      {
       "title": "PolioEspaña Federation calls for continued and equitable attention for people with sequelae - Demócrata",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb041N3pmME45Y25Zbjk0ZnQ2a1ZMMWhlWTBnXzNMTU1ieGZCSFNEanpITmVqTlhTRC16NmVYNVZ2TFdyTTl6ZEJVbWFLQTlSWE16a2E1T2JXc1lqbTFYREZNZTdERGVtYmI1SWtCeDRHN09kMWZOdDN2eWRVUW91NmJySW16LXBaYUhqTHcyaG1qcFFkODljZ1QxYlhUNHVaN3JfSUhic1lMZVJGSnhvd2ZxNW9GS3N6MlZMRmFlaHFtRjdEQ1HSAcsBQVVfeXFMTUlUcV8xc0VyQ1d4TDFvaW9ObEdnWExpbUFhTGRLbUlNWW0wdkNIMVNSZDdrX21tNFNXajloTzF3MEZGdGI0bVR4OW9IcmNJNWV0SmJScGZKck15Rk54QUtTZG1SMWs3RlBwQlRsQS14d1p0VkM2YWJZLVNwNWdWU0V0M1hwdkpBcE1Odk9TSTBodDNadmFoaDBmOU5yZ2RNWE11Vi1PN3ZoS1hFQ0JVNFV5LVhFZlE3c1llMXU2UzBRcHF0eDMyNHVFVm8?oc=5",
