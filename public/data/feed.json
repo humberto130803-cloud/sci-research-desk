@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01T17:56:53.010Z",
- "date": "2027-01-01",
+ "generatedAt": "2027-01-02T16:46:44.054Z",
+ "date": "2027-01-02",
  "profile": {
   "displayName": "",
   "siteTitle": "SCI Research Desk",
@@ -18,7 +18,8 @@
    "score": 68
   },
   "lines": [
-   "No new open studies since yesterday."
+   "No new open studies since yesterday.",
+   "1 new technology item."
   ],
   "closingSoon": [
    {
@@ -44,7 +45,7 @@
    "papers": 60,
    "newPapers": 0,
    "news": 45,
-   "newNews": 0,
+   "newNews": 1,
    "centers": 12,
    "archived": 0
   }
@@ -14305,6 +14306,68 @@
     "exploredNote": null
    },
    {
+    "id": "news-bayaza",
+    "kind": "news",
+    "title": "Motor Function and Recovery in Chronic Spinal Cord Injury With Adaptive and Activity-Dependent Spinal Cord Stimulation: A Narrative Review",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQVTJoNW9JYXRXdHZYUUg4cVFMWE9XbDluTkdrWmlYNk1EZWhUNFZyZWpSemhPVDFRR2lRa2ZfY2NoRjdBT0Z0ODRhd1VfZ1dxNkxRNkpmbTV0SkRmRldvdzhzYmY0UDhZMEJoNXRtMloyaFNLcmZuTVM2WW50REZibmIwOE45dDBuVThIUHJ5SXZ0VDBiY1Bld25GMEZxR3hNejU4WlNBdUtuWE1ySTRoS1l5d0duMzNlZXdpRWl3b25UM0ZkZzM2N0pHOG5FVVhGc2JHWGRWRnMwQmZMU2ptM0JsZlh6VjZZWXpSc2pFY2g4WnRpQXd0T2NKWXhFQnFCSXJ1eUlBSQ?oc=5",
+    "outlet": "Cureus",
+    "topic": "Technology",
+    "summary": "Motor Function and Recovery in Chronic Spinal Cord Injury With Adaptive and Activity-Dependent Spinal Cord Stimulation: A Narrative Review Cureus",
+    "date": "2026-12-17",
+    "score": 22,
+    "tags": [
+     "Spinal cord stimulation",
+     "Chronic injury"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "stim",
+      "label": "Spinal cord stimulation",
+      "matched": [
+       "spinal cord stimulation"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for spinal cord stimulation, chronic.",
+    "firstSeen": "2026-12-17",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1ser1yk",
+    "kind": "news",
+    "title": "Elon Musk's Brain Implant Is ‘Leaps and Bounds Above Everything Else,’ Says Neuralink's First Human Patient",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeC1DVDZMNWNDWVk3RklFYkQ1LTdNb0JLNlhodTMtWUJWV1ZRZWJINXlCa2JBa0hpQ2VOc3YxOWRNWmJ0MGt4Q29CM241ZVBEM1FXUDdLMUozTnZ3aER1UnBuelZaLTJidG8tWHdvcWFUMlpRRHNLNDZGV0xPS0Fkdkl2elNjbDlzRTVBQVpn?oc=5",
+    "outlet": "Yahoo Tech",
+    "topic": "Technology",
+    "summary": "Elon Musk's Brain Implant Is ‘Leaps and Bounds Above Everything Else,’ Says Neuralink's First Human Patient Yahoo Tech",
+    "date": "2027-01-01",
+    "score": 22,
+    "tags": [
+     "Brain-computer interface",
+     "Watchlist: Neuralink"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "bci",
+      "label": "Brain-computer interface",
+      "matched": [
+       "brain implant"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for brain-computer interface.",
+    "firstSeen": "2026-12-30",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
     "id": "news-shyn9v",
     "kind": "news",
     "title": "Neuralink's First Patient Says Brain Implant Is 'Leaps and Bounds' Above Rival Assistive Tech",
@@ -14336,14 +14399,14 @@
     "exploredNote": null
    },
    {
-    "id": "news-1ser1yk",
+    "id": "news-1iyf2k9",
     "kind": "news",
-    "title": "Elon Musk's Brain Implant Is ‘Leaps and Bounds Above Everything Else,’ Says Neuralink's First Human Patient",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNenVWTFFxMnhPNHIwX0lqR1VGUVhWeGhCQ0xKQTg4aEN1UmE2em9kR3FoM2J5NTNEdXB4a0w4cnNyTlNabGt4Nl9DN0VoZzhFTVpYWVRPVEZBckVHTy1kdHQxMGtMX3IzaGVTTmFpUEJEbjZEb2p6VV9vSHlzSXY2c0xzRnR4Q2tqM3EwbE82cVdwMDhpWmpyamdtemU0cG92Q2c5V2tNcG9JaGNBd2kyQ01wUVZZVVRkdjdxYkdmeENKQTQ2QkJjQTdhS2JodkZLYmdQTlFhMy1mTVhFcTNSLUdQWVNoTmIwNXpEc2pEeTdyQQ?oc=5",
-    "outlet": "NewsBreak: Local News & Alerts",
+    "title": "Neuralink's Brain Implant Reaches 30-Plus Users as Its ALS Trial Gets Going",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSkNXUFFKTHhHbFd4TF9MbmlwNkROTlpJakJFamItZ0stU2czdHNjSmdmVHU5RlFGSjFlUkFEVGNKWEYyOXBMcy1JMkFwcTQydUQ3dVBrX1B3UUlFb2ItUWdFemNxa0QwYnNhRHZYNnZGdlBNeElHc0pqaVR0R0hzOEktSG9oT0NqN1FFYnQ2UWFSYklHalNhVEE5VE5uWW1QSk1kag?oc=5",
+    "outlet": "Startup Fortune",
     "topic": "Technology",
-    "summary": "Elon Musk's Brain Implant Is ‘Leaps and Bounds Above Everything Else,’ Says Neuralink's First Human Patient NewsBreak: Local News & Alerts",
-    "date": "2026-12-29",
+    "summary": "Neuralink's Brain Implant Reaches 30-Plus Users as Its ALS Trial Gets Going Startup Fortune",
+    "date": "2027-01-02",
     "score": 22,
     "tags": [
      "Brain-computer interface",
@@ -14361,8 +14424,8 @@
     ],
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-30",
-    "isNew": false,
+    "firstSeen": "2027-01-02",
+    "isNew": true,
     "explored": false,
     "exploredNote": null
    },
@@ -14436,37 +14499,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-q44n06",
-    "kind": "news",
-    "title": "Neuralink's First LINK Trial Participant Receives Brain Implant",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sTVFucEQzTHN5djdzM1ZoQ2l5WmhKdTdsZi1McEp5enNobUZIQ0R6aktZdTFieU5mV1JDSFFUeGo5TWJyWFdMdDY1M1ZWRXVuU1FmcVF1amFKZlk?oc=5",
-    "outlet": "TOKENPOST",
-    "topic": "Company watch",
-    "summary": "Neuralink's First LINK Trial Participant Receives Brain Implant TOKENPOST",
-    "date": "2026-12-23",
-    "score": 22,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-12-24",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-13ts96n",
     "kind": "news",
     "title": "Neuralink's first human participant spent an entire night playing Civilization VI using nothing but his MIND 😳 Noland describes how the brain implant has transformed his life, allowing him to interact with computers without the physical discomfort of traditional as",
@@ -14493,6 +14525,37 @@
     "eligible": true,
     "why": "Surfaced for brain-computer interface.",
     "firstSeen": "2026-12-29",
+    "isNew": false,
+    "explored": false,
+    "exploredNote": null
+   },
+   {
+    "id": "news-1spxs87",
+    "kind": "news",
+    "title": "Lifeward Marks Major Federal Milestone for ReWalk as Congress Passes the Take Care of America’s Veterans Act, Including Landmark Veterans STAND Act Provisions Mandating Nationwide VA Exoskeleton Evaluations for Paralyzed Veterans",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaW5NSzVkc2tmZzY4WjZLaW1RN0V3NTJrenVveWNHWDJNUWxQcFJHVTFJcHc5Z1dnbHo4c1ZTamJhUWc2VGxOaU5jcDZKZzVPdDVFQ1hydWktUjNQX21NYmhFTU81TTZycElfTXRheDdmVGFkQS1SUlJqaDEtWUw3S3dvekR0a202Nk5jVmtRQUp2MGxtNzVOU19hbmYycEVF?oc=5",
+    "outlet": "Yahoo Finance",
+    "topic": "Technology",
+    "summary": "Lifeward Marks Major Federal Milestone for ReWalk as Congress Passes the Take Care of America’s Veterans Act, Including Landmark Veterans STAND Act Provisions Mandating Nationwide VA Exoskeleton Evaluations for Paralyzed Veterans Yahoo Finance",
+    "date": "2026-12-21",
+    "score": 20,
+    "tags": [
+     "Activity-based rehab & exoskeleton",
+     "Watchlist: ReWalk"
+    ],
+    "flags": [],
+    "matchedPriorities": [
+     {
+      "key": "rehab",
+      "label": "Activity-based rehab & exoskeleton",
+      "matched": [
+       "exoskeleton"
+      ]
+     }
+    ],
+    "eligible": true,
+    "why": "Surfaced for activity-based rehab & exoskeleton.",
+    "firstSeen": "2026-12-21",
     "isNew": false,
     "explored": false,
     "exploredNote": null
@@ -15057,37 +15120,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-rjwh1t",
-    "kind": "news",
-    "title": "Neuralink Says FDA Cleared Its First Pivotal Brain Implant Trial",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXhBenQyQXg3NVo4RVFGdVdSSnhxSV83SnFSdWNZNENuV0M1UzVtUHJsaGJNc2xuRnBLZlVNcmpxTjF0MTFHam5qTzVFMEdTbXBnV3oxYUczYUNrcTZfVVZaU2ZONDZjcDZXb05rMGJtU1BEUnc1VmZKYmszZ01jSUthR0RfZ0NNN3lMUjlB?oc=5",
-    "outlet": "Tesla North",
-    "topic": "Company watch",
-    "summary": "Neuralink Says FDA Cleared Its First Pivotal Brain Implant Trial Tesla North",
-    "date": "2026-11-25",
-    "score": 18,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-b1cdel",
     "kind": "news",
     "title": "FDA Clears Neuralink ALS Trial: What the Brain Implant Must Show",
@@ -15614,37 +15646,6 @@
     "exploredNote": null
    },
    {
-    "id": "news-1gexuv6",
-    "kind": "news",
-    "title": "Neuralink Wins FDA Approval for a Pivotal ALS Trial of Its Brain Implant",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTktnYjlOTmQwUFd4N1dsOEQtcTZPSG93RUdEWFA4RldQbEdLUXRaWUhPaFlhWWx5RWhHanV6TVFEOU9oVVg3ZE00by11eS1hUkJSMEpBZ3VReFBubUNhaTdycS10ZHJuSjMzUTJZMGxrWU9Sd3dySXBGTkxlR1Y1Zlo4VF9HU19Gc29zYndaVGxxOEtSd1QtYnZWaFctYVpNRVE?oc=5",
-    "outlet": "Startup Fortune",
-    "topic": "Regulatory",
-    "summary": "Neuralink Wins FDA Approval for a Pivotal ALS Trial of Its Brain Implant Startup Fortune",
-    "date": "2026-11-26",
-    "score": 18,
-    "tags": [
-     "Brain-computer interface",
-     "Watchlist: Neuralink"
-    ],
-    "flags": [],
-    "matchedPriorities": [
-     {
-      "key": "bci",
-      "label": "Brain-computer interface",
-      "matched": [
-       "brain implant"
-      ]
-     }
-    ],
-    "eligible": true,
-    "why": "Surfaced for brain-computer interface.",
-    "firstSeen": "2026-11-26",
-    "isNew": false,
-    "explored": false,
-    "exploredNote": null
-   },
-   {
     "id": "news-1vmb8bg",
     "kind": "news",
     "title": "Neuralink Wins FDA Nod for First U.S. Pivotal Brain Implant Trial, but China's NEO Is Already Selling",
@@ -15936,9 +15937,9 @@
       "date": "2026-10-13"
      },
      {
-      "title": "Inspired by his sister, a student pursues spinal cord repair - Mayo Clinic News Network",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVWh3QmZfMm13ek1pcEdlanhMWXFkbjBhdjRaNWM0dDZKSFh4MEdkRGdKTVhvS29vM0dDTWJzQkFfX2VHdWtXQlNScDN0RmZFbkw2dUFfeGZRYmVjQzNmVVRMcVZpc2pLRllQckFBQUlWU3lhdy14cEd3ck4zWjZTRmVLM0s0N1hmc1FpaWdTODlUS3JvVUNWQVQyLW9QRUcxOXBVZ0ZNM2JMQQ?oc=5",
-      "date": "2026-12-16"
+      "title": "Back or spine problems: Which specialist should you see? - Mayo Clinic News Network",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNelJBSE9NbTM2aDV6SVcxN3c2OVNSSUpUOXE2bGtaWktKbjZvczNic1dHeHlBZjRrLWJaQ2dQZ2plSzNXSmJlRmpTNjl2cGU4blJBU0ZMN29NTlE4SG04S2c1TWNGSlJ0SHZZQVNsaktGdW9tekZMdEtndXJ1eG8teks5NExubDJfREZJRmRpVjlXNElaT2I3S0pQLU5SUXN5clV6MHUySXA1VlhGc1JNTTJB?oc=5",
+      "date": "2026-10-07"
      },
      {
       "title": "Mayo Clinic & Brooks Rehabilitation: Patient Flow in Phoenix - Healthcare Digital",
